@@ -1,5 +1,83 @@
 [
   {
+    "date": "2026-12-12",
+    "weekday": "土",
+    "coverage": "直近24時間分",
+    "headline": "クリプトEMPを弱体化、CS2はVitality敗退",
+    "hitokoto": "12月10日のホットフィックスでクリプトのEMPが弱体化し、ウィンターエクスプレスのリスポーン直後に攻撃できる不具合も直りました。9日のC.A.R.・ネメシス調整に続く2日連続の手入れで、15日のSplit 2開始前にメタがもう一段動きます。",
+    "sections": [
+      {
+        "key": "update",
+        "stories": [
+          {
+            "title": "クリプトのEMPを弱体化、ウィンターエクスプレスの不具合も修正",
+            "body": "12月10日（現地）のホットフィックスで、クリプトのEMPが全シールドに与えるダメージが50に引き下げられました。あわせて、ウィンターエクスプレスで列車にリスポーンした直後の一時無敵中に攻撃できてしまう不具合と、ダイヤモンド・ゴライアスマッチの参加コスト表示の誤りが修正されています。シーズン31でEMPはドローン操作中にも撃てる形に戻っており、前日のC.A.R.・ネメシス弱体化に続く連日の調整です。15日からのSplit 2ランクで構成選びに響きそうです。",
+            "sources": [
+              {
+                "name": "Patched",
+                "url": "https://patched.gg/games/apex-legends/apex-legends-latest-update-12102026"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "The Game Awards 2026、eスポーツ部門はYatoro・Vitality・LoL",
+            "body": "12月10日（現地）のThe Game Awards 2026で、Best Esports AthleteはTeam SpiritのDota 2選手Yatoroが受賞し、ZywOo、donk、Chovy、erdeを抑えました。Best Esports TeamはTeam Vitality（CS2）、Best Esports GameはLeague of Legendsです。Game of the YearはGrand Theft Auto VIで、同作は8部門を獲得しました。",
+            "sources": [
+              {
+                "name": "Strafe Esports",
+                "url": "https://www.strafe.com/news/read/game-awards-2026-winners/"
+              }
+            ]
+          },
+          {
+            "title": "CS2 PGL Major Singapore、優勝候補VitalityがTHE ONEに0-2で敗退",
+            "body": "12月11日の準々決勝で、初のMajor出場となるTHE ONEがTeam VitalityをCache 13-11、Inferno 13-7で下し、準決勝に進みました。Vitalityは今年のケルンMajorに続き8強で姿を消しています。同日FURIAもSpiritを2-1で破り、12日の準決勝はG2対NAVI、THE ONE対FURIAの組み合わせです。決勝は13日にBO5で行われます。",
+            "sources": [
+              {
+                "name": "pley.gg",
+                "url": "https://pley.gg/cs2/the-one-vitality-2-0-major-quarter-final-ninja-defuse/"
+              }
+            ]
+          },
+          {
+            "title": "Fnaticに30万件超の情報流出の疑い、本人確認はまだ",
+            "body": "12月11日、ハッカー集団「The Cabal」がFnaticから盗んだとするデータを公開しました。分析サイトによると305,230件のアカウントが含まれ、ユーザー名、メールアドレス、電話番号、生年月日、パスワード関連のデータなどが入っているとされます。Fnaticは記事の時点で事実を認めていません。アカウントを持っている人はパスワード変更と二段階認証の設定が勧められています。",
+            "caution": "犯行を主張する側の公開と第三者の分析にもとづく報道で、Fnaticは公式に確認していません。",
+            "sources": [
+              {
+                "name": "Strafe Esports",
+                "url": "https://www.strafe.com/news/read/fnatic-reportedly-suffers-data-breach-affecting-over-305000-user-accounts/"
+              }
+            ]
+          },
+          {
+            "title": "Vitality、三冠のLoL女性部門Rising Beesを解散",
+            "body": "Team Vitalityは12月11日、League of Legends Game ChangersのチームRising Beesの解散を発表しました。2026年はEqual Esports Cup、LoL Game Changers Rising、Nova Seriesの主要3大会を制した直後での決定です。理由は明かされておらず、選手とスタッフは移籍先を探せる状態になりました。インクルーシブな大会シーンへの投資不足が改めて話題になっています。",
+            "sources": [
+              {
+                "name": "Strafe Esports",
+                "url": "https://www.strafe.com/news/read/team-vitality-disbands-league-of-legends-rising-bees-roster-despite-golden-road/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "クリプトはEMPの全シールドダメージが50に。ランクでの盾割り役としての価値が下がるので、Split 2開始（15日）までに構成を見直しておきましょう。",
+    "dates": [
+      "12/12 CS2 PGL Major Singapore 準決勝（G2対NAVI、THE ONE対FURIA）",
+      "12/13 CS2 PGL Major Singapore 決勝（BO5）",
+      "12/13 INZONE Community Cup 3／JIKEI COM 全国高校生大会エントリー締切",
+      "12/15 ランクSplit 2開始"
+    ],
+    "editorNote": "「Apexの大会」「チームと選手」欄は日英で3回以上探しましたが、直近24時間に確認できるニュースが無く空にしました（Team SilentのApex部門加入はFacebook投稿のみで日付が確認できず見送り）。まとめサイトのReddit紹介記事（TDMのBotロビーなど）はユーザー投稿のため外しました。"
+  },
+  {
     "date": "2026-12-11",
     "weekday": "金",
     "coverage": "直近24時間分",
