@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-13",
+    "weekday": "日",
+    "coverage": "直近24時間分",
+    "headline": "CS2メジャー決勝はNAVI対FURIA",
+    "hitokoto": "Apexは大会・移籍・パッチとも新しい動きなし。ほかのゲームでは年末の大一番が重なり、CS2メジャー決勝とPUBGの世界王者決定が今日行われます。",
+    "sections": [
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "CS2 PGL Major Singapore、決勝はNAVI対FURIA",
+            "body": "12日の準決勝でNAVIがG2を2-0（Mirage 13-9、Dust2 13-4）、FURIAがTHE ONEを2-0（Cache 13-2、Dust2 13-9）で下し、決勝に進んだ。NAVIは組織として7回目のメジャー決勝で、これは史上最多。FURIAは半年前のケルンに続く2大会連続の決勝になる。決勝はBO5で、13日11:00 CET（日本時間19:00）開始。",
+            "sources": [
+              {
+                "name": "Pley.gg（FURIA対THE ONE）",
+                "url": "https://pley.gg/cs2/furia-the-one-2-0-major-semi-final-fallen/"
+              },
+              {
+                "name": "Pley.gg（NAVI対G2）",
+                "url": "https://pley.gg/cs2/navi-g2-2-0-major-semi-final-seventh-final/"
+              }
+            ]
+          },
+          {
+            "title": "VALORANT日本予選、QT DIG∞が無敗で優勝しバンコクへ",
+            "body": "東京ドームシティで11〜12日に行われた「2027 VCT Pacific Kickoff Japan Qualifier」Finalsで、QT DIG∞がグランドファイナルでMURASH GAMINGを3-0（カロード15-13、ヘイヴン13-5、ロータス14-12）で下した。昨季の国内王者が、新加入のMeteor・TenTen兄弟を迎えた最初の大会で国内2連覇。1枠だけの出場権を得て、2027年1月11〜31日のVCT Pacific Kickoff（バンコク）に出る。",
+            "sources": [
+              {
+                "name": "eSports World",
+                "url": "https://esports-world.jp/report/69143"
+              }
+            ]
+          },
+          {
+            "title": "PUBG United 2026、PC・モバイルとも今日が最終日",
+            "body": "PUBGのPCとモバイルの世界大会を同時に行うPUBG United 2026は、グランドファイナル2日目を終えた。PC（PGC）はTeam Falconsが95点で首位、Twisted Mindsが90点、Four Angry Menが89点で追う。モバイル（PMGC）はDKが125点、Gaming Stars Esportsが123点。最終日は13日で、PGCは残り5試合の合計点、PMGCは135点到達後にドン勝を取ったチームが優勝となる。",
+            "sources": [
+              {
+                "name": "Insider Gaming",
+                "url": "https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/"
+              }
+            ]
+          },
+          {
+            "title": "VALORANT、Leviatánが0-2から逆転でRadiant Invitational優勝",
+            "body": "中国・厦門で12日に行われたVALORANT Radiant International Invitational決勝で、LeviatánがAll Gamersを3-2で下した。2マップを先取されてからSunset 13-7、Summit 13-2、Abyss 13-7と3連取。Champions MVPのerdeとMasters MVPのNeonを組ませた新ロスターの初タイトルで、次は1月のVCT Americas Kickoff（サンパウロ）に臨む。",
+            "sources": [
+              {
+                "name": "Pley.gg",
+                "url": "https://pley.gg/valorant/leviatan-reverse-sweep-all-gamers-to-win-radiant-invitational/"
+              }
+            ]
+          },
+          {
+            "title": "ロケットリーグRLCS 2027開幕戦、王者Falconsがアッパー準決勝で敗れる",
+            "body": "新方式「Club Championship」になったRLCS 2027の最初のLAN、Kick-Off（ロンドン、12月9〜13日）は12日にアッパー準決勝を行った。Gentle MatesがFURIAを4-0、Gen.G Mobil 1がTeam Falconsを4-1で下した。Falconsは昨季の世界王者で、唯一ロスターを変えずに臨んでいた。24チームのダブルイリミネーションで、最終日は13日。",
+            "sources": [
+              {
+                "name": "esports.gg",
+                "url": "https://esports.gg/news/rocket-league/rlcs-2027-kick-off-results/"
+              }
+            ]
+          },
+          {
+            "title": "全国都道府県対抗eスポーツ選手権が開幕、初日は長野県が暫定首位",
+            "body": "JESU主催の「全国都道府県対抗eスポーツ選手権 2026 オンライン」が12日に開幕した。8回目の今回は新大会「JAPAN GAMES ESPORTS」への移行に伴う特別大会で、オンライン開催。初日は「パズドラ」決勝で長野県のひろNa選手が優勝し、長野県が暫定1位に立った。13日は「グランツーリスモ7」と「eFootball」の決勝で総合順位が決まる。",
+            "sources": [
+              {
+                "name": "PR TIMES（日本eスポーツ協会）",
+                "url": "https://prtimes.jp/main/html/rd/p/000000235.000039144.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "Apexの次の節目はランクSplit 2。Sportskeedaによると開始は12月15日10:00 PSTで、日本時間では16日午前3時になります。",
+    "dates": [
+      "12/13 19:00 CS2 PGL Major Singapore 決勝 NAVI対FURIA（BO5、日本時間）",
+      "12/13 PUBG United 2026 最終日（PGC・PMGC）／RLCS Kick-Off 最終日",
+      "12/13 INZONE Community Cup 3 予選・本戦",
+      "12/16 3:00 ランクSplit 2開始（日本時間。12/15 10:00 PST）",
+      "1/11〜31 VCT Pacific Kickoff（バンコク、QT DIG∞出場）",
+      "1/28〜31 ALGS Year 6 Championship（札幌）"
+    ],
+    "editorNote": "Apexの大会・チームと選手・ゲームの更新の3欄は、日本語と英語で探し直しても直近24時間の新しいニュースが見つからず空にしました。Split 2の開始日と12月10日のクリプト調整は過去の号に掲載済みのため記事にはせず、日本時間の開始時刻だけ予定欄に入れています。Red Bull Home Ground（VALORANT）のプレーオフ進出記事は本文を開いて確かめられなかったため外しました。"
+  },
+  {
     "date": "2026-12-12",
     "weekday": "土",
     "coverage": "直近24時間分",
