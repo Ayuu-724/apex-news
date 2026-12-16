@@ -1,5 +1,112 @@
 [
   {
+    "date": "2026-12-17",
+    "weekday": "木",
+    "coverage": "直近24時間分",
+    "headline": "CSの不正デバイス504人をBAN",
+    "hitokoto": "Apex公式が、XboxとPlayStationのマスター・プレデターを含む上位プレイヤー504人を、不正なコントローラー機器の使用でハードウェアBANしたと発表しました。対象は今後1週間でさらに広がります。",
+    "sections": [
+      {
+        "key": "update",
+        "stories": [
+          {
+            "title": "不正コントローラー機器で上位504人をハードウェアBAN",
+            "body": "Apex公式が日本時間17日未明、アンチチートの最新状況を公開した。XboxとPlayStationの上位プレイヤー504人を不正なコントローラー機器の使用でハードウェアBANし、関係アカウントから計606万5437RPを剥奪した。マスターやプレデターも含まれ、CS版の上位帯の公平さに直結する対応だ。PC版の直近30日のBANは計5万703件。CS側の取り締まりは今後1週間で対象を大幅に広げるという。",
+            "sources": [
+              {
+                "name": "Apex Legends公式（Steam）",
+                "url": "https://steamcommunity.com/games/1172470/announcements/detail/675140507765047877"
+              }
+            ]
+          },
+          {
+            "title": "ランク不具合を修正、ミッドシーズンは1月5日",
+            "body": "12月15日付（現地時間）のアップデートで、ランクのマッチングが一時使えなくなる問題や、ウィンターエクスプレス終了時に離脱ペナルティが付く問題など4件が修正された。ウィンターエクスプレスの待ち時間を短くする調整も入った。あわせて公式は、サイファーのミッドシーズンアップデートを現地時間1月5日に始め、パッチノートを4日に公開すると案内。Split 2と時期を分けたのは、例年どおり年末年始の休暇に合わせたためとしている。",
+            "sources": [
+              {
+                "name": "EAA FPS News",
+                "url": "https://fpsjp.net/archives/604287"
+              },
+              {
+                "name": "えぺタイムズ",
+                "url": "https://apexlegends-leaksnews.com/2irtgru/"
+              }
+            ],
+            "more": [
+              {
+                "label": "公式のアップデート告知（英語）",
+                "url": "https://steamcommunity.com/games/1172470/announcements/detail/675140507765047308"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "EAを傘下に加える「Savvy Entertainment」、PIFが正式発表",
+            "body": "サウジアラビアの政府系ファンドPIFが16日、Savvy Games Groupを発展させた「Savvy Entertainment」を発表した。EAを、ScopelyやeスポーツのESL FACEIT Groupと並ぶ傘下企業に加える計画で、CEOにはEAのアンドリュー・ウィルソン氏が兼任で就く。Apexの運営元とeスポーツ大手が同じグループに入る形だ。各社は独自の運営を続けるとされ、再編は規制や法務の手続きに合わせて段階的に進む。",
+            "caution": "EAの合流は計画段階で、完了時期は示されていません。ApexやALGSへの影響についての発表もありません。",
+            "sources": [
+              {
+                "name": "PIF（公式発表）",
+                "url": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer/"
+              },
+              {
+                "name": "Cartoon Brew",
+                "url": "https://www.cartoonbrew.com/business/saudi-arabia-pif-electronic-arts-savvy-entertainment-270735.html"
+              },
+              {
+                "name": "Deadline",
+                "url": "https://deadline.com/2026/12/electronic-arts-merging-saudi-savvy-entertainment-1237251996/"
+              }
+            ]
+          },
+          {
+            "title": "国別対抗のEsports Nations Cup、RobloxのFPS『RIVALS』を採用",
+            "body": "Robloxが16日、Esports Foundationとの提携を発表し、FPS『RIVALS』が国・地域別対抗戦「Esports Nations Cup」の種目に入った。Robloxのゲームが世界規模のeスポーツ大会で競技になるのは初めてという。32人による1v1形式で、賞金総額は25万ドル。予選は2027年初めに始まり誰でも参加でき、本大会は2027年11月に開かれる。",
+            "sources": [
+              {
+                "name": "Roblox（公式発表）",
+                "url": "https://about.roblox.com/newsroom/2026/12/roblox-partners-with-esports-foundation-brings-rivals-to-esports-nations-cup"
+              }
+            ]
+          },
+          {
+            "title": "LCK Awards、Chovyが初の年間最優秀選手",
+            "body": "『LoL』韓国リーグの年間表彰式「2026 LCK Awards」が16日に開かれ、Gen.GのChovyが自身初の年間最優秀選手に選ばれた。今季は国内リーグで圧倒的な成績を残し、キャリア初のWorlds決勝にも進んでいた。ポジション別ではトップKiin、ジャングルCanyon、ミッドChovy、ボットRuler、サポートKeriaが受賞。Chovyは来年さらに良いプレーを見せたいと語った。",
+            "sources": [
+              {
+                "name": "Sheep Esports",
+                "url": "https://www.sheepesports.com/en/articles/chovy-claims-career-first-lck-player-of-the-year-2026-awards/en"
+              }
+            ]
+          },
+          {
+            "title": "Team Liquid、VCT 2027のロスターを発表",
+            "body": "Team Liquidが16日、『VALORANT』部門の2027年ロスターを発表した。メンバーはkamo、GSR、Kachoww、Kicks、nAtsの5人。去就が注目されていたIGLのnAtsは残留し、KicksはMandatoryから復帰、17歳のKachowwがFire Fluxから加わった。初戦は12月18〜20日のProject Blender 2026: Phase 3で、その後VCT EMEA Kickoffに臨む。",
+            "sources": [
+              {
+                "name": "Insider Gaming",
+                "url": "https://insider-gaming.com/team-liquid-confirms-valorant-2027-roster/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "次の大きな調整は現地時間1月5日のミッドシーズンアップデート。CS版の不正デバイス対策は、今後1週間の追加BANに注目です。",
+    "dates": [
+      "12/15〜20 IESF世界eスポーツ選手権（インドネシア）",
+      "12/18〜20 VALORANT Project Blender 2026: Phase 3",
+      "1/4 サイファー ミッドシーズンのパッチノート公開（現地時間）",
+      "1/5 ミッドシーズンアップデート（現地時間）",
+      "1/28〜31 ALGS Year 6 Championship（札幌）"
+    ],
+    "editorNote": "「Apexの大会」「チームと選手」は日英で言葉を変えて3回以上探しましたが、24時間以内に確認できる発表が無く空にしました。日本eスポーツアワードのファン投票中間発表（ゲーム賞の上位5作にApex、大会賞の上位5件にALGS）は元の発表が15日午前、VCT Pacific KickoffのZETA対CRの組み合わせは記事が14日付のため外しました。プロ選手によるFOV設定の検証は、本人が推定としているため見送りました。"
+  },
+  {
     "date": "2026-12-16",
     "weekday": "水",
     "coverage": "直近24時間分",
