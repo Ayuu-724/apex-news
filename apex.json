@@ -1,5 +1,90 @@
 [
   {
+    "date": "2026-12-16",
+    "weekday": "水",
+    "coverage": "直近24時間分",
+    "headline": "Split 2開幕、パッチノートは出ず",
+    "hitokoto": "ランクSplit 2が日本時間16日3時に始まりランクはリセット。ただしバランス調整のパッチノートは出ておらず、調整は1月という声が出ています。",
+    "sections": [
+      {
+        "key": "update",
+        "stories": [
+          {
+            "title": "ランクSplit 2が開幕、リセットのみでパッチノートは無し",
+            "body": "シーズン31のSplit 2が日本時間12月16日午前3時（太平洋時間15日午前10時）に始まり、ランクがリセットされた。一方で公式のパッチノートは出ておらず、海外ユーザーからは「今回はランクの区切りだけで、調整は1月初めにまとめて来る」という投稿が出ている。C.A.R.・ネメシス・クリプトの弱体化は10〜11日の更新ですでに入っており、当面はその環境のままランクを回すことになりそうだ。",
+            "caution": "「調整は1月」はユーザー投稿の紹介で、Respawnの公式発表ではありません。",
+            "sources": [
+              {
+                "name": "えぺタイムズ",
+                "url": "https://apexlegends-leaksnews.com/kqj4z7y/"
+              },
+              {
+                "name": "えぺタイムズ",
+                "url": "https://apexlegends-leaksnews.com/apex-20261216-080259/"
+              },
+              {
+                "name": "えぺタイムズ",
+                "url": "https://apexlegends-leaksnews.com/apex-20261216-080357/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "Apexの実写映画、デヴィッド・リーチ監督で企画と報道",
+            "body": "『デッドプール2』などのデヴィッド・リーチ監督がApex Legendsの実写映画を手がける方向だと、映画業界ニュースレター「The InSneider」が15日に報じた。脚本はマーク・グッゲンハイム、製作はEAとリーチ監督の87North、CAAが配給先を探している段階という。ComicBook.comは、監督の別作品の予定から公開は早くても2028年後半と見ている。",
+            "caution": "報道ベースで、EA・Respawnの公式発表はまだありません。",
+            "sources": [
+              {
+                "name": "ComicBook.com",
+                "url": "https://comicbook.com/movies/news/apex-legends-movie-recruits-john-wick-director-to-adapt-ea-video-game/"
+              },
+              {
+                "name": "えぺタイムズ",
+                "url": "https://apexlegends-leaksnews.com/57r9sj9/"
+              }
+            ],
+            "more": [
+              {
+                "label": "元の報道（The InSneider）",
+                "url": "https://www.theinsneider.com/p/apex-legends-movie-david-leitch-electronic-arts-video-game-netflix-review-bad-day-cameron-diaz"
+              }
+            ]
+          },
+          {
+            "title": "IESF世界eスポーツ選手権がインドネシアで競技開始",
+            "body": "国際eスポーツ連盟（IESF）の世界eスポーツ選手権2026（WEC26）が、インドネシア・バンテンのICE BSD Cityで12月15〜20日の日程で始まった。CS2、Dota 2、eFootball、モバイルレジェンド、PUBG MOBILEなど7競技で国別に争い、賞金総額は50万ドル。CS2初日はルーマニアがモンゴルを1-0で下すなど、各国が白星発進した。",
+            "sources": [
+              {
+                "name": "IESF WEC26",
+                "url": "https://wec.iesf.org/editions/wec-2026/news"
+              },
+              {
+                "name": "Esports News UK",
+                "url": "https://esports-news.co.uk/2026/12/15/romania-beat-mongolia-in-43-minute-opener-at-iesf-world-championship-2026/"
+              }
+            ],
+            "more": [
+              {
+                "label": "開会式の公式記事",
+                "url": "https://wec.iesf.org/editions/wec-2026/news/wec26-opening-ceremony"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "Split 2はSplit 1終盤と同じ武器環境でスタート。本格的な調整は公式のパッチノートが出るまで様子見です。",
+    "dates": [
+      "12/15〜20 IESF世界eスポーツ選手権（インドネシア）",
+      "12/22 Year End Pack Sale開始とされる（リーク情報）"
+    ],
+    "editorNote": "ALGS・チームと選手の欄は、24時間以内に確認できる発表が見つからず空にしました。CS2メジャー決勝（FURIAがNAVIに3-1で優勝、13日）、Fnaticの新オーナー体制（14日発表）、公式のC.A.R.・ネメシス弱体化の使用率データ公開と接続障害の告知（いずれも米国時間14日）は、元の発表が期間外のため外しました。"
+  },
+  {
     "date": "2026-12-13",
     "weekday": "日",
     "coverage": "直近24時間分",
