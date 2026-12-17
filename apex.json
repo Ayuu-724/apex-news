@@ -1,5 +1,104 @@
 [
   {
+    "date": "2026-12-18",
+    "weekday": "金",
+    "coverage": "直近24時間分",
+    "headline": "チーター戦で失ったRP、返還へ",
+    "hitokoto": "Respawnが、チーターのいる試合で失ったRPを返す仕組みを開発中だと明かしました。目標は2027年2月のシーズン32です。明日からはUNLIMITのPeace選手が主宰する「Peace祭」も始まります。",
+    "sections": [
+      {
+        "key": "algs",
+        "stories": [
+          {
+            "title": "Peace祭が明日開幕、全40チームが2日間対戦",
+            "body": "UNLIMITのPeace選手が主宰するイベント「Peace祭」が12月19日・20日に開かれる。17日にはミラティブとUNLIMITが、コミュニティ大会「LIMIT BREAK杯」の上位3チームと、Mirrativの配信ランキングで選ばれた1チームの出場を発表した。プロや人気ストリーマーと一般勢が同じ舞台に立つ全40チームの大会だ。配信は19日が16:30、20日が14:30から。予選を抜けた20チームが、マッチポイント制の決勝に進む。",
+            "sources": [
+              {
+                "name": "ミラティブ（PR TIMES）",
+                "url": "https://prtimes.jp/main/html/rd/p/000000225.000033025.html"
+              },
+              {
+                "name": "VTuber Game Navi",
+                "url": "https://karan-room.com/peace-fes-2026/"
+              }
+            ],
+            "more": [
+              {
+                "label": "出場チームの一覧と大会ルールのまとめ（非公式）",
+                "url": "https://karan-room.com/peace-fes-2026/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "update",
+        "stories": [
+          {
+            "title": "チーター戦で失ったRPを返還へ、目標はシーズン32",
+            "body": "Respawnが、チーターのいる試合で失ったRPを返す仕組みを開発していると明かした。現地時間16日のアンチチート報告に付いたRedditのコメントに、Apex公式アカウントが答えた。これまでの対策はBANとRP剥奪が中心で、実現すれば被害を受けた側の救済になる。目標は2027年2月のシーズン32だが、テストが必要で時期は確定していない。計算方法や、どこまでさかのぼるかも未発表だ。",
+            "caution": "時期は公式が「目標」としている段階で、変わる可能性があります。",
+            "sources": [
+              {
+                "name": "Pley.gg",
+                "url": "https://pley.gg/apex-legends/respawn-plan-rp-refunds-for-games-lost-to-cheaters/"
+              }
+            ],
+            "more": [
+              {
+                "label": "もとになった公式のアンチチート報告（英語）",
+                "url": "https://steamcommunity.com/games/1172470/announcements/detail/675140507765047877"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "Team Heretics、VALORANTに3選手を追加",
+            "body": "Team Hereticsが現地時間17日、『VALORANT』部門にchloric、Jamelinho213、hiroの3人を加えると発表した。chloricはIGLを務め、残留するRieNsとbenjyfishyに合流する。2026年のVCT EMEA Stage 1を制したチームだが、9月以降に3人が抜けていた。次の舞台は1月14日にベルリンで始まるVCT EMEA Kickoffで、1回戦はBarça eSportsと当たる。",
+            "caution": "3人の加入は、Riotの承認待ちと発表されています。",
+            "sources": [
+              {
+                "name": "Pley.gg",
+                "url": "https://pley.gg/valorant/heretics-announce-hiro-jamelinho213-and-chloric-for-vct-2027/"
+              }
+            ]
+          },
+          {
+            "title": "Fnaticのファン出資200万ポンド超、戻らない見込み",
+            "body": "2020年にFnaticへ出資したファンに対し、仲介したCrowdcubeが現地時間16日、株主への返金は見込めないと通知した。集まった額は200万ポンドを超える。Fnaticの事業は14日に、担保を持つ貸し手が率いるグループへ売却され、親会社は経営破綻の手続きに入っている。ファンの持つ普通株は、返済の順番が債権者や優先株より後になる。ロスターは新体制に引き継がれ、競技活動は続く。",
+            "sources": [
+              {
+                "name": "Pley.gg",
+                "url": "https://pley.gg/cs2/crowdcube-tells-fnatics-fan-investors-to-expect-no-return/"
+              }
+            ],
+            "more": [
+              {
+                "label": "Fnatic買収の経緯（日本語）",
+                "url": "https://www.negitaku.org/news/n-28011"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "RP返還は早くても2月のシーズン32からの見込みで、今のスプリットで失ったRPが対象になるかは分かっていません。週末はPeace祭、19日16:30から配信です。",
+    "dates": [
+      "12/18 20:00 Peace祭 スクリム最終日",
+      "12/19 16:30〜・12/20 14:30〜 Peace祭 本戦配信",
+      "12/19 JIKEI COM 全国高校生大会 オンライン予選",
+      "12/15〜20 IESF世界eスポーツ選手権（インドネシア）",
+      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+      "1/5 ミッドシーズンアップデート（現地時間）",
+      "1/28〜31 ALGS Year 6 Championship（札幌）"
+    ],
+    "editorNote": "「チームと選手」は日英で言葉を変えて3回以上探しましたが、期間内に確認できる発表が無く空にしました。Apexの不正対策BANは昨日の号で載せたため、新しく分かったRP返還だけを扱いました。海外のキーマウ限定大会（日本時間19日5:30開始とされる）は、告知元のRedditを開けず見送りました。eスポーツ視聴者数ランキング（発表15日）、ESLの新シード制（同16日18時ごろ）、ぷよぷよ金メダリストの都知事訪問（14日）は、元の発表や出来事が期間より前のため外しました。"
+  },
+  {
     "date": "2026-12-17",
     "weekday": "木",
     "coverage": "直近24時間分",
