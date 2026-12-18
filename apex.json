@@ -1,5 +1,79 @@
 [
   {
+    "date": "2026-12-19",
+    "weekday": "土",
+    "coverage": "直近24時間分",
+    "headline": "Apexは動きなし、R6は賞金を大幅減",
+    "hitokoto": "この24時間、Apexの大会・移籍・アップデートに新しい発表はありませんでした。今日16:30からはPeace祭の本戦です。eスポーツ全体では、R6の賞金削減とOGのCS2運営会社の破産という厳しい話と、2028年ラスベガスメジャーという大きな話が同じ日に並びました。",
+    "sections": [
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "R6 Esports、2027年は全階層で賞金減 メジャーは16チームに",
+            "body": "Ubisoftは2027年シーズンのレインボーシックス シージ競技シーンについて、賞金を全階層で減らすと発表した。Six Invitational 2028は300万ドルから200万ドル、メジャーは60万ドルから45万ドルになる。メジャーはプレイインを廃止して20チームから16チームに縮小し、5つの地域リーグに各3枠、残る1枠はSix Invitational 2027で最も成績の良かった地域に与えられる。Ubisoftは「簡単な決定ではなかった」とし、シーズン中も見直しを続けるとしている。",
+            "sources": [
+              {
+                "name": "SiegeGG",
+                "url": "https://siege.gg/news/first-look-at-rainbow-six-siege-esports-year-12-ubisoft-reveal-prize-pool-and-format-changes"
+              },
+              {
+                "name": "Inven Global",
+                "url": "https://www.invenglobal.com/articles/30232/ubisoft-cuts-rainbow-six-esports-prize-pools-and-trims-2027-majors-to-16-teams"
+              }
+            ]
+          },
+          {
+            "title": "OGのCS2運営会社が破産、官報公告で判明",
+            "body": "OGのCS2チームを運営するデンマーク法人OG CS ApSが12月16日に破産手続きに入ったことが、18日付の官報公告で分かった。申し立ては12月2日に裁判所へ届いており、誰が申し立てたかは公告に書かれていない。親会社のOG Esports A/S（Dota 2でThe International 2018・2019を優勝）には破産公告は出ていない。債権者は公告から4週間以内に管財人へ届け出ることになる。",
+            "caution": "デンマークの官報公告をもとにしたpley.ggの報道で、OG公式の発表ではありません。",
+            "sources": [
+              {
+                "name": "pley.gg",
+                "url": "https://pley.gg/cs2/og-counter-strike-company-declared-bankrupt/"
+              }
+            ]
+          },
+          {
+            "title": "CS2、2028年11月にラスベガスでメジャー開催 決勝は新球場",
+            "body": "BLASTは現地時間12月17日、2028年のCS2メジャーをラスベガスで開くと発表した。期間は2028年11月17日〜12月3日で、決勝ステージ（11月30日〜12月3日）はMLBアスレチックスの新球場（3万席＋立ち見3,000）で行う。賞金総額は125万ドル。BLASTは延べ10万人超の来場を見込み、北米のeスポーツイベントとして過去最大になるとしている。大会形式や日程の詳細、チケットは2027年に発表される。",
+            "sources": [
+              {
+                "name": "BLAST.tv",
+                "url": "https://blast.tv/cs/news/blast-to-host-major-in-las-vegas-2028"
+              }
+            ]
+          },
+          {
+            "title": "IESF世界選手権、MLBB女子はインドネシアが3連覇",
+            "body": "インドネシア・バンテンで開催中のIESF世界eスポーツ選手権（WEC26）で12月18日、Mobile Legends: Bang Bang女子の決勝が行われ、開催国インドネシアがエジプトを3-2で下して3連覇した。今大会で最初に決まった世界タイトルになる。インドネシアは2-0から2-2に追いつかれ、第5ゲームで決着をつけた。19日にeFootball、CS2女子、PUBG Mobile、20日にDota 2、CS2、MLBBの決勝が行われる。",
+            "sources": [
+              {
+                "name": "IESF World Esports Championship",
+                "url": "https://wec.iesf.org/editions/wec-2026/news/mlbbw-champs-wec26"
+              }
+            ],
+            "more": [
+              {
+                "label": "WEC26公式のニュース一覧（各日の結果まとめ）",
+                "url": "https://wec.iesf.org/editions/wec-2026/news"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "Apexは年内の大きな更新予定がなく、次の節目は1月4日のパッチノートと1月5日のミッドシーズンアップデートです。この週末はPeace祭の結果に注目。",
+    "dates": [
+      "12/19 16:30〜・12/20 14:30〜 Peace祭 本戦配信",
+      "12/19・20 IESF世界eスポーツ選手権 各種目の決勝（インドネシア）",
+      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+      "1/5 ミッドシーズンアップデート（現地時間）",
+      "1/28〜31 ALGS Year 6 Championship（札幌）"
+    ],
+    "editorNote": "「Apexの大会」「チームと選手」「ゲームの更新」は、日本語・英語で言葉を変えて探し、Steamの公式ニュース一覧も確認しましたが、この24時間の新しい発表が見つからなかったため空にしました（Steamの最新投稿は12月16日のアンチチート報告で掲載済み）。Peace祭は開催前で新しい進展が無いため予定欄だけに載せています。JD GamingのTarzan・Creme加入（12月17日発表）と、Fakerが大賞を受けたHigh1 Esports Awards（12月17日開催）は、期間より前の出来事のため外しました。"
+  },
+  {
     "date": "2026-12-18",
     "weekday": "金",
     "coverage": "直近24時間分",
