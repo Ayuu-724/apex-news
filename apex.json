@@ -1,5 +1,92 @@
 [
   {
+    "date": "2026-12-20",
+    "weekday": "日",
+    "coverage": "直近24時間分",
+    "headline": "Peace祭、今夜マッチポイント決勝",
+    "hitokoto": "Peace祭はDAY1を終え、ロビーAはalelu、ロビーBは目指せ100万円が首位。今日15時からの予選ラウンド2と18時30分からの決勝で優勝が決まります。",
+    "sections": [
+      {
+        "key": "algs",
+        "stories": [
+          {
+            "title": "Peace祭DAY1、aleluと目指せ100万円がロビー首位",
+            "body": "Peace祭の予選ラウンド1が12月19日に行われ、ロビーAはaleluが59pt、ロビーBは目指せ100万円が58ptで首位に立った。2位はわくだんぼーるとジンギスカン食べ隊がともに56pt。個人成績は最多キルがドラミンの20キル、最多ダメージがゆらりまんの10,692。ポイントは今日15時からのラウンド2に持ち越され、各ロビー上位10チームが18時30分開始予定の50ptマッチポイント決勝に進む。",
+            "caution": "順位とポイントは、UNLIMIT公式Xの発表をもとにした非公式まとめ記事で確認したものです。",
+            "sources": [
+              {
+                "name": "VTuber Game Navi",
+                "url": "https://karan-room.com/peace-fes-2026-results/"
+              }
+            ],
+            "more": [
+              {
+                "label": "全40チームのメンバーとロビー分け、ルール、配信先の一覧",
+                "url": "https://karan-room.com/peace-fes-2026/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "VCT Americas最後のKickoff枠はYFP、代役saadhakで突破",
+            "body": "VALORANTのVCT Americas Kickoff LCQは現地18日夜にサンパウロで決勝が行われ、YFPがLEONESを3-1で下して12番目の最後の出場枠を得た。IGLのflyuhのビザが間に合わず、saadhakを代役に入れての優勝だった。Kickoffは1月14日開幕で、YFPは初戦でKRÜ Esportsと当たる。上位3チームがMasters Seoulに進む。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/valorant/yfp-beat-leones-3-1-to-take-the-last-kickoff-spot/"
+              }
+            ]
+          },
+          {
+            "title": "CS2、Fnaticなど4チームがESL Pro League出場権",
+            "body": "ESL Challenger League Season 52の各地域決勝が12月18〜19日に行われ、欧州はFnaticがmagicを3-1で破った。北米はVoca、南米はDENDELE、アジア太平洋はex-Alter Egoが勝ち、4チームがESL Pro League Season 25の出場権を得た。Fnaticは貸し手から管理手続きを申し立てられている最中の突破になる。本大会は2027年3月5〜15日にストックホルムで16チーム、賞金総額125万ドルで行われる。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/fnatic-voca-dendele-and-ex-alter-ego-win-pro-league-places/"
+              }
+            ]
+          },
+          {
+            "title": "CS2のWildcard、収益未達で選手契約を見直し",
+            "body": "北米のWildcardが12月1日から全選手をベンチに置き、2027年の契約を再交渉しているとDust2.usが報じた。CEOのJohn Griffin氏は、収益が社内の想定に届かなければオフシーズンに契約を見直すとチームに伝えていたと認めている。IGLのnEMANHAは17日、他チームの話を聞く許可を得たとXに書いた。メジャーのステッカー収入が落ちるなか、中堅チームの待遇が下がる例になる。",
+            "caution": "ベンチ入りの経緯は関係者の話にもとづくDust2.usの報道で、Pleyの記事経由で確認したものです。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/wildcard-reopen-player-contracts-as-revenue-falls-short/"
+              }
+            ]
+          },
+          {
+            "title": "Riot、2026年のVCTチームへのデジタルグッズ分配は9,600万ドル",
+            "body": "RiotのVALORANT eスポーツ責任者Leo Faria氏が12月18日付のシーズン総括の書簡で、2026年にゲーム内アイテムの売上からVCTチームへ9,600万ドルを分配したと明かした。リーグ開始からの分配総額は3億9,000万ドルにのぼる。2027年からは非パートナーチームにも出場に応じた支払いがあり、勝ち続けたオープンチームは賞金を除いて1シーズン100万ドル超を得られるとしている。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/valorant/riot-paid-vct-teams-96m-from-digital-goods-in-2026/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "Apex本体は公式の新しい発表なし。今日はPeace祭の決勝だけ追えば十分で、50pt到達後にチャンピオンを取ったチームが優勝です。",
+    "dates": [
+      "12/20 15:00 Peace祭 予選ラウンド2／18:30 マッチポイント決勝（配信は14:30〜）",
+      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+      "1/5 ミッドシーズンアップデート（現地時間）",
+      "1/14 VCT Americas Kickoff 開幕（サンパウロ）",
+      "1/28〜31 ALGS Year 6 Championship（札幌）",
+      "3/5〜15 CS2 ESL Pro League Season 25（ストックホルム）"
+    ],
+    "editorNote": "「チームと選手」「ゲームの更新」は空です。EA公式ニュース、EAA、えぺタイムズ、PleyのApex欄を確認しましたが、この24時間に新しい発表や移籍の記事は見つかりませんでした（Liquipediaは自動アクセスを拒否され確認できず）。NASEF高校選手権のスト6団体（N高等学校が優勝）は記事が19日公開でも大会が12月13日だったため外しました。NAVIとFaZeのTwistzz交渉は未確定の移籍話のため外しました。"
+  },
+  {
     "date": "2026-12-19",
     "weekday": "土",
     "coverage": "直近24時間分",
