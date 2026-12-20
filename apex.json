@@ -1,5 +1,88 @@
 [
   {
+    "date": "2026-12-21",
+    "weekday": "月",
+    "coverage": "週末を含む72時間分",
+    "headline": "Peace祭、きんぐだむが優勝",
+    "hitokoto": "Peace祭は予選ロビーB5位通過の「きんぐだむ」が、決勝で最初にマッチポイントを点灯させてそのまま優勝しました。チーム移籍とゲーム更新は週末に新しい動きがありませんでした。",
+    "sections": [
+      {
+        "key": "algs",
+        "stories": [
+          {
+            "title": "Peace祭、きんぐだむがマッチポイント決勝を制す",
+            "body": "12月20日のPeace祭決勝は、きんぐだむ（かつきんぐ・わしん・しろくまのぶらん）が71ポイントで優勝し、賞金60万円を獲得しました。予選はロビーB5位通過でしたが、50ptマッチポイント制の決勝で最初に点灯させています。2位はチームwayachang（60pt）、3位はチームXtsuvi（55pt）、MVPは「ほのたんヅ」の西村ほのかさんでした。予選首位通過の1RKは8位、ジンギスカン食べ隊は6位に終わっています。",
+            "caution": "公式発表そのものではなく、UNLIMIT公式Xの画像をもとにした大会まとめサイトの集計です。",
+            "sources": [
+              {
+                "name": "VTuber Game Navi",
+                "url": "https://karan-room.com/peace-fes-2026-results/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "CS2、s1mpleのBC.GameがeXTREMESLANDを無敗で優勝",
+            "body": "12月20日、上海のZOWIE eXTREMESLAND Asia Open決勝でBC.Game（大会登録名はGOSH）がTYLOOを2-0（Inferno 13-2、Cache 13-8）で下し、マップを1つも落とさず優勝しました。s1mpleは決勝で37キル11デスを記録しています。11月25日にシンガポールメジャーを0勝3敗で敗退してから1か月足らずでの立て直しです。賞金は総額15万ドルのうち7万ドルで、Valveのランキングは暫定で36位に上がりました。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/s1mple-stars-as-bc-game-sweep-tyloo-for-extremesland-title/"
+              }
+            ]
+          },
+          {
+            "title": "VALORANT、100 ThievesがSEN City Classicを全勝で通過",
+            "body": "Sentinels主催の4チーム招待大会SEN City Classicで、100 Thievesが主催のSentinelsを13-1、13-4で破り、グループを3戦全勝・6マップ無敗で終えました。Timotinoがこの試合39キル22デスでトップの成績です。準決勝と決勝は日本時間21日午前に予定されています。1月14日開幕のVCT Americas Kickoffに向けた調整試合という位置づけです。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/valorant/100-thieves-rout-hosts-sentinels-to-go-unbeaten-at-sen-city-classic/"
+              }
+            ]
+          },
+          {
+            "title": "HLTV Awards 2026、7部門の候補を発表",
+            "body": "HLTVは12月19日、パネル投票で決めるHLTV Awards 2026の候補を発表しました。AWPer、Opener、Closer、Support、IGL、Coach、Highlightの7部門で各10候補です。AWPer部門には今年の両メジャーMVPであるm0NESYとmolodoy、それにZywOoが並びました。最終候補は1月2日に発表され、受賞者は1月9日にベオグラードの授賞式で決まります。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/both-major-mvps-up-for-awper-of-the-year-as-hltv-awards-2026-nominees-are-named/"
+              }
+            ]
+          },
+          {
+            "title": "FaZe共同オーナー、CS部門の立て直しを表明",
+            "body": "FaZeの共同オーナーKaysanが12月18日夜から19日にかけてXでファンの批判に答え、CS部門の決定には関わってこなかったとしたうえで「立て直す」と述べました。FaZeはValveのランキングで1月の7位から12月7日付で31位まで落ち、シンガポールメジャーはStage 1を1勝3敗で敗退しています。TwistzzにはNAVI、frozenにはFalconsへの移籍話が出ており、次の大会は1月14日開始のBLAST Bounty 2027 Season 1です。",
+            "caution": "Twistzzとfrozenの移籍は報道と関係者情報の段階で、どのチームも正式には認めていません。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/fazes-kaysan-ive-sat-back-and-watched-this-s-burn-for-far-too-long/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "Apex本体は年内の大きな更新を終えており、次の山は1月5日のミッドシーズンアップデートと1月28日からのALGS Championshipです。",
+    "dates": [
+      "12/21午前 VALORANT SEN City Classic 準決勝・決勝（日本時間）",
+      "1/2 HLTV Awards 最終候補発表",
+      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+      "1/5 ミッドシーズンアップデート（現地時間）",
+      "1/9 HLTV Awards 授賞式（ベオグラード）",
+      "1/14 VCT Americas Kickoff 開幕（サンパウロ）",
+      "1/28〜31 ALGS Year 6 Championship（札幌）",
+      "2/21 V最協Apexシーズン7 本戦"
+    ],
+    "editorNote": "「チームと選手」と「ゲームの更新」は日本語・英語で探し直しても、この72時間に新しい発表が見つからず空にしました（Apexの公式更新は12月16日のアンチチート報告が最新で、掲載済み）。CS2のSashiによるAnlelele売却は、移籍先が未発表のため見送りました。"
+  },
+  {
     "date": "2026-12-20",
     "weekday": "日",
     "coverage": "直近24時間分",
