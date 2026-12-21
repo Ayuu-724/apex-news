@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-22",
+    "weekday": "火",
+    "coverage": "直近24時間分",
+    "headline": "開発が年末あいさつ、次は1月の更新",
+    "hitokoto": "Apexは年末モードに入り、開発チームがあいさつ動画で2027年の計画に触れました。大会と移籍の新しい発表は無く、次の動きは1月5日のミッドシーズンアップデートです。",
+    "sections": [
+      {
+        "key": "update",
+        "stories": [
+          {
+            "title": "開発チームが年末あいさつ動画、2027年の計画に言及",
+            "body": "Apex公式が日本時間12月22日、開発チーム4人による約37秒の年末あいさつ動画を公開しました。フランチャイズディレクターのJosh Bridge氏は「2027年に向けた計画に力を入れて取り組んできた」と話しましたが、中身は明かしていません。公式が発表済みの次の予定は1月5日（現地時間）のミッドシーズンアップデートで、パッチノートは前日の1月4日に公開されます。",
+            "sources": [
+              {
+                "name": "えぺタイムズ",
+                "url": "https://apexlegends-leaksnews.com/hjg1u25/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "Twitchの次期CEO、数年ぶりにApexをプレイ",
+            "body": "Twitchの次期CEO、Stephen Gillett氏が日本時間12月21日、数年ぶりにApexをプレイしたとXに投稿しました。「気に入った。また普段遊ぶゲームに加えようか考えている」としており、画像のプレイ時間は340時間13分でした。配信するかどうかには触れておらず、Twitchでの扱いが変わる話でもありません。就任は2027年1月の予定で、NiceWigg氏は1月末の札幌のLANを見てほしいと返信しています。",
+            "caution": "個人のX投稿の紹介で、TwitchやEAの公式発表ではありません。",
+            "sources": [
+              {
+                "name": "えぺタイムズ",
+                "url": "https://apexlegends-leaksnews.com/gh6rgu3/"
+              }
+            ]
+          },
+          {
+            "title": "CS2、HooXiがAstralisを退団しフリーに",
+            "body": "Astralisは12月21日、IGLのHooXiが18か月で退団したとXで発表しました。クラブは、メジャーへの復帰と2019年以来となるLANでの優勝に貢献したと感謝を伝えています。HooXiは10月9日にベンチへ下がっており、当時は年末までの契約の延長条件で合意できなかったと書いていました。31歳の本人はフリーエージェントになり、次の所属先はまだ出ていません。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/hooxi-leaves-astralis-a-better-place-than-when-i-joined/"
+              }
+            ]
+          },
+          {
+            "title": "VALORANT、babybayがWeibo Gamingに正式加入",
+            "body": "Weibo Gamingは12月21日、元G2 Esportsのbabybayの加入をXで発表しました。VCT Chinaのパートナーチームとして迎える最初のシーズンに向けた補強です。5日前には両者の話し合いが止まっているとの報道が出ていましたが、本人は発表の直後に、中国でプレーするために来たと投稿してうわさを否定しました。契約期間は発表されていません。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/valorant/babybay-officially-joins-weibo-gaming/"
+              }
+            ]
+          },
+          {
+            "title": "VALORANT、EDGがRossyら3人を獲得",
+            "body": "EDward Gamingは12月21日、Rossy、iamgrq、yosemiteの3人と2027年のVCTシーズンに向けて契約したとWeiboで発表しました。ENVYから来るRossyがIGLを務め、2024年にT1で指導を受けたAutumnヘッドコーチと再び組みます。2024年のChampionsを制した5人はすでに全員がチームを離れており、Jieni7とstewを加えた新しい5人で臨みます。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/valorant/edg-sign-rossy-iamgrq-yosemite-vct-2027/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "Apexの公式発表は年明けまで少なくなりそうです。1月4日のパッチノート公開と、1月28日からのALGS Championship（札幌）を覚えておきましょう。",
+    "dates": [
+      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+      "1/5 ミッドシーズンアップデート（現地時間）",
+      "1/14 VCT Americas Kickoff 開幕（サンパウロ）",
+      "1/28〜31 ALGS Year 6 Championship（札幌）",
+      "2/21 V最協Apexシーズン7 本戦"
+    ],
+    "editorNote": "「Apexの大会」「チームと選手」は日本語・英語で言葉を変えて探し、Pley・EA公式フォーラム・えぺタイムズ・VTuber Game Naviも確認しましたが、この24時間の新しい発表が見つからず空にしました。年末セールのリーク（リーカーの投稿は日本時間12月20日）と、CS2のFISSURE Playground 5（発表は12月20日）は、元の発表が期間より前の可能性があるため外しました。LoLのCyanide氏の訃報とVALORANTのBONK失格は、検索に出たものの10〜11月の出来事でした。"
+  },
+  {
     "date": "2026-12-21",
     "weekday": "月",
     "coverage": "週末を含む72時間分",
