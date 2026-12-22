@@ -1,5 +1,100 @@
 [
   {
+    "date": "2026-12-23",
+    "weekday": "水",
+    "coverage": "直近24時間分",
+    "headline": "Fnaticが3名放出、ロスター刷新へ",
+    "hitokoto": "FnaticがKernel garcia、ILY、YunDコーチの脱退を発表し、Apex部門は続けたうえでロスターを作り直す。新メンバーの発表は1月以降。",
+    "sections": [
+      {
+        "key": "algs",
+        "stories": [
+          {
+            "title": "札幌で学校対抗Apex大会、世界大会の4日前に開催",
+            "body": "FENNELを運営するFennelが、1月24日に札幌で「GCEXPO 2027 feat. ALGS Sapporo」を開くと発表した。Apexの学校対抗戦は高校生の部と大学・専門学校の部で各16チーム、形式は3対3のトーナメント（予定）。1月28〜31日のALGS Championshipに合わせた催しで、約20社が出展する合同企業説明会や学生の作品展示もある。応募は特設サイトで受け付けている。",
+            "sources": [
+              {
+                "name": "eスポーツニュースジャパン",
+                "url": "https://esportsnewsjapan.jp/fennel-gcexpo-2027-algs-sapporo/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "team",
+        "stories": [
+          {
+            "title": "Fnatic、Kernel garcia・ILY・YunDコーチが脱退",
+            "body": "Fnaticの日本公式アカウントが12月22日、Apex部門からKernel garcia、ILY、YunDコーチの3名が脱退すると発表した。あわせて出した「Fnatic Apexの今後について」ではロスターを刷新すると説明し、競技シーンには残るとしている。FnaticはLCQ APAC Northで敗退し、札幌のALGS Championshipには出場しない。新しいロスターは来月以降に順次発表され、3名の行き先や、10月に加入したChromの去就は明かされていない。",
+            "sources": [
+              {
+                "name": "えぺタイムズ",
+                "url": "https://apexlegends-leaksnews.com/q1ncnvl/"
+              },
+              {
+                "name": "TalkEsport",
+                "url": "https://www.talkesport.com/news/apex-legends/fnatic-apex-kernel-garcia-ily-yund-leave-roster/"
+              }
+            ],
+            "more": [
+              {
+                "label": "Fnaticが新オーナーに買収された12月14日の発表のまとめ",
+                "url": "https://apexlegends-leaksnews.com/gl3wakx/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "CS2、StaehrもAstralis退団へ 1月のPGL Bucharestが最後",
+            "body": "Astralisは、Staehrが1月のPGL Bucharestを最後にチームを離れると認めた。在籍は3年半で、移籍先としてはFalconsの名前が挙がっている。IGLのHooXiの退団に続く主力の離脱で、Astralisは大会後にロスターを組み直すことになる。",
+            "caution": "Falconsへの移籍は報道段階で、公式発表ではありません。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/astralis-confirm-staehr-exit-after-one-last-event-in-bucharest/"
+              }
+            ]
+          },
+          {
+            "title": "VCT China Kickoffの組み合わせ決定、BLGはTraceと初戦",
+            "body": "VCT China Kickoff 2027の組み合わせが決まり、SmoggyのいるBilibili Gamingは初戦でCHICHOOとnobodyのいるTrace Esportsと当たる。大会は1月14〜31日で、上位3チームがMasters Seoulへ進む。Weibo GamingとEDGは新メンバーを加えた布陣で初戦を迎える。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/valorant/vct-china-kickoff-2027-draw/"
+              }
+            ]
+          },
+          {
+            "title": "HLTVの2026年トップ20、今日から1日1人ずつ発表",
+            "body": "CS2の年間ベストプレイヤーを決めるHLTV Top 20の発表が12月23日に始まる。20位から1日1人ずつ公開され、上位3人は1月9日にベオグラードで発表される。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/hltv-top-20-players-of-2026-every-name-as-it-is-revealed/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "Fnaticは撤退ではなく作り直し。APAC Northのオフシーズンの移籍は、1月の新ロスター発表から本格的に動きそうです。",
+    "dates": [
+      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+      "1/5 ミッドシーズンアップデート（現地時間）",
+      "1/9 HLTV Top 20 上位3人の発表（ベオグラード）",
+      "1/14〜31 VCT China Kickoff",
+      "1/24 GCEXPO 2027 feat. ALGS Sapporo（学校対抗Apex大会）",
+      "1/28〜31 ALGS Year 6 Championship（札幌）"
+    ],
+    "editorNote": "「ゲームの更新」は、直近24時間に公式の発表や新しいパッチが見つからなかったため空にしました。Pleyの3本は記事ページの要約と見出しで内容を確かめています。掲示板やRedditの話題をまとめた記事は、公式発表ではないので外しました。"
+  },
+  {
     "date": "2026-12-22",
     "weekday": "火",
     "coverage": "直近24時間分",
