@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-25",
+    "weekday": "金",
+    "coverage": "直近24時間分",
+    "headline": "Apexは静かな年末、LPLから2チーム離脱",
+    "hitokoto": "Apexはこの24時間、大会・移籍・更新のどれも新しい発表がありませんでした。ほかのゲームでは、LoLの中国リーグLPLからNIPとOMGが2027年の不参加を表明しています。",
+    "sections": [
+      {
+        "key": "esports",
+        "stories": [
+          {
+            "title": "LoL、NIPとOMGが2027年のLPLに不参加",
+            "body": "中国のLoLリーグLPLで、OMGが12月23日にWeiboで2027年の不参加を表明し、約2時間後にNIPの深圳部門も「運営計画の変更」を理由に続きました。NIPは11月末に選手全員とコーチを放出済みで、親会社は2025年に2億3810万ドルの赤字を出しています。どちらも恒久的な撤退かどうかは明言していません。空いた2枠は新規チームで埋まり、14チーム体制が続く見込みです。",
+            "caution": "空いた枠の行き先やリーグ側の承認は、記事の時点で公式に確認されていません。",
+            "sources": [
+              {
+                "name": "Esports.net",
+                "url": "https://www.esports.net/news/gaming/nip-and-omg-exit-2027-lpl-as-nip-writes-down-its-league-rights-by-41-3-million/"
+              }
+            ]
+          },
+          {
+            "title": "CS2、TYLOOがAWPerのJeeをベンチへ",
+            "body": "TYLOOが12月24日、AWPerのJeeをスタメンから外して非アクティブにすると発表しました。クラブと選手が話し合い、合意したうえでの決定としています。Jeeは2024年6月の加入から381マップに出場し、最後の試合はBC.Gameに0-2で敗れた12月20日のeXTREMESLAND決勝でした。後任のAWPerは未発表で、チームは4人のまま1月2〜4日のACL Challengerを迎えます。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/tyloo-bench-awper-jee-after-two-and-a-half-years/"
+              }
+            ]
+          },
+          {
+            "title": "CS2、LegacyがHUASOPEEKの獲得を正式発表",
+            "body": "ブラジルのLegacyが12月24日、9zからチリ出身のライフラーHUASOPEEKを獲得したと発表しました。10月に自ら希望してベンチに下がったn1ssimの枠を埋める補強で、チームは5人体制に戻ります。HUASOPEEKは今年、XSE Pro League広州で9zの優勝に貢献しMVPに選ばれた23歳です。初戦は1月17〜24日のPGL Bucharest 2027になる見込みで、契約期間は公表されていません。",
+            "sources": [
+              {
+                "name": "Pley",
+                "url": "https://pley.gg/cs2/legacy-make-huasopeek-signing-official/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "point": "Apexの次の動きは年明けです。1月4日のパッチノート公開と5日のミッドシーズンアップデート、そして1月28日からの札幌Championshipを押さえておけば十分です。",
+    "dates": [
+      "1/2〜4 CS2 ACL Challenger 2027 Season 1",
+      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+      "1/5 ミッドシーズンアップデート（現地時間）",
+      "1/6ごろ ストアの年末セール終了見込み",
+      "1/17〜24 CS2 PGL Bucharest 2027",
+      "1/24 GCEXPO 2027 feat. ALGS Sapporo（学校対抗Apex大会）",
+      "1/28〜31 ALGS Year 6 Championship（札幌）"
+    ],
+    "editorNote": "今日は3本だけです。「Apexの大会」「チームと選手」「ゲームの更新」は、日本語・英語で言葉を変えて探し、えぺタイムズ・Liquipediaの移籍一覧（12月16日が最後）・eスポーツニュースジャパンも確認しましたが、この24時間の新しい発表が見つからず空にしました。Steamの同時接続が減っているという話題は掲示板の書き込みだけで数字を確かめられず、FURIAのMajorトロフィーでmolodoyの名前の順が逆になっている件は発端が12月22日の投稿だったため、どちらも外しました。"
+  },
+  {
     "date": "2026-12-24",
     "weekday": "木",
     "coverage": "直近24時間分",
