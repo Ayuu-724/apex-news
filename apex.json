@@ -1,1450 +1,1524 @@
 [
-  {
-    "date": "2026-12-25",
-    "weekday": "金",
-    "coverage": "直近24時間分",
-    "headline": "Apexは静かな年末、LPLから2チーム離脱",
-    "hitokoto": "Apexはこの24時間、大会・移籍・更新のどれも新しい発表がありませんでした。ほかのゲームでは、LoLの中国リーグLPLからNIPとOMGが2027年の不参加を表明しています。",
-    "sections": [
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "LoL、NIPとOMGが2027年のLPLに不参加",
-            "body": "中国のLoLリーグLPLで、OMGが12月23日にWeiboで2027年の不参加を表明し、約2時間後にNIPの深圳部門も「運営計画の変更」を理由に続きました。NIPは11月末に選手全員とコーチを放出済みで、親会社は2025年に2億3810万ドルの赤字を出しています。どちらも恒久的な撤退かどうかは明言していません。空いた2枠は新規チームで埋まり、14チーム体制が続く見込みです。",
-            "caution": "空いた枠の行き先やリーグ側の承認は、記事の時点で公式に確認されていません。",
-            "sources": [
-              {
-                "name": "Esports.net",
-                "url": "https://www.esports.net/news/gaming/nip-and-omg-exit-2027-lpl-as-nip-writes-down-its-league-rights-by-41-3-million/"
-              }
-            ]
-          },
-          {
-            "title": "CS2、TYLOOがAWPerのJeeをベンチへ",
-            "body": "TYLOOが12月24日、AWPerのJeeをスタメンから外して非アクティブにすると発表しました。クラブと選手が話し合い、合意したうえでの決定としています。Jeeは2024年6月の加入から381マップに出場し、最後の試合はBC.Gameに0-2で敗れた12月20日のeXTREMESLAND決勝でした。後任のAWPerは未発表で、チームは4人のまま1月2〜4日のACL Challengerを迎えます。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/tyloo-bench-awper-jee-after-two-and-a-half-years/"
-              }
-            ]
-          },
-          {
-            "title": "CS2、LegacyがHUASOPEEKの獲得を正式発表",
-            "body": "ブラジルのLegacyが12月24日、9zからチリ出身のライフラーHUASOPEEKを獲得したと発表しました。10月に自ら希望してベンチに下がったn1ssimの枠を埋める補強で、チームは5人体制に戻ります。HUASOPEEKは今年、XSE Pro League広州で9zの優勝に貢献しMVPに選ばれた23歳です。初戦は1月17〜24日のPGL Bucharest 2027になる見込みで、契約期間は公表されていません。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/legacy-make-huasopeek-signing-official/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Apexの次の動きは年明けです。1月4日のパッチノート公開と5日のミッドシーズンアップデート、そして1月28日からの札幌Championshipを押さえておけば十分です。",
-    "dates": [
-      "1/2〜4 CS2 ACL Challenger 2027 Season 1",
-      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
-      "1/5 ミッドシーズンアップデート（現地時間）",
-      "1/6ごろ ストアの年末セール終了見込み",
-      "1/17〜24 CS2 PGL Bucharest 2027",
-      "1/24 GCEXPO 2027 feat. ALGS Sapporo（学校対抗Apex大会）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）"
-    ],
-    "editorNote": "今日は3本だけです。「Apexの大会」「チームと選手」「ゲームの更新」は、日本語・英語で言葉を変えて探し、えぺタイムズ・Liquipediaの移籍一覧（12月16日が最後）・eスポーツニュースジャパンも確認しましたが、この24時間の新しい発表が見つからず空にしました。Steamの同時接続が減っているという話題は掲示板の書き込みだけで数字を確かめられず、FURIAのMajorトロフィーでmolodoyの名前の順が逆になっている件は発端が12月22日の投稿だったため、どちらも外しました。"
-  },
-  {
-    "date": "2026-12-24",
-    "weekday": "木",
-    "coverage": "直近24時間分",
-    "headline": "ドーサルダガーに色違いのリーク",
-    "hitokoto": "Apexは大会も移籍も動きがなく、話題はストアまわりだけでした。ゴジラコラボの格闘スキンに色違いが出るというリークと、年末セールの開始が主なニュースです。",
-    "sections": [
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "ドーサルダガーに色違いのリーク、1月の更新で登場か",
-            "body": "リーカーのHYPERMYST氏が12月23日、ゴジラコラボの汎用格闘「ドーサルダガー」の色違いがゲームのファイル内に記載されていると投稿しました。現在のビルドにはまだ入っておらず、1月5日（現地の日付）のアップデートでミシックショップに直接追加される可能性があるとしています。同氏は、元の青い色はイベント限定になるとも答えています。色違いの見た目や価格、入手方法は分かっておらず、公式の発表はまだありません。",
-            "caution": "リーカーの投稿にもとづく情報で、公式発表ではありません。投稿に付いた画像も色を変えたイメージとみられます。",
-            "sources": [
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/ocbo2ri/"
-              }
-            ]
-          },
-          {
-            "title": "ストアで年末セール開始、1月6日までの見込み",
-            "body": "12月23日からストアで年末セールが始まりました。Apexパックのセットやスキンバンドルが最大59%OFFで並んでおり、50パックは33%OFFの3,350コイン、10パックは50%OFFの500コインで、どちらも2回までです。ローバ、コンジット、バリスティックのスキンバンドルも対象になっています。ストア画面の残り時間は23日10時ごろの時点で13日17時間で、1月6日まで続く見込みです。",
-            "sources": [
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/anpwjj/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "CS2、StarSeries 21は賞金3倍の150万ドル 10月に中国で",
-            "body": "StarLadderは12月23日、StarSeries Season 21を2027年10月21日〜24日に中国で開くと発表しました。8チームで賞金総額150万ドルを争い、9月にバルセロナで行われたSeason 20の50万ドルから3倍になります。7チームは2027年8月2日時点のVRS上位から招待し、残り1枠はオンライン予選で決めます。開催都市と会場はまだ発表されていません。同じ週に中国でFISSURE Playground 5も行われ、日程が重なります。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/starseries-21-triples-its-prize-pool-for-october-event-in-china/"
-              }
-            ]
-          },
-          {
-            "title": "TFT、ZETAのtitleがAPAC大会を制し世界大会へ",
-            "body": "ZETA DIVISIONのtitle選手が、12月18日〜20日に行われた『チームファイト タクティクス』の「TPC APAC K/DA Cup」で優勝しました。APACの32名が出場した大会で、Day 2を合計65ポイントの総合1位で通過し、8名の決勝では第4戦と第5戦で連続1位を取って優勝を決めています。賞金総額は30,200ドルです。この優勝で、シーズン最高峰の世界大会「Tactician's Crown」への出場権を得ました。",
-            "sources": [
-              {
-                "name": "eスポーツニュースジャパン",
-                "url": "https://esportsnewsjapan.jp/zeta-title-tpc-apac-kda-cup-win/"
-              }
-            ]
-          },
-          {
-            "title": "IeSF世界選手権のeFootball、日本代表おしゅしがベスト8",
-            "body": "JESUは、12月15日〜20日にインドネシア・バンテンで開かれた「ワールドeスポーツチャンピオンシップ 2026」の『eFootball』で、日本代表のおしゅし選手がベスト8に入ったと報告しました。96の国と地域の代表が参加した種目で、グループリーグを全勝で抜け、決勝トーナメントでUAE、オマーン、エジプトに勝ちましたが、準々決勝でロシアに敗れました。優勝はヨルダンです。次回大会は2027年にカザフスタンのアスタナで開かれます。",
-            "sources": [
-              {
-                "name": "eスポーツニュースジャパン",
-                "url": "https://esportsnewsjapan.jp/wec2026-efootball-oshushi-top8/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "ドーサルダガーの色違いはまだリークの段階です。答えが出るのは、1月4日公開のパッチノートと1月5日（現地時間）のミッドシーズンアップデートです。",
-    "dates": [
-      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
-      "1/5 ミッドシーズンアップデート（現地時間）",
-      "1/6ごろ ストアの年末セール終了見込み",
-      "1/24 GCEXPO 2027 feat. ALGS Sapporo（学校対抗Apex大会）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）",
-      "10/21〜24 CS2 StarSeries Season 21（中国）"
-    ],
-    "editorNote": "「Apexの大会」と「チームと選手」は、日本語・英語で探し直しても直近24時間の新しいニュースが見つからなかったため空にしました（Liquipediaの移籍一覧も12月16日が最後）。TFTとeFootballは大会自体が12月20日までですが、結果の発表記事が12月24日付だったため載せています。Esports Chartsの2026年視聴時間ランキング（元の発表は12月18日）、Eディストリクトが昼に戻った件（Redditの投稿のみで公式の説明なし）、CS2のBIGやFaZeアカデミーの記事（12月22日付）は外しました。"
-  },
-  {
-    "date": "2026-12-23",
-    "weekday": "水",
-    "coverage": "直近24時間分",
-    "headline": "Fnaticが3名放出、ロスター刷新へ",
-    "hitokoto": "FnaticがKernel garcia、ILY、YunDコーチの脱退を発表し、Apex部門は続けたうえでロスターを作り直す。新メンバーの発表は1月以降。",
-    "sections": [
-      {
-        "key": "algs",
-        "stories": [
-          {
-            "title": "札幌で学校対抗Apex大会、世界大会の4日前に開催",
-            "body": "FENNELを運営するFennelが、1月24日に札幌で「GCEXPO 2027 feat. ALGS Sapporo」を開くと発表した。Apexの学校対抗戦は高校生の部と大学・専門学校の部で各16チーム、形式は3対3のトーナメント（予定）。1月28〜31日のALGS Championshipに合わせた催しで、約20社が出展する合同企業説明会や学生の作品展示もある。応募は特設サイトで受け付けている。",
-            "sources": [
-              {
-                "name": "eスポーツニュースジャパン",
-                "url": "https://esportsnewsjapan.jp/fennel-gcexpo-2027-algs-sapporo/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "team",
-        "stories": [
-          {
-            "title": "Fnatic、Kernel garcia・ILY・YunDコーチが脱退",
-            "body": "Fnaticの日本公式アカウントが12月22日、Apex部門からKernel garcia、ILY、YunDコーチの3名が脱退すると発表した。あわせて出した「Fnatic Apexの今後について」ではロスターを刷新すると説明し、競技シーンには残るとしている。FnaticはLCQ APAC Northで敗退し、札幌のALGS Championshipには出場しない。新しいロスターは来月以降に順次発表され、3名の行き先や、10月に加入したChromの去就は明かされていない。",
-            "sources": [
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/q1ncnvl/"
-              },
-              {
-                "name": "TalkEsport",
-                "url": "https://www.talkesport.com/news/apex-legends/fnatic-apex-kernel-garcia-ily-yund-leave-roster/"
-              }
-            ],
-            "more": [
-              {
-                "label": "Fnaticが新オーナーに買収された12月14日の発表のまとめ",
-                "url": "https://apexlegends-leaksnews.com/gl3wakx/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "CS2、StaehrもAstralis退団へ 1月のPGL Bucharestが最後",
-            "body": "Astralisは、Staehrが1月のPGL Bucharestを最後にチームを離れると認めた。在籍は3年半で、移籍先としてはFalconsの名前が挙がっている。IGLのHooXiの退団に続く主力の離脱で、Astralisは大会後にロスターを組み直すことになる。",
-            "caution": "Falconsへの移籍は報道段階で、公式発表ではありません。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/astralis-confirm-staehr-exit-after-one-last-event-in-bucharest/"
-              }
-            ]
-          },
-          {
-            "title": "VCT China Kickoffの組み合わせ決定、BLGはTraceと初戦",
-            "body": "VCT China Kickoff 2027の組み合わせが決まり、SmoggyのいるBilibili Gamingは初戦でCHICHOOとnobodyのいるTrace Esportsと当たる。大会は1月14〜31日で、上位3チームがMasters Seoulへ進む。Weibo GamingとEDGは新メンバーを加えた布陣で初戦を迎える。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/valorant/vct-china-kickoff-2027-draw/"
-              }
-            ]
-          },
-          {
-            "title": "HLTVの2026年トップ20、今日から1日1人ずつ発表",
-            "body": "CS2の年間ベストプレイヤーを決めるHLTV Top 20の発表が12月23日に始まる。20位から1日1人ずつ公開され、上位3人は1月9日にベオグラードで発表される。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/hltv-top-20-players-of-2026-every-name-as-it-is-revealed/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Fnaticは撤退ではなく作り直し。APAC Northのオフシーズンの移籍は、1月の新ロスター発表から本格的に動きそうです。",
-    "dates": [
-      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
-      "1/5 ミッドシーズンアップデート（現地時間）",
-      "1/9 HLTV Top 20 上位3人の発表（ベオグラード）",
-      "1/14〜31 VCT China Kickoff",
-      "1/24 GCEXPO 2027 feat. ALGS Sapporo（学校対抗Apex大会）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）"
-    ],
-    "editorNote": "「ゲームの更新」は、直近24時間に公式の発表や新しいパッチが見つからなかったため空にしました。Pleyの3本は記事ページの要約と見出しで内容を確かめています。掲示板やRedditの話題をまとめた記事は、公式発表ではないので外しました。"
-  },
-  {
-    "date": "2026-12-22",
-    "weekday": "火",
-    "coverage": "直近24時間分",
-    "headline": "開発が年末あいさつ、次は1月の更新",
-    "hitokoto": "Apexは年末モードに入り、開発チームがあいさつ動画で2027年の計画に触れました。大会と移籍の新しい発表は無く、次の動きは1月5日のミッドシーズンアップデートです。",
-    "sections": [
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "開発チームが年末あいさつ動画、2027年の計画に言及",
-            "body": "Apex公式が日本時間12月22日、開発チーム4人による約37秒の年末あいさつ動画を公開しました。フランチャイズディレクターのJosh Bridge氏は「2027年に向けた計画に力を入れて取り組んできた」と話しましたが、中身は明かしていません。公式が発表済みの次の予定は1月5日（現地時間）のミッドシーズンアップデートで、パッチノートは前日の1月4日に公開されます。",
-            "sources": [
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/hjg1u25/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "Twitchの次期CEO、数年ぶりにApexをプレイ",
-            "body": "Twitchの次期CEO、Stephen Gillett氏が日本時間12月21日、数年ぶりにApexをプレイしたとXに投稿しました。「気に入った。また普段遊ぶゲームに加えようか考えている」としており、画像のプレイ時間は340時間13分でした。配信するかどうかには触れておらず、Twitchでの扱いが変わる話でもありません。就任は2027年1月の予定で、NiceWigg氏は1月末の札幌のLANを見てほしいと返信しています。",
-            "caution": "個人のX投稿の紹介で、TwitchやEAの公式発表ではありません。",
-            "sources": [
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/gh6rgu3/"
-              }
-            ]
-          },
-          {
-            "title": "CS2、HooXiがAstralisを退団しフリーに",
-            "body": "Astralisは12月21日、IGLのHooXiが18か月で退団したとXで発表しました。クラブは、メジャーへの復帰と2019年以来となるLANでの優勝に貢献したと感謝を伝えています。HooXiは10月9日にベンチへ下がっており、当時は年末までの契約の延長条件で合意できなかったと書いていました。31歳の本人はフリーエージェントになり、次の所属先はまだ出ていません。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/hooxi-leaves-astralis-a-better-place-than-when-i-joined/"
-              }
-            ]
-          },
-          {
-            "title": "VALORANT、babybayがWeibo Gamingに正式加入",
-            "body": "Weibo Gamingは12月21日、元G2 Esportsのbabybayの加入をXで発表しました。VCT Chinaのパートナーチームとして迎える最初のシーズンに向けた補強です。5日前には両者の話し合いが止まっているとの報道が出ていましたが、本人は発表の直後に、中国でプレーするために来たと投稿してうわさを否定しました。契約期間は発表されていません。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/valorant/babybay-officially-joins-weibo-gaming/"
-              }
-            ]
-          },
-          {
-            "title": "VALORANT、EDGがRossyら3人を獲得",
-            "body": "EDward Gamingは12月21日、Rossy、iamgrq、yosemiteの3人と2027年のVCTシーズンに向けて契約したとWeiboで発表しました。ENVYから来るRossyがIGLを務め、2024年にT1で指導を受けたAutumnヘッドコーチと再び組みます。2024年のChampionsを制した5人はすでに全員がチームを離れており、Jieni7とstewを加えた新しい5人で臨みます。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/valorant/edg-sign-rossy-iamgrq-yosemite-vct-2027/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Apexの公式発表は年明けまで少なくなりそうです。1月4日のパッチノート公開と、1月28日からのALGS Championship（札幌）を覚えておきましょう。",
-    "dates": [
-      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
-      "1/5 ミッドシーズンアップデート（現地時間）",
-      "1/14 VCT Americas Kickoff 開幕（サンパウロ）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）",
-      "2/21 V最協Apexシーズン7 本戦"
-    ],
-    "editorNote": "「Apexの大会」「チームと選手」は日本語・英語で言葉を変えて探し、Pley・EA公式フォーラム・えぺタイムズ・VTuber Game Naviも確認しましたが、この24時間の新しい発表が見つからず空にしました。年末セールのリーク（リーカーの投稿は日本時間12月20日）と、CS2のFISSURE Playground 5（発表は12月20日）は、元の発表が期間より前の可能性があるため外しました。LoLのCyanide氏の訃報とVALORANTのBONK失格は、検索に出たものの10〜11月の出来事でした。"
-  },
-  {
-    "date": "2026-12-21",
-    "weekday": "月",
-    "coverage": "週末を含む72時間分",
-    "headline": "Peace祭、きんぐだむが優勝",
-    "hitokoto": "Peace祭は予選ロビーB5位通過の「きんぐだむ」が、決勝で最初にマッチポイントを点灯させてそのまま優勝しました。チーム移籍とゲーム更新は週末に新しい動きがありませんでした。",
-    "sections": [
-      {
-        "key": "algs",
-        "stories": [
-          {
-            "title": "Peace祭、きんぐだむがマッチポイント決勝を制す",
-            "body": "12月20日のPeace祭決勝は、きんぐだむ（かつきんぐ・わしん・しろくまのぶらん）が71ポイントで優勝し、賞金60万円を獲得しました。予選はロビーB5位通過でしたが、50ptマッチポイント制の決勝で最初に点灯させています。2位はチームwayachang（60pt）、3位はチームXtsuvi（55pt）、MVPは「ほのたんヅ」の西村ほのかさんでした。予選首位通過の1RKは8位、ジンギスカン食べ隊は6位に終わっています。",
-            "caution": "公式発表そのものではなく、UNLIMIT公式Xの画像をもとにした大会まとめサイトの集計です。",
-            "sources": [
-              {
-                "name": "VTuber Game Navi",
-                "url": "https://karan-room.com/peace-fes-2026-results/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "CS2、s1mpleのBC.GameがeXTREMESLANDを無敗で優勝",
-            "body": "12月20日、上海のZOWIE eXTREMESLAND Asia Open決勝でBC.Game（大会登録名はGOSH）がTYLOOを2-0（Inferno 13-2、Cache 13-8）で下し、マップを1つも落とさず優勝しました。s1mpleは決勝で37キル11デスを記録しています。11月25日にシンガポールメジャーを0勝3敗で敗退してから1か月足らずでの立て直しです。賞金は総額15万ドルのうち7万ドルで、Valveのランキングは暫定で36位に上がりました。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/s1mple-stars-as-bc-game-sweep-tyloo-for-extremesland-title/"
-              }
-            ]
-          },
-          {
-            "title": "VALORANT、100 ThievesがSEN City Classicを全勝で通過",
-            "body": "Sentinels主催の4チーム招待大会SEN City Classicで、100 Thievesが主催のSentinelsを13-1、13-4で破り、グループを3戦全勝・6マップ無敗で終えました。Timotinoがこの試合39キル22デスでトップの成績です。準決勝と決勝は日本時間21日午前に予定されています。1月14日開幕のVCT Americas Kickoffに向けた調整試合という位置づけです。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/valorant/100-thieves-rout-hosts-sentinels-to-go-unbeaten-at-sen-city-classic/"
-              }
-            ]
-          },
-          {
-            "title": "HLTV Awards 2026、7部門の候補を発表",
-            "body": "HLTVは12月19日、パネル投票で決めるHLTV Awards 2026の候補を発表しました。AWPer、Opener、Closer、Support、IGL、Coach、Highlightの7部門で各10候補です。AWPer部門には今年の両メジャーMVPであるm0NESYとmolodoy、それにZywOoが並びました。最終候補は1月2日に発表され、受賞者は1月9日にベオグラードの授賞式で決まります。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/both-major-mvps-up-for-awper-of-the-year-as-hltv-awards-2026-nominees-are-named/"
-              }
-            ]
-          },
-          {
-            "title": "FaZe共同オーナー、CS部門の立て直しを表明",
-            "body": "FaZeの共同オーナーKaysanが12月18日夜から19日にかけてXでファンの批判に答え、CS部門の決定には関わってこなかったとしたうえで「立て直す」と述べました。FaZeはValveのランキングで1月の7位から12月7日付で31位まで落ち、シンガポールメジャーはStage 1を1勝3敗で敗退しています。TwistzzにはNAVI、frozenにはFalconsへの移籍話が出ており、次の大会は1月14日開始のBLAST Bounty 2027 Season 1です。",
-            "caution": "Twistzzとfrozenの移籍は報道と関係者情報の段階で、どのチームも正式には認めていません。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/fazes-kaysan-ive-sat-back-and-watched-this-s-burn-for-far-too-long/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Apex本体は年内の大きな更新を終えており、次の山は1月5日のミッドシーズンアップデートと1月28日からのALGS Championshipです。",
-    "dates": [
-      "12/21午前 VALORANT SEN City Classic 準決勝・決勝（日本時間）",
-      "1/2 HLTV Awards 最終候補発表",
-      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
-      "1/5 ミッドシーズンアップデート（現地時間）",
-      "1/9 HLTV Awards 授賞式（ベオグラード）",
-      "1/14 VCT Americas Kickoff 開幕（サンパウロ）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）",
-      "2/21 V最協Apexシーズン7 本戦"
-    ],
-    "editorNote": "「チームと選手」と「ゲームの更新」は日本語・英語で探し直しても、この72時間に新しい発表が見つからず空にしました（Apexの公式更新は12月16日のアンチチート報告が最新で、掲載済み）。CS2のSashiによるAnlelele売却は、移籍先が未発表のため見送りました。"
-  },
-  {
-    "date": "2026-12-20",
-    "weekday": "日",
-    "coverage": "直近24時間分",
-    "headline": "Peace祭、今夜マッチポイント決勝",
-    "hitokoto": "Peace祭はDAY1を終え、ロビーAはalelu、ロビーBは目指せ100万円が首位。今日15時からの予選ラウンド2と18時30分からの決勝で優勝が決まります。",
-    "sections": [
-      {
-        "key": "algs",
-        "stories": [
-          {
-            "title": "Peace祭DAY1、aleluと目指せ100万円がロビー首位",
-            "body": "Peace祭の予選ラウンド1が12月19日に行われ、ロビーAはaleluが59pt、ロビーBは目指せ100万円が58ptで首位に立った。2位はわくだんぼーるとジンギスカン食べ隊がともに56pt。個人成績は最多キルがドラミンの20キル、最多ダメージがゆらりまんの10,692。ポイントは今日15時からのラウンド2に持ち越され、各ロビー上位10チームが18時30分開始予定の50ptマッチポイント決勝に進む。",
-            "caution": "順位とポイントは、UNLIMIT公式Xの発表をもとにした非公式まとめ記事で確認したものです。",
-            "sources": [
-              {
-                "name": "VTuber Game Navi",
-                "url": "https://karan-room.com/peace-fes-2026-results/"
-              }
-            ],
-            "more": [
-              {
-                "label": "全40チームのメンバーとロビー分け、ルール、配信先の一覧",
-                "url": "https://karan-room.com/peace-fes-2026/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "VCT Americas最後のKickoff枠はYFP、代役saadhakで突破",
-            "body": "VALORANTのVCT Americas Kickoff LCQは現地18日夜にサンパウロで決勝が行われ、YFPがLEONESを3-1で下して12番目の最後の出場枠を得た。IGLのflyuhのビザが間に合わず、saadhakを代役に入れての優勝だった。Kickoffは1月14日開幕で、YFPは初戦でKRÜ Esportsと当たる。上位3チームがMasters Seoulに進む。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/valorant/yfp-beat-leones-3-1-to-take-the-last-kickoff-spot/"
-              }
-            ]
-          },
-          {
-            "title": "CS2、Fnaticなど4チームがESL Pro League出場権",
-            "body": "ESL Challenger League Season 52の各地域決勝が12月18〜19日に行われ、欧州はFnaticがmagicを3-1で破った。北米はVoca、南米はDENDELE、アジア太平洋はex-Alter Egoが勝ち、4チームがESL Pro League Season 25の出場権を得た。Fnaticは貸し手から管理手続きを申し立てられている最中の突破になる。本大会は2027年3月5〜15日にストックホルムで16チーム、賞金総額125万ドルで行われる。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/fnatic-voca-dendele-and-ex-alter-ego-win-pro-league-places/"
-              }
-            ]
-          },
-          {
-            "title": "CS2のWildcard、収益未達で選手契約を見直し",
-            "body": "北米のWildcardが12月1日から全選手をベンチに置き、2027年の契約を再交渉しているとDust2.usが報じた。CEOのJohn Griffin氏は、収益が社内の想定に届かなければオフシーズンに契約を見直すとチームに伝えていたと認めている。IGLのnEMANHAは17日、他チームの話を聞く許可を得たとXに書いた。メジャーのステッカー収入が落ちるなか、中堅チームの待遇が下がる例になる。",
-            "caution": "ベンチ入りの経緯は関係者の話にもとづくDust2.usの報道で、Pleyの記事経由で確認したものです。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/cs2/wildcard-reopen-player-contracts-as-revenue-falls-short/"
-              }
-            ]
-          },
-          {
-            "title": "Riot、2026年のVCTチームへのデジタルグッズ分配は9,600万ドル",
-            "body": "RiotのVALORANT eスポーツ責任者Leo Faria氏が12月18日付のシーズン総括の書簡で、2026年にゲーム内アイテムの売上からVCTチームへ9,600万ドルを分配したと明かした。リーグ開始からの分配総額は3億9,000万ドルにのぼる。2027年からは非パートナーチームにも出場に応じた支払いがあり、勝ち続けたオープンチームは賞金を除いて1シーズン100万ドル超を得られるとしている。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/valorant/riot-paid-vct-teams-96m-from-digital-goods-in-2026/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Apex本体は公式の新しい発表なし。今日はPeace祭の決勝だけ追えば十分で、50pt到達後にチャンピオンを取ったチームが優勝です。",
-    "dates": [
-      "12/20 15:00 Peace祭 予選ラウンド2／18:30 マッチポイント決勝（配信は14:30〜）",
-      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
-      "1/5 ミッドシーズンアップデート（現地時間）",
-      "1/14 VCT Americas Kickoff 開幕（サンパウロ）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）",
-      "3/5〜15 CS2 ESL Pro League Season 25（ストックホルム）"
-    ],
-    "editorNote": "「チームと選手」「ゲームの更新」は空です。EA公式ニュース、EAA、えぺタイムズ、PleyのApex欄を確認しましたが、この24時間に新しい発表や移籍の記事は見つかりませんでした（Liquipediaは自動アクセスを拒否され確認できず）。NASEF高校選手権のスト6団体（N高等学校が優勝）は記事が19日公開でも大会が12月13日だったため外しました。NAVIとFaZeのTwistzz交渉は未確定の移籍話のため外しました。"
-  },
-  {
-    "date": "2026-12-19",
-    "weekday": "土",
-    "coverage": "直近24時間分",
-    "headline": "Apexは動きなし、R6は賞金を大幅減",
-    "hitokoto": "この24時間、Apexの大会・移籍・アップデートに新しい発表はありませんでした。今日16:30からはPeace祭の本戦です。eスポーツ全体では、R6の賞金削減とOGのCS2運営会社の破産という厳しい話と、2028年ラスベガスメジャーという大きな話が同じ日に並びました。",
-    "sections": [
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "R6 Esports、2027年は全階層で賞金減 メジャーは16チームに",
-            "body": "Ubisoftは2027年シーズンのレインボーシックス シージ競技シーンについて、賞金を全階層で減らすと発表した。Six Invitational 2028は300万ドルから200万ドル、メジャーは60万ドルから45万ドルになる。メジャーはプレイインを廃止して20チームから16チームに縮小し、5つの地域リーグに各3枠、残る1枠はSix Invitational 2027で最も成績の良かった地域に与えられる。Ubisoftは「簡単な決定ではなかった」とし、シーズン中も見直しを続けるとしている。",
-            "sources": [
-              {
-                "name": "SiegeGG",
-                "url": "https://siege.gg/news/first-look-at-rainbow-six-siege-esports-year-12-ubisoft-reveal-prize-pool-and-format-changes"
-              },
-              {
-                "name": "Inven Global",
-                "url": "https://www.invenglobal.com/articles/30232/ubisoft-cuts-rainbow-six-esports-prize-pools-and-trims-2027-majors-to-16-teams"
-              }
-            ]
-          },
-          {
-            "title": "OGのCS2運営会社が破産、官報公告で判明",
-            "body": "OGのCS2チームを運営するデンマーク法人OG CS ApSが12月16日に破産手続きに入ったことが、18日付の官報公告で分かった。申し立ては12月2日に裁判所へ届いており、誰が申し立てたかは公告に書かれていない。親会社のOG Esports A/S（Dota 2でThe International 2018・2019を優勝）には破産公告は出ていない。債権者は公告から4週間以内に管財人へ届け出ることになる。",
-            "caution": "デンマークの官報公告をもとにしたpley.ggの報道で、OG公式の発表ではありません。",
-            "sources": [
-              {
-                "name": "pley.gg",
-                "url": "https://pley.gg/cs2/og-counter-strike-company-declared-bankrupt/"
-              }
-            ]
-          },
-          {
-            "title": "CS2、2028年11月にラスベガスでメジャー開催 決勝は新球場",
-            "body": "BLASTは現地時間12月17日、2028年のCS2メジャーをラスベガスで開くと発表した。期間は2028年11月17日〜12月3日で、決勝ステージ（11月30日〜12月3日）はMLBアスレチックスの新球場（3万席＋立ち見3,000）で行う。賞金総額は125万ドル。BLASTは延べ10万人超の来場を見込み、北米のeスポーツイベントとして過去最大になるとしている。大会形式や日程の詳細、チケットは2027年に発表される。",
-            "sources": [
-              {
-                "name": "BLAST.tv",
-                "url": "https://blast.tv/cs/news/blast-to-host-major-in-las-vegas-2028"
-              }
-            ]
-          },
-          {
-            "title": "IESF世界選手権、MLBB女子はインドネシアが3連覇",
-            "body": "インドネシア・バンテンで開催中のIESF世界eスポーツ選手権（WEC26）で12月18日、Mobile Legends: Bang Bang女子の決勝が行われ、開催国インドネシアがエジプトを3-2で下して3連覇した。今大会で最初に決まった世界タイトルになる。インドネシアは2-0から2-2に追いつかれ、第5ゲームで決着をつけた。19日にeFootball、CS2女子、PUBG Mobile、20日にDota 2、CS2、MLBBの決勝が行われる。",
-            "sources": [
-              {
-                "name": "IESF World Esports Championship",
-                "url": "https://wec.iesf.org/editions/wec-2026/news/mlbbw-champs-wec26"
-              }
-            ],
-            "more": [
-              {
-                "label": "WEC26公式のニュース一覧（各日の結果まとめ）",
-                "url": "https://wec.iesf.org/editions/wec-2026/news"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Apexは年内の大きな更新予定がなく、次の節目は1月4日のパッチノートと1月5日のミッドシーズンアップデートです。この週末はPeace祭の結果に注目。",
-    "dates": [
-      "12/19 16:30〜・12/20 14:30〜 Peace祭 本戦配信",
-      "12/19・20 IESF世界eスポーツ選手権 各種目の決勝（インドネシア）",
-      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
-      "1/5 ミッドシーズンアップデート（現地時間）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）"
-    ],
-    "editorNote": "「Apexの大会」「チームと選手」「ゲームの更新」は、日本語・英語で言葉を変えて探し、Steamの公式ニュース一覧も確認しましたが、この24時間の新しい発表が見つからなかったため空にしました（Steamの最新投稿は12月16日のアンチチート報告で掲載済み）。Peace祭は開催前で新しい進展が無いため予定欄だけに載せています。JD GamingのTarzan・Creme加入（12月17日発表）と、Fakerが大賞を受けたHigh1 Esports Awards（12月17日開催）は、期間より前の出来事のため外しました。"
-  },
-  {
-    "date": "2026-12-18",
-    "weekday": "金",
-    "coverage": "直近24時間分",
-    "headline": "チーター戦で失ったRP、返還へ",
-    "hitokoto": "Respawnが、チーターのいる試合で失ったRPを返す仕組みを開発中だと明かしました。目標は2027年2月のシーズン32です。明日からはUNLIMITのPeace選手が主宰する「Peace祭」も始まります。",
-    "sections": [
-      {
-        "key": "algs",
-        "stories": [
-          {
-            "title": "Peace祭が明日開幕、全40チームが2日間対戦",
-            "body": "UNLIMITのPeace選手が主宰するイベント「Peace祭」が12月19日・20日に開かれる。17日にはミラティブとUNLIMITが、コミュニティ大会「LIMIT BREAK杯」の上位3チームと、Mirrativの配信ランキングで選ばれた1チームの出場を発表した。プロや人気ストリーマーと一般勢が同じ舞台に立つ全40チームの大会だ。配信は19日が16:30、20日が14:30から。予選を抜けた20チームが、マッチポイント制の決勝に進む。",
-            "sources": [
-              {
-                "name": "ミラティブ（PR TIMES）",
-                "url": "https://prtimes.jp/main/html/rd/p/000000225.000033025.html"
-              },
-              {
-                "name": "VTuber Game Navi",
-                "url": "https://karan-room.com/peace-fes-2026/"
-              }
-            ],
-            "more": [
-              {
-                "label": "出場チームの一覧と大会ルールのまとめ（非公式）",
-                "url": "https://karan-room.com/peace-fes-2026/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "チーター戦で失ったRPを返還へ、目標はシーズン32",
-            "body": "Respawnが、チーターのいる試合で失ったRPを返す仕組みを開発していると明かした。現地時間16日のアンチチート報告に付いたRedditのコメントに、Apex公式アカウントが答えた。これまでの対策はBANとRP剥奪が中心で、実現すれば被害を受けた側の救済になる。目標は2027年2月のシーズン32だが、テストが必要で時期は確定していない。計算方法や、どこまでさかのぼるかも未発表だ。",
-            "caution": "時期は公式が「目標」としている段階で、変わる可能性があります。",
-            "sources": [
-              {
-                "name": "Pley.gg",
-                "url": "https://pley.gg/apex-legends/respawn-plan-rp-refunds-for-games-lost-to-cheaters/"
-              }
-            ],
-            "more": [
-              {
-                "label": "もとになった公式のアンチチート報告（英語）",
-                "url": "https://steamcommunity.com/games/1172470/announcements/detail/675140507765047877"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "Team Heretics、VALORANTに3選手を追加",
-            "body": "Team Hereticsが現地時間17日、『VALORANT』部門にchloric、Jamelinho213、hiroの3人を加えると発表した。chloricはIGLを務め、残留するRieNsとbenjyfishyに合流する。2026年のVCT EMEA Stage 1を制したチームだが、9月以降に3人が抜けていた。次の舞台は1月14日にベルリンで始まるVCT EMEA Kickoffで、1回戦はBarça eSportsと当たる。",
-            "caution": "3人の加入は、Riotの承認待ちと発表されています。",
-            "sources": [
-              {
-                "name": "Pley.gg",
-                "url": "https://pley.gg/valorant/heretics-announce-hiro-jamelinho213-and-chloric-for-vct-2027/"
-              }
-            ]
-          },
-          {
-            "title": "Fnaticのファン出資200万ポンド超、戻らない見込み",
-            "body": "2020年にFnaticへ出資したファンに対し、仲介したCrowdcubeが現地時間16日、株主への返金は見込めないと通知した。集まった額は200万ポンドを超える。Fnaticの事業は14日に、担保を持つ貸し手が率いるグループへ売却され、親会社は経営破綻の手続きに入っている。ファンの持つ普通株は、返済の順番が債権者や優先株より後になる。ロスターは新体制に引き継がれ、競技活動は続く。",
-            "sources": [
-              {
-                "name": "Pley.gg",
-                "url": "https://pley.gg/cs2/crowdcube-tells-fnatics-fan-investors-to-expect-no-return/"
-              }
-            ],
-            "more": [
-              {
-                "label": "Fnatic買収の経緯（日本語）",
-                "url": "https://www.negitaku.org/news/n-28011"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "RP返還は早くても2月のシーズン32からの見込みで、今のスプリットで失ったRPが対象になるかは分かっていません。週末はPeace祭、19日16:30から配信です。",
-    "dates": [
-      "12/18 20:00 Peace祭 スクリム最終日",
-      "12/19 16:30〜・12/20 14:30〜 Peace祭 本戦配信",
-      "12/19 JIKEI COM 全国高校生大会 オンライン予選",
-      "12/15〜20 IESF世界eスポーツ選手権（インドネシア）",
-      "1/4 ミッドシーズンのパッチノート公開（現地時間）",
-      "1/5 ミッドシーズンアップデート（現地時間）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）"
-    ],
-    "editorNote": "「チームと選手」は日英で言葉を変えて3回以上探しましたが、期間内に確認できる発表が無く空にしました。Apexの不正対策BANは昨日の号で載せたため、新しく分かったRP返還だけを扱いました。海外のキーマウ限定大会（日本時間19日5:30開始とされる）は、告知元のRedditを開けず見送りました。eスポーツ視聴者数ランキング（発表15日）、ESLの新シード制（同16日18時ごろ）、ぷよぷよ金メダリストの都知事訪問（14日）は、元の発表や出来事が期間より前のため外しました。"
-  },
-  {
-    "date": "2026-12-17",
-    "weekday": "木",
-    "coverage": "直近24時間分",
-    "headline": "CSの不正デバイス504人をBAN",
-    "hitokoto": "Apex公式が、XboxとPlayStationのマスター・プレデターを含む上位プレイヤー504人を、不正なコントローラー機器の使用でハードウェアBANしたと発表しました。対象は今後1週間でさらに広がります。",
-    "sections": [
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "不正コントローラー機器で上位504人をハードウェアBAN",
-            "body": "Apex公式が日本時間17日未明、アンチチートの最新状況を公開した。XboxとPlayStationの上位プレイヤー504人を不正なコントローラー機器の使用でハードウェアBANし、関係アカウントから計606万5437RPを剥奪した。マスターやプレデターも含まれ、CS版の上位帯の公平さに直結する対応だ。PC版の直近30日のBANは計5万703件。CS側の取り締まりは今後1週間で対象を大幅に広げるという。",
-            "sources": [
-              {
-                "name": "Apex Legends公式（Steam）",
-                "url": "https://steamcommunity.com/games/1172470/announcements/detail/675140507765047877"
-              }
-            ]
-          },
-          {
-            "title": "ランク不具合を修正、ミッドシーズンは1月5日",
-            "body": "12月15日付（現地時間）のアップデートで、ランクのマッチングが一時使えなくなる問題や、ウィンターエクスプレス終了時に離脱ペナルティが付く問題など4件が修正された。ウィンターエクスプレスの待ち時間を短くする調整も入った。あわせて公式は、サイファーのミッドシーズンアップデートを現地時間1月5日に始め、パッチノートを4日に公開すると案内。Split 2と時期を分けたのは、例年どおり年末年始の休暇に合わせたためとしている。",
-            "sources": [
-              {
-                "name": "EAA FPS News",
-                "url": "https://fpsjp.net/archives/604287"
-              },
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/2irtgru/"
-              }
-            ],
-            "more": [
-              {
-                "label": "公式のアップデート告知（英語）",
-                "url": "https://steamcommunity.com/games/1172470/announcements/detail/675140507765047308"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "EAを傘下に加える「Savvy Entertainment」、PIFが正式発表",
-            "body": "サウジアラビアの政府系ファンドPIFが16日、Savvy Games Groupを発展させた「Savvy Entertainment」を発表した。EAを、ScopelyやeスポーツのESL FACEIT Groupと並ぶ傘下企業に加える計画で、CEOにはEAのアンドリュー・ウィルソン氏が兼任で就く。Apexの運営元とeスポーツ大手が同じグループに入る形だ。各社は独自の運営を続けるとされ、再編は規制や法務の手続きに合わせて段階的に進む。",
-            "caution": "EAの合流は計画段階で、完了時期は示されていません。ApexやALGSへの影響についての発表もありません。",
-            "sources": [
-              {
-                "name": "PIF（公式発表）",
-                "url": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer/"
-              },
-              {
-                "name": "Cartoon Brew",
-                "url": "https://www.cartoonbrew.com/business/saudi-arabia-pif-electronic-arts-savvy-entertainment-270735.html"
-              },
-              {
-                "name": "Deadline",
-                "url": "https://deadline.com/2026/12/electronic-arts-merging-saudi-savvy-entertainment-1237251996/"
-              }
-            ]
-          },
-          {
-            "title": "国別対抗のEsports Nations Cup、RobloxのFPS『RIVALS』を採用",
-            "body": "Robloxが16日、Esports Foundationとの提携を発表し、FPS『RIVALS』が国・地域別対抗戦「Esports Nations Cup」の種目に入った。Robloxのゲームが世界規模のeスポーツ大会で競技になるのは初めてという。32人による1v1形式で、賞金総額は25万ドル。予選は2027年初めに始まり誰でも参加でき、本大会は2027年11月に開かれる。",
-            "sources": [
-              {
-                "name": "Roblox（公式発表）",
-                "url": "https://about.roblox.com/newsroom/2026/12/roblox-partners-with-esports-foundation-brings-rivals-to-esports-nations-cup"
-              }
-            ]
-          },
-          {
-            "title": "LCK Awards、Chovyが初の年間最優秀選手",
-            "body": "『LoL』韓国リーグの年間表彰式「2026 LCK Awards」が16日に開かれ、Gen.GのChovyが自身初の年間最優秀選手に選ばれた。今季は国内リーグで圧倒的な成績を残し、キャリア初のWorlds決勝にも進んでいた。ポジション別ではトップKiin、ジャングルCanyon、ミッドChovy、ボットRuler、サポートKeriaが受賞。Chovyは来年さらに良いプレーを見せたいと語った。",
-            "sources": [
-              {
-                "name": "Sheep Esports",
-                "url": "https://www.sheepesports.com/en/articles/chovy-claims-career-first-lck-player-of-the-year-2026-awards/en"
-              }
-            ]
-          },
-          {
-            "title": "Team Liquid、VCT 2027のロスターを発表",
-            "body": "Team Liquidが16日、『VALORANT』部門の2027年ロスターを発表した。メンバーはkamo、GSR、Kachoww、Kicks、nAtsの5人。去就が注目されていたIGLのnAtsは残留し、KicksはMandatoryから復帰、17歳のKachowwがFire Fluxから加わった。初戦は12月18〜20日のProject Blender 2026: Phase 3で、その後VCT EMEA Kickoffに臨む。",
-            "sources": [
-              {
-                "name": "Insider Gaming",
-                "url": "https://insider-gaming.com/team-liquid-confirms-valorant-2027-roster/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "次の大きな調整は現地時間1月5日のミッドシーズンアップデート。CS版の不正デバイス対策は、今後1週間の追加BANに注目です。",
-    "dates": [
-      "12/15〜20 IESF世界eスポーツ選手権（インドネシア）",
-      "12/18〜20 VALORANT Project Blender 2026: Phase 3",
-      "1/4 サイファー ミッドシーズンのパッチノート公開（現地時間）",
-      "1/5 ミッドシーズンアップデート（現地時間）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）"
-    ],
-    "editorNote": "「Apexの大会」「チームと選手」は日英で言葉を変えて3回以上探しましたが、24時間以内に確認できる発表が無く空にしました。日本eスポーツアワードのファン投票中間発表（ゲーム賞の上位5作にApex、大会賞の上位5件にALGS）は元の発表が15日午前、VCT Pacific KickoffのZETA対CRの組み合わせは記事が14日付のため外しました。プロ選手によるFOV設定の検証は、本人が推定としているため見送りました。"
-  },
-  {
-    "date": "2026-12-16",
-    "weekday": "水",
-    "coverage": "直近24時間分",
-    "headline": "Split 2開幕、パッチノートは出ず",
-    "hitokoto": "ランクSplit 2が日本時間16日3時に始まりランクはリセット。ただしバランス調整のパッチノートは出ておらず、調整は1月という声が出ています。",
-    "sections": [
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "ランクSplit 2が開幕、リセットのみでパッチノートは無し",
-            "body": "シーズン31のSplit 2が日本時間12月16日午前3時（太平洋時間15日午前10時）に始まり、ランクがリセットされた。一方で公式のパッチノートは出ておらず、海外ユーザーからは「今回はランクの区切りだけで、調整は1月初めにまとめて来る」という投稿が出ている。C.A.R.・ネメシス・クリプトの弱体化は10〜11日の更新ですでに入っており、当面はその環境のままランクを回すことになりそうだ。",
-            "caution": "「調整は1月」はユーザー投稿の紹介で、Respawnの公式発表ではありません。",
-            "sources": [
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/kqj4z7y/"
-              },
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/apex-20261216-080259/"
-              },
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/apex-20261216-080357/"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "Apexの実写映画、デヴィッド・リーチ監督で企画と報道",
-            "body": "『デッドプール2』などのデヴィッド・リーチ監督がApex Legendsの実写映画を手がける方向だと、映画業界ニュースレター「The InSneider」が15日に報じた。脚本はマーク・グッゲンハイム、製作はEAとリーチ監督の87North、CAAが配給先を探している段階という。ComicBook.comは、監督の別作品の予定から公開は早くても2028年後半と見ている。",
-            "caution": "報道ベースで、EA・Respawnの公式発表はまだありません。",
-            "sources": [
-              {
-                "name": "ComicBook.com",
-                "url": "https://comicbook.com/movies/news/apex-legends-movie-recruits-john-wick-director-to-adapt-ea-video-game/"
-              },
-              {
-                "name": "えぺタイムズ",
-                "url": "https://apexlegends-leaksnews.com/57r9sj9/"
-              }
-            ],
-            "more": [
-              {
-                "label": "元の報道（The InSneider）",
-                "url": "https://www.theinsneider.com/p/apex-legends-movie-david-leitch-electronic-arts-video-game-netflix-review-bad-day-cameron-diaz"
-              }
-            ]
-          },
-          {
-            "title": "IESF世界eスポーツ選手権がインドネシアで競技開始",
-            "body": "国際eスポーツ連盟（IESF）の世界eスポーツ選手権2026（WEC26）が、インドネシア・バンテンのICE BSD Cityで12月15〜20日の日程で始まった。CS2、Dota 2、eFootball、モバイルレジェンド、PUBG MOBILEなど7競技で国別に争い、賞金総額は50万ドル。CS2初日はルーマニアがモンゴルを1-0で下すなど、各国が白星発進した。",
-            "sources": [
-              {
-                "name": "IESF WEC26",
-                "url": "https://wec.iesf.org/editions/wec-2026/news"
-              },
-              {
-                "name": "Esports News UK",
-                "url": "https://esports-news.co.uk/2026/12/15/romania-beat-mongolia-in-43-minute-opener-at-iesf-world-championship-2026/"
-              }
-            ],
-            "more": [
-              {
-                "label": "開会式の公式記事",
-                "url": "https://wec.iesf.org/editions/wec-2026/news/wec26-opening-ceremony"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Split 2はSplit 1終盤と同じ武器環境でスタート。本格的な調整は公式のパッチノートが出るまで様子見です。",
-    "dates": [
-      "12/15〜20 IESF世界eスポーツ選手権（インドネシア）",
-      "12/22 Year End Pack Sale開始とされる（リーク情報）"
-    ],
-    "editorNote": "ALGS・チームと選手の欄は、24時間以内に確認できる発表が見つからず空にしました。CS2メジャー決勝（FURIAがNAVIに3-1で優勝、13日）、Fnaticの新オーナー体制（14日発表）、公式のC.A.R.・ネメシス弱体化の使用率データ公開と接続障害の告知（いずれも米国時間14日）は、元の発表が期間外のため外しました。"
-  },
-  {
-    "date": "2026-12-13",
-    "weekday": "日",
-    "coverage": "直近24時間分",
-    "headline": "CS2メジャー決勝はNAVI対FURIA",
-    "hitokoto": "Apexは大会・移籍・パッチとも新しい動きなし。ほかのゲームでは年末の大一番が重なり、CS2メジャー決勝とPUBGの世界王者決定が今日行われます。",
-    "sections": [
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "CS2 PGL Major Singapore、決勝はNAVI対FURIA",
-            "body": "12日の準決勝でNAVIがG2を2-0（Mirage 13-9、Dust2 13-4）、FURIAがTHE ONEを2-0（Cache 13-2、Dust2 13-9）で下し、決勝に進んだ。NAVIは組織として7回目のメジャー決勝で、これは史上最多。FURIAは半年前のケルンに続く2大会連続の決勝になる。決勝はBO5で、13日11:00 CET（日本時間19:00）開始。",
-            "sources": [
-              {
-                "name": "Pley.gg（FURIA対THE ONE）",
-                "url": "https://pley.gg/cs2/furia-the-one-2-0-major-semi-final-fallen/"
-              },
-              {
-                "name": "Pley.gg（NAVI対G2）",
-                "url": "https://pley.gg/cs2/navi-g2-2-0-major-semi-final-seventh-final/"
-              }
-            ]
-          },
-          {
-            "title": "VALORANT日本予選、QT DIG∞が無敗で優勝しバンコクへ",
-            "body": "東京ドームシティで11〜12日に行われた「2027 VCT Pacific Kickoff Japan Qualifier」Finalsで、QT DIG∞がグランドファイナルでMURASH GAMINGを3-0（カロード15-13、ヘイヴン13-5、ロータス14-12）で下した。昨季の国内王者が、新加入のMeteor・TenTen兄弟を迎えた最初の大会で国内2連覇。1枠だけの出場権を得て、2027年1月11〜31日のVCT Pacific Kickoff（バンコク）に出る。",
-            "sources": [
-              {
-                "name": "eSports World",
-                "url": "https://esports-world.jp/report/69143"
-              }
-            ]
-          },
-          {
-            "title": "PUBG United 2026、PC・モバイルとも今日が最終日",
-            "body": "PUBGのPCとモバイルの世界大会を同時に行うPUBG United 2026は、グランドファイナル2日目を終えた。PC（PGC）はTeam Falconsが95点で首位、Twisted Mindsが90点、Four Angry Menが89点で追う。モバイル（PMGC）はDKが125点、Gaming Stars Esportsが123点。最終日は13日で、PGCは残り5試合の合計点、PMGCは135点到達後にドン勝を取ったチームが優勝となる。",
-            "sources": [
-              {
-                "name": "Insider Gaming",
-                "url": "https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/"
-              }
-            ]
-          },
-          {
-            "title": "VALORANT、Leviatánが0-2から逆転でRadiant Invitational優勝",
-            "body": "中国・厦門で12日に行われたVALORANT Radiant International Invitational決勝で、LeviatánがAll Gamersを3-2で下した。2マップを先取されてからSunset 13-7、Summit 13-2、Abyss 13-7と3連取。Champions MVPのerdeとMasters MVPのNeonを組ませた新ロスターの初タイトルで、次は1月のVCT Americas Kickoff（サンパウロ）に臨む。",
-            "sources": [
-              {
-                "name": "Pley.gg",
-                "url": "https://pley.gg/valorant/leviatan-reverse-sweep-all-gamers-to-win-radiant-invitational/"
-              }
-            ]
-          },
-          {
-            "title": "ロケットリーグRLCS 2027開幕戦、王者Falconsがアッパー準決勝で敗れる",
-            "body": "新方式「Club Championship」になったRLCS 2027の最初のLAN、Kick-Off（ロンドン、12月9〜13日）は12日にアッパー準決勝を行った。Gentle MatesがFURIAを4-0、Gen.G Mobil 1がTeam Falconsを4-1で下した。Falconsは昨季の世界王者で、唯一ロスターを変えずに臨んでいた。24チームのダブルイリミネーションで、最終日は13日。",
-            "sources": [
-              {
-                "name": "esports.gg",
-                "url": "https://esports.gg/news/rocket-league/rlcs-2027-kick-off-results/"
-              }
-            ]
-          },
-          {
-            "title": "全国都道府県対抗eスポーツ選手権が開幕、初日は長野県が暫定首位",
-            "body": "JESU主催の「全国都道府県対抗eスポーツ選手権 2026 オンライン」が12日に開幕した。8回目の今回は新大会「JAPAN GAMES ESPORTS」への移行に伴う特別大会で、オンライン開催。初日は「パズドラ」決勝で長野県のひろNa選手が優勝し、長野県が暫定1位に立った。13日は「グランツーリスモ7」と「eFootball」の決勝で総合順位が決まる。",
-            "sources": [
-              {
-                "name": "PR TIMES（日本eスポーツ協会）",
-                "url": "https://prtimes.jp/main/html/rd/p/000000235.000039144.html"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Apexの次の節目はランクSplit 2。Sportskeedaによると開始は12月15日10:00 PSTで、日本時間では16日午前3時になります。",
-    "dates": [
-      "12/13 19:00 CS2 PGL Major Singapore 決勝 NAVI対FURIA（BO5、日本時間）",
-      "12/13 PUBG United 2026 最終日（PGC・PMGC）／RLCS Kick-Off 最終日",
-      "12/13 INZONE Community Cup 3 予選・本戦",
-      "12/16 3:00 ランクSplit 2開始（日本時間。12/15 10:00 PST）",
-      "1/11〜31 VCT Pacific Kickoff（バンコク、QT DIG∞出場）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）"
-    ],
-    "editorNote": "Apexの大会・チームと選手・ゲームの更新の3欄は、日本語と英語で探し直しても直近24時間の新しいニュースが見つからず空にしました。Split 2の開始日と12月10日のクリプト調整は過去の号に掲載済みのため記事にはせず、日本時間の開始時刻だけ予定欄に入れています。Red Bull Home Ground（VALORANT）のプレーオフ進出記事は本文を開いて確かめられなかったため外しました。"
-  },
-  {
-    "date": "2026-12-12",
-    "weekday": "土",
-    "coverage": "直近24時間分",
-    "headline": "クリプトEMPを弱体化、CS2はVitality敗退",
-    "hitokoto": "12月10日のホットフィックスでクリプトのEMPが弱体化し、ウィンターエクスプレスのリスポーン直後に攻撃できる不具合も直りました。9日のC.A.R.・ネメシス調整に続く2日連続の手入れで、15日のSplit 2開始前にメタがもう一段動きます。",
-    "sections": [
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "クリプトのEMPを弱体化、ウィンターエクスプレスの不具合も修正",
-            "body": "12月10日（現地）のホットフィックスで、クリプトのEMPが全シールドに与えるダメージが50に引き下げられました。あわせて、ウィンターエクスプレスで列車にリスポーンした直後の一時無敵中に攻撃できてしまう不具合と、ダイヤモンド・ゴライアスマッチの参加コスト表示の誤りが修正されています。シーズン31でEMPはドローン操作中にも撃てる形に戻っており、前日のC.A.R.・ネメシス弱体化に続く連日の調整です。15日からのSplit 2ランクで構成選びに響きそうです。",
-            "sources": [
-              {
-                "name": "Patched",
-                "url": "https://patched.gg/games/apex-legends/apex-legends-latest-update-12102026"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "The Game Awards 2026、eスポーツ部門はYatoro・Vitality・LoL",
-            "body": "12月10日（現地）のThe Game Awards 2026で、Best Esports AthleteはTeam SpiritのDota 2選手Yatoroが受賞し、ZywOo、donk、Chovy、erdeを抑えました。Best Esports TeamはTeam Vitality（CS2）、Best Esports GameはLeague of Legendsです。Game of the YearはGrand Theft Auto VIで、同作は8部門を獲得しました。",
-            "sources": [
-              {
-                "name": "Strafe Esports",
-                "url": "https://www.strafe.com/news/read/game-awards-2026-winners/"
-              }
-            ]
-          },
-          {
-            "title": "CS2 PGL Major Singapore、優勝候補VitalityがTHE ONEに0-2で敗退",
-            "body": "12月11日の準々決勝で、初のMajor出場となるTHE ONEがTeam VitalityをCache 13-11、Inferno 13-7で下し、準決勝に進みました。Vitalityは今年のケルンMajorに続き8強で姿を消しています。同日FURIAもSpiritを2-1で破り、12日の準決勝はG2対NAVI、THE ONE対FURIAの組み合わせです。決勝は13日にBO5で行われます。",
-            "sources": [
-              {
-                "name": "pley.gg",
-                "url": "https://pley.gg/cs2/the-one-vitality-2-0-major-quarter-final-ninja-defuse/"
-              }
-            ]
-          },
-          {
-            "title": "Fnaticに30万件超の情報流出の疑い、本人確認はまだ",
-            "body": "12月11日、ハッカー集団「The Cabal」がFnaticから盗んだとするデータを公開しました。分析サイトによると305,230件のアカウントが含まれ、ユーザー名、メールアドレス、電話番号、生年月日、パスワード関連のデータなどが入っているとされます。Fnaticは記事の時点で事実を認めていません。アカウントを持っている人はパスワード変更と二段階認証の設定が勧められています。",
-            "caution": "犯行を主張する側の公開と第三者の分析にもとづく報道で、Fnaticは公式に確認していません。",
-            "sources": [
-              {
-                "name": "Strafe Esports",
-                "url": "https://www.strafe.com/news/read/fnatic-reportedly-suffers-data-breach-affecting-over-305000-user-accounts/"
-              }
-            ]
-          },
-          {
-            "title": "Vitality、三冠のLoL女性部門Rising Beesを解散",
-            "body": "Team Vitalityは12月11日、League of Legends Game ChangersのチームRising Beesの解散を発表しました。2026年はEqual Esports Cup、LoL Game Changers Rising、Nova Seriesの主要3大会を制した直後での決定です。理由は明かされておらず、選手とスタッフは移籍先を探せる状態になりました。インクルーシブな大会シーンへの投資不足が改めて話題になっています。",
-            "sources": [
-              {
-                "name": "Strafe Esports",
-                "url": "https://www.strafe.com/news/read/team-vitality-disbands-league-of-legends-rising-bees-roster-despite-golden-road/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "クリプトはEMPの全シールドダメージが50に。ランクでの盾割り役としての価値が下がるので、Split 2開始（15日）までに構成を見直しておきましょう。",
-    "dates": [
-      "12/12 CS2 PGL Major Singapore 準決勝（G2対NAVI、THE ONE対FURIA）",
-      "12/13 CS2 PGL Major Singapore 決勝（BO5）",
-      "12/13 INZONE Community Cup 3／JIKEI COM 全国高校生大会エントリー締切",
-      "12/15 ランクSplit 2開始"
-    ],
-    "editorNote": "「Apexの大会」「チームと選手」欄は日英で3回以上探しましたが、直近24時間に確認できるニュースが無く空にしました（Team SilentのApex部門加入はFacebook投稿のみで日付が確認できず見送り）。まとめサイトのReddit紹介記事（TDMのBotロビーなど）はユーザー投稿のため外しました。"
-  },
-  {
-    "date": "2026-12-11",
-    "weekday": "金",
-    "coverage": "直近24時間分",
-    "headline": "CS2メジャー4強にG2とNAVI",
-    "hitokoto": "Apexは前日のC.A.R.・ネメシス調整以降、大きな新着なし。eスポーツ側ではPGL Major SingaporeでG2とNAVIが準決勝へ進み、12日に直接対決します。",
-    "sections": [
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "PGL Major Singapore、G2とNAVIが準決勝へ",
-            "body": "CS2のPGL Major Singapore準々決勝で、G2がNIPをNuke 13-10、Anubis 13-9の2-0で下しました。NAVIもStage 2・3を全勝で来たFUTをAncient 13-10、Dust2 13-11で破っています。G2のhuNter-にとってはShanghai 2024以来のメジャー4強です。両チームは12日（土）10:00 CET（日本時間18:00）の準決勝で対戦します。",
-            "sources": [
-              {
-                "name": "Pley.gg（G2 vs NIP）",
-                "url": "https://pley.gg/cs2/g2-nip-2-0-major-quarter-final-anubis/"
-              },
-              {
-                "name": "Pley.gg（NAVI vs FUT）",
-                "url": "https://pley.gg/cs2/navi-fut-2-0-major-quarter-final-makazze/"
-              }
-            ]
-          },
-          {
-            "title": "Alliance、CS2部門の5選手を全員ベンチに",
-            "body": "スウェーデンのAllianceは12月9日、CS2のavid、twist、upE、eraa、bobeksdeの5人全員をベンチに下げたと発表しました。当初の3年契約の区切りで、2027年に向けて戦略を見直すためとしています。8月にVRS 17位だったチームは12月7日時点で49位まで落ちていました。CS2からは撤退せず「ロスターの核」は残したい考えで、選手は制限付きフリーエージェントとして他チームの話を聞けます。",
-            "sources": [
-              {
-                "name": "Pley.gg",
-                "url": "https://pley.gg/cs2/alliance-move-entire-cs2-roster-to-the-bench-as-three-year-project-ends/"
-              }
-            ]
-          },
-          {
-            "title": "Wolves Esports、VALORANTから撤退",
-            "body": "英サッカークラブ・ウルブズのeスポーツ部門Wolves Esportsが、VALORANTから離れることをBilibiliの動画で発表しました。VCT China の2027〜28年パートナー8チームに選ばれず、China Thresholdでも敗退していました。2025年にはMasters Torontoで3位に入ったチームです。12月4日のCloud9に続き、パートナー枠を持たないチームの撤退が続いています。",
-            "sources": [
-              {
-                "name": "Pley.gg",
-                "url": "https://pley.gg/valorant/wolves-esports-step-away-from-valorant-after-three-vct-seasons/"
-              }
-            ]
-          },
-          {
-            "title": "BLAST Open 4（2027年）、開催地をリオからマルタへ変更",
-            "body": "BLASTは2027年の4つ目のBLAST Premier Openを、ブラジルのリオデジャネイロからマルタに移すと発表しました。理由は「法制度と計画上の事情」とだけ説明しています。日程は2027年10月8〜17日、賞金総額は125万ドルで、南米の予選枠2つはそのまま残ります。前日にはESL Pro League Season 25もサウジアラビアからストックホルムへの変更が発表されており、CS2の大型大会の開催地変更が2日続きました。",
-            "sources": [
-              {
-                "name": "Pley.gg",
-                "url": "https://pley.gg/cs2/blast-open-4-swaps-rio-de-janeiro-for-malta/"
-              }
-            ],
-            "more": [
-              {
-                "label": "BLASTの公式発表（日程・予選の仕組み）",
-                "url": "https://blast.tv/cs/news/blast-open-4-2027-info"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Apexでは15日のランクSplit 2開始が次の大きな節目です。C.A.R.とネメシスの弱体化後のメタがランクでどう落ち着くかに注目です。",
-    "dates": [
-      "12/12 18:00 PGL Major Singapore 準決勝 G2 vs NAVI（日本時間）",
-      "12/13 JIKEI COM Apex全国高校生大会 エントリー締切",
-      "12/15 Apex ランクSplit 2開始"
-    ],
-    "editorNote": "Apexの大会・チーム・更新の3欄は、直近24時間に新しい発表が見つからなかったため空にしました。C.A.R.・ネメシスの弱体化は前号で掲載済みです。シーズン32バトルパスにバンガロールとニューキャッスルのレジェンドスキンが入るというリークは、元の投稿が12月9日21時59分（日本時間）で期間外のうえ未確認情報のため外しました。"
-  },
-  {
-    "date": "2026-12-10",
-    "weekday": "木",
-    "coverage": "直近24時間分",
-    "headline": "C.A.R.とネメシスにナーフ、EAに再編報道",
-    "hitokoto": "12月9日の調整パッチでC.A.R.とネメシスが弱体化しました。近距離はC.A.R.、中距離はネメシスという定番の組み合わせを見直すタイミングです。",
-    "sections": [
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "C.A.R.とネメシスを弱体化、12月9日の調整パッチ",
-            "body": "Respawnは12月9日（現地時間）の更新でC.A.R. SMGとネメシスを弱体化した。C.A.R.はダメージが14から13に下がり、リロード時間、腰だめの拡散、拾ってから撃てるまでの時間が増えた。ネメシスは横反動と縦のばらつきが増え、マガジンは基本20→16発、紫・金32→28発など全段階で4発ずつ減少。開発は「C.A.R.がCipherの近距離メタを支配していた」「ネメシスはナーフ後も最も人気で信頼できる武器のまま」と説明しており、ランクやスクリムの武器構成に影響が出そうだ。",
-            "sources": [
-              {
-                "name": "Apex Legends 公式告知（Steam）",
-                "url": "https://steamcommunity.com/games/1172470/announcements/detail/708916870625886402"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "EAをSavvy Games傘下に、サウジが最終調整とFT報道",
-            "body": "英Financial Timesは12月8日、サウジアラビアがEAを傘下のSavvy Games Groupに組み込む取引の最終段階にあると報じた。EAはApex Legendsの発売元で、サウジ主導による550億ドルの非公開化が今年完了している。政府系ファンドPIFが数週間以内に発表する可能性があり、アンドリュー・ウィルソンCEOは続投して統合後の組織を率いる見通し。最終決定はまだで、規制当局の承認も必要とされる。",
-            "caution": "関係者の話にもとづく報道で、公式発表ではありません。PIFとSavvyはロイターの取材にすぐには回答していません。",
-            "sources": [
-              {
-                "name": "Reuters（WHBL掲載）",
-                "url": "https://whbl.com/2026/12/08/saudi-arabia-nears-deal-to-merge-ea-into-savvy-games-ft-reports/"
-              }
-            ]
-          },
-          {
-            "title": "DeNAがeスポーツ運営に本格参入、VALORANT国内大会を共催",
-            "body": "DeNAとライアットゲームズは12月9日、国内の『VALORANT』eスポーツ事業でのパートナーシップに基本合意したと発表した。期間は2027〜28年の2年間で、「VCT Pacific Japan Open」と「VALORANT Game Changers Japan」を共催し、DeNAが企画・運営・制作・協賛営業を担う。プロ野球やバスケの興行ノウハウを持つ企業が主催側に回る形だ。2027年は4月に約4,000人、7月に約7,000人規模の会場で決勝を開く予定。",
-            "sources": [
-              {
-                "name": "Saiga NAK",
-                "url": "https://saiganak.com/ja/event/dena-riotgames-valorant-partnership-report/"
-              },
-              {
-                "name": "スポーツ報知",
-                "url": "https://hochi.news/articles/20261209-OHT1T51170.html"
-              },
-              {
-                "name": "Negitaku.org",
-                "url": "https://www.negitaku.org/news/n-27993"
-              }
-            ]
-          },
-          {
-            "title": "Riot、行動規範2027年版で予測市場の利用禁止を明記",
-            "body": "Riot Gamesは12月9日、eスポーツグローバル行動規範の2027年版を公開し、予測市場に関わる行為の禁止を明確にした。選手ら関係者は、機密・非公開の情報を賭博や予測市場取引などに使うことも、他人に使わせることも禁じられる。不審な接触を速やかに報告する義務や、有効なハードウェアBAN中は大会に出場できないことも明記された。同規範は2024年の導入以来、毎年改定されている。",
-            "sources": [
-              {
-                "name": "電ファミニコゲーマー",
-                "url": "https://news.denfaminicogamer.jp/news/2612092u"
-              },
-              {
-                "name": "Inven Global",
-                "url": "https://www.invenglobal.com/articles/29774/riot-bans-esports-pros-from-prediction-markets-in-its-2027-esports-global-code-of-conduct"
-              }
-            ],
-            "more": [
-              {
-                "label": "Riot公式の告知（2027年版の変更点と規範本文へのリンク・英語）",
-                "url": "https://competitiveops.riotgames.com/en-US/news/2027-edition-of-riot-games-esports-global-code-of-conduct"
-              }
-            ]
-          },
-          {
-            "title": "Falcons、CS2のkarriganとkyousukeをベンチに",
-            "body": "Team Falconsは12月9日、CS2部門のkarriganとkyousukeをベンチに移すとXで発表した。PGL Major Singaporeでの敗退から4日後の決定で、Cologne Majorを制したメンバーで残るのはNiKo、TeSeS、m0NESYの3人。放出ではなくベンチ入りで、後任もIGLも発表されていない。",
-            "caution": "NiKoがIGLを引き継ぐという話は関係者情報にもとづく報道で、チームは発表していません。",
-            "sources": [
-              {
-                "name": "pley.gg",
-                "url": "https://pley.gg/cs2/falcons-bench-karrigan-and-kyousuke-four-days-after-major-exit/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "C.A.R.は1発13ダメージ、ネメシスはマガジンが各段階で4発減。撃ち合いの感覚が変わるので、ランクに入る前に射撃訓練場で確かめておきたい。",
-    "dates": [
-      "12/10〜11 PGL Major Singapore 準々決勝",
-      "12/11 22:00 INZONE Community Cup 3 エントリー締切",
-      "12/11〜14 Red Bull Home Ground World Final 2026（ZETA DIVISION出場）",
-      "12/13 INZONE Community Cup 3 予選・本戦",
-      "12/15 ランクSplit 2開始（公式未確認）",
-      "1/28〜31 ALGS Year 6 Championship（札幌）",
-      "2/21 V最協S7 本戦"
-    ],
-    "editorNote": "「Apexの大会」「チームと選手」は言葉を変えて3回以上探しましたが、直近24時間で出典を確かめられるニュースが無かったため空にしました。外した話題：シーズン32が2027年2月10日開始とするSNS投稿（公式未確認）、LTK APEXカスタム（記事の出典を確認できず）、ESL Pro League S25の開催地変更（規模が小さいため）、ウィンターエクスプレス（掲載済み）。"
-  },
-  {
-    "date": "2026-12-09",
-    "weekday": "水",
-    "coverage": "直近24時間分",
-    "headline": "NOEZ FOXXが賞金首、Split 2は15日開始",
-    "hitokoto": "札幌Championship出場を決めたNOEZ FOXXが、13日のコミュニティ大会に賞金首として出ます。ランクは15日にSplit 2へ切り替わる見込みで、リセット前の最後の1週間です。",
-    "sections": [
-      {
-        "key": "algs",
-        "stories": [
-          {
-            "title": "INZONE Community Cup 3が13日開催、NOEZ FOXXが賞金首に",
-            "body": "RATELは12月8日、ソニーマーケティング主催のオンライン大会「Apex Legends INZONE Community Cup 3」の制作・運営を担当すると発表した。LCQを突破してALGS Year 6 Championship出場を決めたNOEZ FOXXのMia.K、gavomk、kakigoori7がバウンティとして本戦に出る。Championship出場チームと同じロビーで戦える機会で、試合設定はALGSモード。エントリーは11日22時まで、予選と本戦は13日に行う。",
-            "sources": [
-              {
-                "name": "@Press（RATEL プレスリリース）",
-                "url": "https://www.atpress.ne.jp/news/1513668"
-              }
-            ]
-          },
-          {
-            "title": "JIKEI COM 全国高校生大会、エントリーは13日まで",
-            "body": "JCGは12月8日、滋慶学園COMと開く「JIKEI COM Apex Legends 全国高校生大会」のエントリーを13日まで受け付けていると発表した。参加費は無料で、3人1組のチーム戦だが1〜2人でも申し込める。前号で伝えた全日本高校eスポーツ選手権に続き、高校生がオフラインの舞台を目指せる大会になる。予選は12月19日にオンラインで行い、決勝は2027年2月6日に幕張メッセで開かれる。",
-            "sources": [
-              {
-                "name": "AppBank",
-                "url": "https://www.appbank.net/2026/12/08/game/3194923.php"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "ランクSplit 2は12月15日開始、ランクもリセット",
-            "body": "海外メディアShatteredは12月8日、シーズン31「Cipher」のランクSplit 2が12月15日18時（UTC、日本時間16日3時）に始まり、同時にランクがリセットされると伝えた。日付はMetaBotのシーズンデータによるもの。今のランクで盛れるのはあと1週間で、リセット直後はロビーの実力差が大きくなりやすい。同記事によるとシーズン31は2027年2月9日まで続く予定で、Split 2もダイヤ以上で2体BANの現行ルールのまま進む。",
-            "caution": "日付はゲームファイルを読み取る外部サイトの情報で、EAの公式発表は確認できていません。",
-            "sources": [
-              {
-                "name": "Shattered",
-                "url": "https://shattered.io/esports/apex-legends-tier-list-split-2-reset-dec-15-two-bans-pathfinder-octane-loba-revenant/"
-              },
-              {
-                "name": "MetaBot",
-                "url": "https://metabot.gg/en/apex-legends/seasons"
-              }
-            ],
-            "more": [
-              {
-                "label": "全31シーズンの開始日・終了日とSplit 2の開始時刻（英語）",
-                "url": "https://metabot.gg/en/apex-legends/seasons"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "VCT EMEA 2027、パートナーチームもCup出場は自力で",
-            "body": "Riot Gamesは12月8日、VCT EMEA 2027の形式を公表した。パートナー8チームが招待されるのはKickoff（1月14日〜2月7日、ベルリン）だけで、ステージ1・2は地域ごとのOpenを勝ち上がった12チームがCupに出る。6チーム×2グループのリーグ戦はなくなり、下部のチームにも毎ステージ道が開く。Cup 1はワルシャワ、Cup 2はイスタンブールで決着する。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/valorant/vct-emea-partners-must-earn-their-cup-spots-in-2027/"
-              }
-            ]
-          },
-          {
-            "title": "中国の配信大手DouYu、当局への追加返納で赤字に",
-            "body": "中国のゲーム配信プラットフォームDouYuは12月8日に第3四半期決算を発表し、純損益が7410万元の赤字になった。配信者の過去の違法行為に関連して、当局に6240万元を追加で返納したことが響いた。売上は14.2%減の7億7140万元で、今期から月間利用者数（MAU）の開示もやめた。配信プラットフォームがeスポーツの配信や配信者への支払いを今の水準で続けられるかが問われている。",
-            "sources": [
-              {
-                "name": "The Esports Advocate",
-                "url": "https://esportsadvocate.net/2026/12/douyu-q3-2026-loss-streamer-payment/"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "参加型の大会が2つ、どちらも今週末が締切です（INZONEは11日22時、高校生大会は13日）。ランクはSplit 2のリセットが15日に来る見込みなので、目標ランクがある人は今週中に。",
-    "dates": [
-      "12/11 22:00 INZONE Community Cup 3 エントリー締切",
-      "12/13 INZONE Community Cup 3 予選・本戦／JIKEI COM高校生大会 エントリー締切",
-      "12/15 ランクSplit 2開始（18:00 UTC、公式未確認）",
-      "12/19 JIKEI COM高校生大会 オンライン予選",
-      "1/28〜31 ALGS Year 6 Championship（札幌）",
-      "2/21 V最協S7 本戦"
-    ],
-    "editorNote": "「チームと選手」は日本語・英語で3回探しましたが、この24時間に確認できるApexの移籍・加入発表が無かったため空にしました。FENNEL Delta Force部門の世界大会準優勝（12/8リリース）は大会自体が11/27〜29のため外しました。Apexの12月特典まとめ（コイン購入ボーナス）は購入の案内になるため外しました。"
-  },
-  {
-    "date": "2026-12-08",
-    "weekday": "火",
-    "coverage": "直近24時間分",
-    "headline": "高校Apex日本一はS高、SOTENは3選手が契約満了",
-    "hitokoto": "全日本高校eスポーツ選手権のApex部門でS高等学校のチームが優勝しました。国内ではSOTENがApex部門3選手の契約満了を発表しています。",
-    "sections": [
-      {
-        "key": "algs",
-        "stories": [
-          {
-            "title": "全日本高校eスポーツ選手権、Apex部門はS高等学校が優勝",
-            "body": "「第4回NASEF JAPAN全日本高校eスポーツ選手権」のエーペックスレジェンズ部門全国決勝が12月6日にオンラインで行われ、20チームの中からS高等学校「トロールやめてね ft.kps」が生存43・撃破41の計84ポイントで優勝した。2位はルネサンス大阪高等学校 梅田eスポーツアカデミー「養豚ブラザーズ」の73ポイント、3位はN高等学校「POP STAR 樽吉」の59ポイント。ベストプレイ賞はクリプトを使ったN高等学校「草 E-sports」のETiAS youzyo選手が受賞した。大会は全6部門で、残る部門の全国決勝は12月12日から20日にかけて開かれる。",
-            "sources": [
-              {
-                "name": "リセマム",
-                "url": "https://s.resemom.jp/article/2026/12/07/88566.html"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "team",
-        "stories": [
-          {
-            "title": "SOTEN、Apex部門の3選手が契約満了で脱退",
-            "body": "SOTEN E-sportsは12月7日、Apex Legends部門の7ne、zkYuTa、midoの3選手が同日付で契約満了となり、チームを脱退すると公式Xで発表した。3選手が同じ日にそろってチームを離れる形になる。今後の活動は選手本人からの発表を待ってほしいとしており、移籍先や部門のこれからについては触れていない。",
-            "sources": [
-              {
-                "name": "SOTEN 公式X",
-                "url": "https://x.com/SOTEN_ST/status/2129815841478955055"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "EAのアンチチート「Javelin」、求人にSteamOSへの言及",
-            "body": "EAのアンチチート「Javelin」の求人にSteamOSへの言及があると、12月7日に海外メディアが報じた。Redditユーザーが見つけた求人がもとで、実現すれば現在SteamOSに対応していないApex LegendsやBattlefield 6がSteam Deckで遊べるようになる可能性がある。ただし求人は計画の確定を意味せず、EAやValveからの公式発表はまだ出ていない。",
-            "caution": "求人情報をもとにした報道で、EAの公式発表ではありません。",
-            "sources": [
-              {
-                "name": "LavX News",
-                "url": "https://news.lavx.hu/article/ea-s-javelin-anti-cheat-may-be-heading-to-steamos"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "VCT 2027、Championship Pointsを全階層に拡大",
-            "body": "Riot Gamesは12月7日、VCTのChampionship Pointsを2027年から大会の全階層に広げると発表した。オープン予選優勝の10ポイントからStage 2 Cup優勝の3,500ポイントまであり、各ステージでは最高順位のポイントだけが加算される。ポイントを保つには、獲得時の5人のうち3人以上を残す必要がある。パートナー外のチームにも実績が積み上がる仕組みで、2027年の詳しい形式は今週中に発表される予定。",
-            "sources": [
-              {
-                "name": "Pley",
-                "url": "https://pley.gg/valorant/vct-2027-expands-championship-points-to-every-level-of-the-circuit/"
-              }
-            ]
-          },
-          {
-            "title": "CS2のPGL Major Singapore、プレーオフ8チームが出そろう",
-            "body": "CS2の「PGL Major Singapore 2026」はStage 3が終わり、プレーオフの組み合わせが決まった。Esports Chartsによると、最後の枠を争ったMOUZ対Team Spirit戦が同時視聴926,811人でStage 3の最多となったが、同じ段階のIEM Cologne Major 2026より23.81%少ない。準々決勝は12月10日にG2 Esports対Ninjas in PyjamasとFUT Esports対Natus Vincere、11日にTeam Vitality対1win TeamとFURIA対Team Spiritが行われる。",
-            "sources": [
-              {
-                "name": "Esports Charts",
-                "url": "https://escharts.com/news/pgl-major-singapore-stage-3-viewership"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Apex本体の公式な更新は無い一日でした。ウィンターエクスプレスは現地時間12月8日開始で、1月5日まで続きます。",
-    "dates": [
-      "12/8〜1/5 ウィンターエクスプレス復刻",
-      "12/10〜11 PGL Major Singapore 準々決勝",
-      "1/28〜31 ALGS Year 6 Championship(札幌)",
-      "2/21 V最協S7 本戦"
-    ],
-    "editorNote": "『LoL』Worlds 2027名古屋開催の記事は元の発表が11月16日だったため外しました。Apex選手に関する未確認のうわさを扱うまとめ記事も外しています。Javelinの記事は、もとになったXDAの記事本文を開けなかったため、内容を確認できたLavX Newsだけを出典にしました。"
-  },
-  {
-    "date": "2026-12-07",
-    "weekday": "月",
-    "coverage": "週末を含む72時間分",
-    "headline": "札幌Championshipまで7週間",
-    "hitokoto": "ALGS Year 6 Championshipの出場40チームが出そろい、APAC Northからは8チーム。ゲーム内は明日からウィンターエクスプレスが復刻します。",
-    "sections": [
-      {
-        "key": "algs",
-        "stories": [
-          {
-            "title": "ALGS Year 6 Championship、APAC Northは8チームが札幌へ",
-            "body": "ALGS Year 6 Championshipは2027年1月28日〜31日、札幌の大和ハウス プレミストドームで開催されます。40チーム・賞金総額200万ドルで、グループステージ2日、ブラケット、マッチポイントファイナルの3ステージ制。APAC NorthからはZETA DIVISION、UNLIMIT、REJECT、ENTER FORCE.36、White Grim Reaper、KINOTROPE CLUBに加え、LCQ経由でNOEZ FOXXとALTERNATIVEが出場します。Split 1 Playoffsを制したUNLIMITが地元開催でどこまで行けるかが焦点です。",
-            "caution": "GameWithが12月4日に更新したまとめ記事をもとにしています。日程の細部は公式の発表で変わることがあります。",
-            "sources": [
-              {
-                "name": "GameWith",
-                "url": "https://gamewith.jp/gamedb/4679/articles/66808"
-              }
-            ]
-          },
-          {
-            "title": "V最協がApexで約2年半ぶりに復活、本戦は2月21日",
-            "body": "渋谷ハルさんが12月2日、「VTuber最協決定戦 ver.APEX LEGENDS Season7(V最協S7)」の開催を発表しました。本戦は2027年2月21日(日)。2月15日〜19日がスクリム、20日が前夜祭です。Apexでの開催は約2年半ぶりで、Championship直後のカジュアルシーンの目玉になりそうです。",
-            "sources": [
-              {
-                "name": "KAI-YOU",
-                "url": "https://kai-you.net/article/97321"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "update",
-        "stories": [
-          {
-            "title": "ウィンターエクスプレスが12月8日から復刻、1月5日まで",
-            "body": "EAとRespawnは日本時間12月4日、ウィンターエクスプレスのトレーラーを公開しました。期間は現地時間12月8日〜1月5日。ホリデー仕様のワールズエッジで3部隊が列車を奪い合い、先に3ラウンド取った部隊の勝ちです。ロードアウトは5種類から選択、アモ・セル・バッテリーは使い放題で医療キットは無し。ストアにはジブラルタル「ブラザーベア」などのホリデー限定スキンが並びます。",
-            "sources": [
-              {
-                "name": "EAA FPS News",
-                "url": "https://fpsjp.net/archives/589842"
-              }
-            ]
-          },
-          {
-            "title": "日本サーバーのエイムアシスト論争、Redditで再燃",
-            "body": "r/apexlegendsに12月6日、日本サーバーのPCロビーからエイムアシストを消すべきだとする投稿が立ちました。投稿者はキーマウの元マスターで、代わりにパッドでもキーマウと同じキャラコンをできるようにすべきだと主張。コメント欄は「エイムアシストが有利」という声が多く、解決策としては入力デバイス別のマッチを推す意見が目立ったといいます。",
-            "caution": "ユーザーの投稿とその反応を紹介した記事です。Respawnが仕様の変更を発表したわけではありません。",
-            "sources": [
-              {
-                "name": "EAA FPS News",
-                "url": "https://fpsjp.net/archives/590368"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "esports",
-        "stories": [
-          {
-            "title": "平均年齢94歳の『鉄拳8』大会がギネス世界記録に",
-            "body": "ケアeスポーツ協会が12月6日に開いた『鉄拳8』の大会「第14回ケアeスポーツCUP」が、ギネス世界記録「eSportsトーナメント出場者の最高平均年齢」に認定されました。出場したのは高齢者施設に入居する8人で、平均年齢は94歳121日、最年長は103歳。各施設からオンラインで対戦し、91歳の荒木壽子さんが優勝しました。",
-            "sources": [
-              {
-                "name": "Game*Spark",
-                "url": "https://www.gamespark.jp/article/2026/12/07/175749.html"
-              }
-            ]
-          }
-        ]
-      }
-    ],
-    "point": "Championshipまでは大会の空白期間。その間のゲーム内はウィンターエクスプレス、年明けは札幌、2月はV最協という流れです。",
-    "dates": [
-      "12/8 ウィンターエクスプレス復刻(〜1/5)",
-      "1/28〜31 ALGS Year 6 Championship(札幌)",
-      "2/21 V最協S7 本戦"
-    ],
-    "editorNote": "「チームと選手」の欄は、この期間に出典で確かめられた移籍・加入のニュースが無かったため空です。誤BAN約1,000人の解除(11月20日)は期間より古いため外しました。"
-  }
+ {
+  "date": "2026-12-26",
+  "weekday": "土",
+  "coverage": "直近24時間分",
+  "headline": "スプリット2序盤、プラチナが4割超",
+  "hitokoto": "スプリット2序盤のランク分布が出て、プラチナが41.683%と最多になりました。消えたはずのフルオートのプラウラーがバグで使えるという報告も広がっています。",
+  "sections": [
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "12月下旬のランク分布、プラチナが41.683%で最多",
+      "body": "Apexlegendsstatus.comの集計による12月下旬のランク分布が12月25日に紹介され、プラチナが41.683%で最も多いランクになりました。スプリット1だった12月中旬の前回と比べ、プラチナは16.016ポイント増、ダイヤは15.870ポイント減の12.022%です。マスターは0.336%、プレデターは0.368%でした。スプリット2が始まって間もない時点の数字です。",
+      "caution": "外部の統計サイトの集計で、公式が発表した数字ではありません。",
+      "sources": [
+       {
+        "name": "Apex Legendsまとめ速報 えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/ibnrx/"
+       }
+      ]
+     },
+     {
+      "title": "レジェンド使用率、パスファインダーが13.6%で首位を維持",
+      "body": "同じく12月25日に紹介された12月下旬のレジェンド使用率では、パスファインダーが13.6%で1位を守りました。2位オクタン7.9%、3位マッドマギー7.4%、4位ローバ6.7%で、上位4人の顔ぶれは前回と同じです。ヴァンテージは0.5ポイント増の3.6%で11位から9位に上がりました。約3550万人を対象にした全ランク・全モードの数字で、最下位はバリスティックの0.5%です。",
+      "caution": "外部の統計サイトの集計で、公式が発表した数字ではありません。",
+      "sources": [
+       {
+        "name": "Apex Legendsまとめ速報 えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/aktwksqe/"
+       }
+      ]
+     },
+     {
+      "title": "フルオートのプラウラーがバグで復活との報告",
+      "body": "削除されたはずのプラウラーのフルオート射撃が、バグで使える状態になっているという報告がRedditに投稿され、12月25日に国内でも紹介されました。特定の武器からの持ち替えで起きるとされ、配信者が使い続けていて不公平だとして修正を求める内容です。ランクなどで床にセレクトファイアが落ちていたという声も寄せられています。開発側の対応は記事の時点で示されていません。",
+      "caution": "プレイヤーの投稿をもとにした情報で、公式は不具合を認めていません。原因の説明も投稿者たちの推測です。",
+      "sources": [
+       {
+        "name": "Apex Legendsまとめ速報 えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/apex-20261224-173003/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "CS2、Spiritがzont1xをラインナップから外す",
+      "body": "Team Spiritが12月25日、Xへの投稿で21歳のウクライナ人ライフラーzont1xに別れを告げました。HLTVの表記はベンチ入りです。2023年のトップチーム昇格から12のタイトルを取った選手で、2025年12月に復帰してから1年での離脱になります。2026年のHLTVレーティングは0.98でチームの5人で最も低い数字でした。後任は未発表で、チームは4人のまま1月17〜24日のPGL Bucharestを迎えます。",
+      "caution": "後任にアカデミー出身の18歳syph0の名前が挙がっていますが、うわさの段階でSpiritは認めていません。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/zont1x-out-of-spirit-lineup-a-year-after-his-return/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "スプリット2の序盤はプラチナに人が集まっていて、ダイヤ以上はまだ12%台です。次のゲーム内の動きは1月5日（現地時間）のミッドシーズンアップデートになります。",
+  "dates": [
+   "1/2〜4 CS2 ACL Challenger 2027 Season 1",
+   "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/6ごろ ストアの年末セール終了見込み",
+   "1/17〜24 CS2 PGL Bucharest 2027",
+   "1/24 GCEXPO 2027 feat. ALGS Sapporo（学校対抗Apex大会）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）"
+  ],
+  "editorNote": "Apexの大会とチーム・選手の欄は、この24時間に新しい発表が見つからなかったため空です。記事は4本にとどめました。Esports.netの100 Thieves優勝（元記事12/21）、M8ワイルドカード（12/20）、Top Esports新体制（12/19）は掲載日が12/25でも元の公開日が古いため外しました。BLGのDiable獲得（発表12/22）、FURIAのトロフィー表記ミス（12/22）、Esports Chartsの年間視聴時間（記事12/23）も期間外です。"
+ },
+ {
+  "date": "2026-12-25",
+  "weekday": "金",
+  "coverage": "直近24時間分",
+  "headline": "Apexは静かな年末、LPLから2チーム離脱",
+  "hitokoto": "Apexはこの24時間、大会・移籍・更新のどれも新しい発表がありませんでした。ほかのゲームでは、LoLの中国リーグLPLからNIPとOMGが2027年の不参加を表明しています。",
+  "sections": [
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "LoL、NIPとOMGが2027年のLPLに不参加",
+      "body": "中国のLoLリーグLPLで、OMGが12月23日にWeiboで2027年の不参加を表明し、約2時間後にNIPの深圳部門も「運営計画の変更」を理由に続きました。NIPは11月末に選手全員とコーチを放出済みで、親会社は2025年に2億3810万ドルの赤字を出しています。どちらも恒久的な撤退かどうかは明言していません。空いた2枠は新規チームで埋まり、14チーム体制が続く見込みです。",
+      "caution": "空いた枠の行き先やリーグ側の承認は、記事の時点で公式に確認されていません。",
+      "sources": [
+       {
+        "name": "Esports.net",
+        "url": "https://www.esports.net/news/gaming/nip-and-omg-exit-2027-lpl-as-nip-writes-down-its-league-rights-by-41-3-million/"
+       }
+      ]
+     },
+     {
+      "title": "CS2、TYLOOがAWPerのJeeをベンチへ",
+      "body": "TYLOOが12月24日、AWPerのJeeをスタメンから外して非アクティブにすると発表しました。クラブと選手が話し合い、合意したうえでの決定としています。Jeeは2024年6月の加入から381マップに出場し、最後の試合はBC.Gameに0-2で敗れた12月20日のeXTREMESLAND決勝でした。後任のAWPerは未発表で、チームは4人のまま1月2〜4日のACL Challengerを迎えます。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/tyloo-bench-awper-jee-after-two-and-a-half-years/"
+       }
+      ]
+     },
+     {
+      "title": "CS2、LegacyがHUASOPEEKの獲得を正式発表",
+      "body": "ブラジルのLegacyが12月24日、9zからチリ出身のライフラーHUASOPEEKを獲得したと発表しました。10月に自ら希望してベンチに下がったn1ssimの枠を埋める補強で、チームは5人体制に戻ります。HUASOPEEKは今年、XSE Pro League広州で9zの優勝に貢献しMVPに選ばれた23歳です。初戦は1月17〜24日のPGL Bucharest 2027になる見込みで、契約期間は公表されていません。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/legacy-make-huasopeek-signing-official/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Apexの次の動きは年明けです。1月4日のパッチノート公開と5日のミッドシーズンアップデート、そして1月28日からの札幌Championshipを押さえておけば十分です。",
+  "dates": [
+   "1/2〜4 CS2 ACL Challenger 2027 Season 1",
+   "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/6ごろ ストアの年末セール終了見込み",
+   "1/17〜24 CS2 PGL Bucharest 2027",
+   "1/24 GCEXPO 2027 feat. ALGS Sapporo（学校対抗Apex大会）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）"
+  ],
+  "editorNote": "今日は3本だけです。「Apexの大会」「チームと選手」「ゲームの更新」は、日本語・英語で言葉を変えて探し、えぺタイムズ・Liquipediaの移籍一覧（12月16日が最後）・eスポーツニュースジャパンも確認しましたが、この24時間の新しい発表が見つからず空にしました。Steamの同時接続が減っているという話題は掲示板の書き込みだけで数字を確かめられず、FURIAのMajorトロフィーでmolodoyの名前の順が逆になっている件は発端が12月22日の投稿だったため、どちらも外しました。"
+ },
+ {
+  "date": "2026-12-24",
+  "weekday": "木",
+  "coverage": "直近24時間分",
+  "headline": "ドーサルダガーに色違いのリーク",
+  "hitokoto": "Apexは大会も移籍も動きがなく、話題はストアまわりだけでした。ゴジラコラボの格闘スキンに色違いが出るというリークと、年末セールの開始が主なニュースです。",
+  "sections": [
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "ドーサルダガーに色違いのリーク、1月の更新で登場か",
+      "body": "リーカーのHYPERMYST氏が12月23日、ゴジラコラボの汎用格闘「ドーサルダガー」の色違いがゲームのファイル内に記載されていると投稿しました。現在のビルドにはまだ入っておらず、1月5日（現地の日付）のアップデートでミシックショップに直接追加される可能性があるとしています。同氏は、元の青い色はイベント限定になるとも答えています。色違いの見た目や価格、入手方法は分かっておらず、公式の発表はまだありません。",
+      "caution": "リーカーの投稿にもとづく情報で、公式発表ではありません。投稿に付いた画像も色を変えたイメージとみられます。",
+      "sources": [
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/ocbo2ri/"
+       }
+      ]
+     },
+     {
+      "title": "ストアで年末セール開始、1月6日までの見込み",
+      "body": "12月23日からストアで年末セールが始まりました。Apexパックのセットやスキンバンドルが最大59%OFFで並んでおり、50パックは33%OFFの3,350コイン、10パックは50%OFFの500コインで、どちらも2回までです。ローバ、コンジット、バリスティックのスキンバンドルも対象になっています。ストア画面の残り時間は23日10時ごろの時点で13日17時間で、1月6日まで続く見込みです。",
+      "sources": [
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/anpwjj/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "CS2、StarSeries 21は賞金3倍の150万ドル 10月に中国で",
+      "body": "StarLadderは12月23日、StarSeries Season 21を2027年10月21日〜24日に中国で開くと発表しました。8チームで賞金総額150万ドルを争い、9月にバルセロナで行われたSeason 20の50万ドルから3倍になります。7チームは2027年8月2日時点のVRS上位から招待し、残り1枠はオンライン予選で決めます。開催都市と会場はまだ発表されていません。同じ週に中国でFISSURE Playground 5も行われ、日程が重なります。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/starseries-21-triples-its-prize-pool-for-october-event-in-china/"
+       }
+      ]
+     },
+     {
+      "title": "TFT、ZETAのtitleがAPAC大会を制し世界大会へ",
+      "body": "ZETA DIVISIONのtitle選手が、12月18日〜20日に行われた『チームファイト タクティクス』の「TPC APAC K/DA Cup」で優勝しました。APACの32名が出場した大会で、Day 2を合計65ポイントの総合1位で通過し、8名の決勝では第4戦と第5戦で連続1位を取って優勝を決めています。賞金総額は30,200ドルです。この優勝で、シーズン最高峰の世界大会「Tactician's Crown」への出場権を得ました。",
+      "sources": [
+       {
+        "name": "eスポーツニュースジャパン",
+        "url": "https://esportsnewsjapan.jp/zeta-title-tpc-apac-kda-cup-win/"
+       }
+      ]
+     },
+     {
+      "title": "IeSF世界選手権のeFootball、日本代表おしゅしがベスト8",
+      "body": "JESUは、12月15日〜20日にインドネシア・バンテンで開かれた「ワールドeスポーツチャンピオンシップ 2026」の『eFootball』で、日本代表のおしゅし選手がベスト8に入ったと報告しました。96の国と地域の代表が参加した種目で、グループリーグを全勝で抜け、決勝トーナメントでUAE、オマーン、エジプトに勝ちましたが、準々決勝でロシアに敗れました。優勝はヨルダンです。次回大会は2027年にカザフスタンのアスタナで開かれます。",
+      "sources": [
+       {
+        "name": "eスポーツニュースジャパン",
+        "url": "https://esportsnewsjapan.jp/wec2026-efootball-oshushi-top8/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "ドーサルダガーの色違いはまだリークの段階です。答えが出るのは、1月4日公開のパッチノートと1月5日（現地時間）のミッドシーズンアップデートです。",
+  "dates": [
+   "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/6ごろ ストアの年末セール終了見込み",
+   "1/24 GCEXPO 2027 feat. ALGS Sapporo（学校対抗Apex大会）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）",
+   "10/21〜24 CS2 StarSeries Season 21（中国）"
+  ],
+  "editorNote": "「Apexの大会」と「チームと選手」は、日本語・英語で探し直しても直近24時間の新しいニュースが見つからなかったため空にしました（Liquipediaの移籍一覧も12月16日が最後）。TFTとeFootballは大会自体が12月20日までですが、結果の発表記事が12月24日付だったため載せています。Esports Chartsの2026年視聴時間ランキング（元の発表は12月18日）、Eディストリクトが昼に戻った件（Redditの投稿のみで公式の説明なし）、CS2のBIGやFaZeアカデミーの記事（12月22日付）は外しました。"
+ },
+ {
+  "date": "2026-12-23",
+  "weekday": "水",
+  "coverage": "直近24時間分",
+  "headline": "Fnaticが3名放出、ロスター刷新へ",
+  "hitokoto": "FnaticがKernel garcia、ILY、YunDコーチの脱退を発表し、Apex部門は続けたうえでロスターを作り直す。新メンバーの発表は1月以降。",
+  "sections": [
+   {
+    "key": "algs",
+    "stories": [
+     {
+      "title": "札幌で学校対抗Apex大会、世界大会の4日前に開催",
+      "body": "FENNELを運営するFennelが、1月24日に札幌で「GCEXPO 2027 feat. ALGS Sapporo」を開くと発表した。Apexの学校対抗戦は高校生の部と大学・専門学校の部で各16チーム、形式は3対3のトーナメント（予定）。1月28〜31日のALGS Championshipに合わせた催しで、約20社が出展する合同企業説明会や学生の作品展示もある。応募は特設サイトで受け付けている。",
+      "sources": [
+       {
+        "name": "eスポーツニュースジャパン",
+        "url": "https://esportsnewsjapan.jp/fennel-gcexpo-2027-algs-sapporo/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "team",
+    "stories": [
+     {
+      "title": "Fnatic、Kernel garcia・ILY・YunDコーチが脱退",
+      "body": "Fnaticの日本公式アカウントが12月22日、Apex部門からKernel garcia、ILY、YunDコーチの3名が脱退すると発表した。あわせて出した「Fnatic Apexの今後について」ではロスターを刷新すると説明し、競技シーンには残るとしている。FnaticはLCQ APAC Northで敗退し、札幌のALGS Championshipには出場しない。新しいロスターは来月以降に順次発表され、3名の行き先や、10月に加入したChromの去就は明かされていない。",
+      "sources": [
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/q1ncnvl/"
+       },
+       {
+        "name": "TalkEsport",
+        "url": "https://www.talkesport.com/news/apex-legends/fnatic-apex-kernel-garcia-ily-yund-leave-roster/"
+       }
+      ],
+      "more": [
+       {
+        "label": "Fnaticが新オーナーに買収された12月14日の発表のまとめ",
+        "url": "https://apexlegends-leaksnews.com/gl3wakx/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "CS2、StaehrもAstralis退団へ 1月のPGL Bucharestが最後",
+      "body": "Astralisは、Staehrが1月のPGL Bucharestを最後にチームを離れると認めた。在籍は3年半で、移籍先としてはFalconsの名前が挙がっている。IGLのHooXiの退団に続く主力の離脱で、Astralisは大会後にロスターを組み直すことになる。",
+      "caution": "Falconsへの移籍は報道段階で、公式発表ではありません。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/astralis-confirm-staehr-exit-after-one-last-event-in-bucharest/"
+       }
+      ]
+     },
+     {
+      "title": "VCT China Kickoffの組み合わせ決定、BLGはTraceと初戦",
+      "body": "VCT China Kickoff 2027の組み合わせが決まり、SmoggyのいるBilibili Gamingは初戦でCHICHOOとnobodyのいるTrace Esportsと当たる。大会は1月14〜31日で、上位3チームがMasters Seoulへ進む。Weibo GamingとEDGは新メンバーを加えた布陣で初戦を迎える。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/valorant/vct-china-kickoff-2027-draw/"
+       }
+      ]
+     },
+     {
+      "title": "HLTVの2026年トップ20、今日から1日1人ずつ発表",
+      "body": "CS2の年間ベストプレイヤーを決めるHLTV Top 20の発表が12月23日に始まる。20位から1日1人ずつ公開され、上位3人は1月9日にベオグラードで発表される。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/hltv-top-20-players-of-2026-every-name-as-it-is-revealed/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Fnaticは撤退ではなく作り直し。APAC Northのオフシーズンの移籍は、1月の新ロスター発表から本格的に動きそうです。",
+  "dates": [
+   "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/9 HLTV Top 20 上位3人の発表（ベオグラード）",
+   "1/14〜31 VCT China Kickoff",
+   "1/24 GCEXPO 2027 feat. ALGS Sapporo（学校対抗Apex大会）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）"
+  ],
+  "editorNote": "「ゲームの更新」は、直近24時間に公式の発表や新しいパッチが見つからなかったため空にしました。Pleyの3本は記事ページの要約と見出しで内容を確かめています。掲示板やRedditの話題をまとめた記事は、公式発表ではないので外しました。"
+ },
+ {
+  "date": "2026-12-22",
+  "weekday": "火",
+  "coverage": "直近24時間分",
+  "headline": "開発が年末あいさつ、次は1月の更新",
+  "hitokoto": "Apexは年末モードに入り、開発チームがあいさつ動画で2027年の計画に触れました。大会と移籍の新しい発表は無く、次の動きは1月5日のミッドシーズンアップデートです。",
+  "sections": [
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "開発チームが年末あいさつ動画、2027年の計画に言及",
+      "body": "Apex公式が日本時間12月22日、開発チーム4人による約37秒の年末あいさつ動画を公開しました。フランチャイズディレクターのJosh Bridge氏は「2027年に向けた計画に力を入れて取り組んできた」と話しましたが、中身は明かしていません。公式が発表済みの次の予定は1月5日（現地時間）のミッドシーズンアップデートで、パッチノートは前日の1月4日に公開されます。",
+      "sources": [
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/hjg1u25/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "Twitchの次期CEO、数年ぶりにApexをプレイ",
+      "body": "Twitchの次期CEO、Stephen Gillett氏が日本時間12月21日、数年ぶりにApexをプレイしたとXに投稿しました。「気に入った。また普段遊ぶゲームに加えようか考えている」としており、画像のプレイ時間は340時間13分でした。配信するかどうかには触れておらず、Twitchでの扱いが変わる話でもありません。就任は2027年1月の予定で、NiceWigg氏は1月末の札幌のLANを見てほしいと返信しています。",
+      "caution": "個人のX投稿の紹介で、TwitchやEAの公式発表ではありません。",
+      "sources": [
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/gh6rgu3/"
+       }
+      ]
+     },
+     {
+      "title": "CS2、HooXiがAstralisを退団しフリーに",
+      "body": "Astralisは12月21日、IGLのHooXiが18か月で退団したとXで発表しました。クラブは、メジャーへの復帰と2019年以来となるLANでの優勝に貢献したと感謝を伝えています。HooXiは10月9日にベンチへ下がっており、当時は年末までの契約の延長条件で合意できなかったと書いていました。31歳の本人はフリーエージェントになり、次の所属先はまだ出ていません。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/hooxi-leaves-astralis-a-better-place-than-when-i-joined/"
+       }
+      ]
+     },
+     {
+      "title": "VALORANT、babybayがWeibo Gamingに正式加入",
+      "body": "Weibo Gamingは12月21日、元G2 Esportsのbabybayの加入をXで発表しました。VCT Chinaのパートナーチームとして迎える最初のシーズンに向けた補強です。5日前には両者の話し合いが止まっているとの報道が出ていましたが、本人は発表の直後に、中国でプレーするために来たと投稿してうわさを否定しました。契約期間は発表されていません。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/valorant/babybay-officially-joins-weibo-gaming/"
+       }
+      ]
+     },
+     {
+      "title": "VALORANT、EDGがRossyら3人を獲得",
+      "body": "EDward Gamingは12月21日、Rossy、iamgrq、yosemiteの3人と2027年のVCTシーズンに向けて契約したとWeiboで発表しました。ENVYから来るRossyがIGLを務め、2024年にT1で指導を受けたAutumnヘッドコーチと再び組みます。2024年のChampionsを制した5人はすでに全員がチームを離れており、Jieni7とstewを加えた新しい5人で臨みます。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/valorant/edg-sign-rossy-iamgrq-yosemite-vct-2027/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Apexの公式発表は年明けまで少なくなりそうです。1月4日のパッチノート公開と、1月28日からのALGS Championship（札幌）を覚えておきましょう。",
+  "dates": [
+   "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/14 VCT Americas Kickoff 開幕（サンパウロ）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）",
+   "2/21 V最協Apexシーズン7 本戦"
+  ],
+  "editorNote": "「Apexの大会」「チームと選手」は日本語・英語で言葉を変えて探し、Pley・EA公式フォーラム・えぺタイムズ・VTuber Game Naviも確認しましたが、この24時間の新しい発表が見つからず空にしました。年末セールのリーク（リーカーの投稿は日本時間12月20日）と、CS2のFISSURE Playground 5（発表は12月20日）は、元の発表が期間より前の可能性があるため外しました。LoLのCyanide氏の訃報とVALORANTのBONK失格は、検索に出たものの10〜11月の出来事でした。"
+ },
+ {
+  "date": "2026-12-21",
+  "weekday": "月",
+  "coverage": "週末を含む72時間分",
+  "headline": "Peace祭、きんぐだむが優勝",
+  "hitokoto": "Peace祭は予選ロビーB5位通過の「きんぐだむ」が、決勝で最初にマッチポイントを点灯させてそのまま優勝しました。チーム移籍とゲーム更新は週末に新しい動きがありませんでした。",
+  "sections": [
+   {
+    "key": "algs",
+    "stories": [
+     {
+      "title": "Peace祭、きんぐだむがマッチポイント決勝を制す",
+      "body": "12月20日のPeace祭決勝は、きんぐだむ（かつきんぐ・わしん・しろくまのぶらん）が71ポイントで優勝し、賞金60万円を獲得しました。予選はロビーB5位通過でしたが、50ptマッチポイント制の決勝で最初に点灯させています。2位はチームwayachang（60pt）、3位はチームXtsuvi（55pt）、MVPは「ほのたんヅ」の西村ほのかさんでした。予選首位通過の1RKは8位、ジンギスカン食べ隊は6位に終わっています。",
+      "caution": "公式発表そのものではなく、UNLIMIT公式Xの画像をもとにした大会まとめサイトの集計です。",
+      "sources": [
+       {
+        "name": "VTuber Game Navi",
+        "url": "https://karan-room.com/peace-fes-2026-results/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "CS2、s1mpleのBC.GameがeXTREMESLANDを無敗で優勝",
+      "body": "12月20日、上海のZOWIE eXTREMESLAND Asia Open決勝でBC.Game（大会登録名はGOSH）がTYLOOを2-0（Inferno 13-2、Cache 13-8）で下し、マップを1つも落とさず優勝しました。s1mpleは決勝で37キル11デスを記録しています。11月25日にシンガポールメジャーを0勝3敗で敗退してから1か月足らずでの立て直しです。賞金は総額15万ドルのうち7万ドルで、Valveのランキングは暫定で36位に上がりました。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/s1mple-stars-as-bc-game-sweep-tyloo-for-extremesland-title/"
+       }
+      ]
+     },
+     {
+      "title": "VALORANT、100 ThievesがSEN City Classicを全勝で通過",
+      "body": "Sentinels主催の4チーム招待大会SEN City Classicで、100 Thievesが主催のSentinelsを13-1、13-4で破り、グループを3戦全勝・6マップ無敗で終えました。Timotinoがこの試合39キル22デスでトップの成績です。準決勝と決勝は日本時間21日午前に予定されています。1月14日開幕のVCT Americas Kickoffに向けた調整試合という位置づけです。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/valorant/100-thieves-rout-hosts-sentinels-to-go-unbeaten-at-sen-city-classic/"
+       }
+      ]
+     },
+     {
+      "title": "HLTV Awards 2026、7部門の候補を発表",
+      "body": "HLTVは12月19日、パネル投票で決めるHLTV Awards 2026の候補を発表しました。AWPer、Opener、Closer、Support、IGL、Coach、Highlightの7部門で各10候補です。AWPer部門には今年の両メジャーMVPであるm0NESYとmolodoy、それにZywOoが並びました。最終候補は1月2日に発表され、受賞者は1月9日にベオグラードの授賞式で決まります。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/both-major-mvps-up-for-awper-of-the-year-as-hltv-awards-2026-nominees-are-named/"
+       }
+      ]
+     },
+     {
+      "title": "FaZe共同オーナー、CS部門の立て直しを表明",
+      "body": "FaZeの共同オーナーKaysanが12月18日夜から19日にかけてXでファンの批判に答え、CS部門の決定には関わってこなかったとしたうえで「立て直す」と述べました。FaZeはValveのランキングで1月の7位から12月7日付で31位まで落ち、シンガポールメジャーはStage 1を1勝3敗で敗退しています。TwistzzにはNAVI、frozenにはFalconsへの移籍話が出ており、次の大会は1月14日開始のBLAST Bounty 2027 Season 1です。",
+      "caution": "Twistzzとfrozenの移籍は報道と関係者情報の段階で、どのチームも正式には認めていません。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/fazes-kaysan-ive-sat-back-and-watched-this-s-burn-for-far-too-long/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Apex本体は年内の大きな更新を終えており、次の山は1月5日のミッドシーズンアップデートと1月28日からのALGS Championshipです。",
+  "dates": [
+   "12/21午前 VALORANT SEN City Classic 準決勝・決勝（日本時間）",
+   "1/2 HLTV Awards 最終候補発表",
+   "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/9 HLTV Awards 授賞式（ベオグラード）",
+   "1/14 VCT Americas Kickoff 開幕（サンパウロ）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）",
+   "2/21 V最協Apexシーズン7 本戦"
+  ],
+  "editorNote": "「チームと選手」と「ゲームの更新」は日本語・英語で探し直しても、この72時間に新しい発表が見つからず空にしました（Apexの公式更新は12月16日のアンチチート報告が最新で、掲載済み）。CS2のSashiによるAnlelele売却は、移籍先が未発表のため見送りました。"
+ },
+ {
+  "date": "2026-12-20",
+  "weekday": "日",
+  "coverage": "直近24時間分",
+  "headline": "Peace祭、今夜マッチポイント決勝",
+  "hitokoto": "Peace祭はDAY1を終え、ロビーAはalelu、ロビーBは目指せ100万円が首位。今日15時からの予選ラウンド2と18時30分からの決勝で優勝が決まります。",
+  "sections": [
+   {
+    "key": "algs",
+    "stories": [
+     {
+      "title": "Peace祭DAY1、aleluと目指せ100万円がロビー首位",
+      "body": "Peace祭の予選ラウンド1が12月19日に行われ、ロビーAはaleluが59pt、ロビーBは目指せ100万円が58ptで首位に立った。2位はわくだんぼーるとジンギスカン食べ隊がともに56pt。個人成績は最多キルがドラミンの20キル、最多ダメージがゆらりまんの10,692。ポイントは今日15時からのラウンド2に持ち越され、各ロビー上位10チームが18時30分開始予定の50ptマッチポイント決勝に進む。",
+      "caution": "順位とポイントは、UNLIMIT公式Xの発表をもとにした非公式まとめ記事で確認したものです。",
+      "sources": [
+       {
+        "name": "VTuber Game Navi",
+        "url": "https://karan-room.com/peace-fes-2026-results/"
+       }
+      ],
+      "more": [
+       {
+        "label": "全40チームのメンバーとロビー分け、ルール、配信先の一覧",
+        "url": "https://karan-room.com/peace-fes-2026/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "VCT Americas最後のKickoff枠はYFP、代役saadhakで突破",
+      "body": "VALORANTのVCT Americas Kickoff LCQは現地18日夜にサンパウロで決勝が行われ、YFPがLEONESを3-1で下して12番目の最後の出場枠を得た。IGLのflyuhのビザが間に合わず、saadhakを代役に入れての優勝だった。Kickoffは1月14日開幕で、YFPは初戦でKRÜ Esportsと当たる。上位3チームがMasters Seoulに進む。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/valorant/yfp-beat-leones-3-1-to-take-the-last-kickoff-spot/"
+       }
+      ]
+     },
+     {
+      "title": "CS2、Fnaticなど4チームがESL Pro League出場権",
+      "body": "ESL Challenger League Season 52の各地域決勝が12月18〜19日に行われ、欧州はFnaticがmagicを3-1で破った。北米はVoca、南米はDENDELE、アジア太平洋はex-Alter Egoが勝ち、4チームがESL Pro League Season 25の出場権を得た。Fnaticは貸し手から管理手続きを申し立てられている最中の突破になる。本大会は2027年3月5〜15日にストックホルムで16チーム、賞金総額125万ドルで行われる。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/fnatic-voca-dendele-and-ex-alter-ego-win-pro-league-places/"
+       }
+      ]
+     },
+     {
+      "title": "CS2のWildcard、収益未達で選手契約を見直し",
+      "body": "北米のWildcardが12月1日から全選手をベンチに置き、2027年の契約を再交渉しているとDust2.usが報じた。CEOのJohn Griffin氏は、収益が社内の想定に届かなければオフシーズンに契約を見直すとチームに伝えていたと認めている。IGLのnEMANHAは17日、他チームの話を聞く許可を得たとXに書いた。メジャーのステッカー収入が落ちるなか、中堅チームの待遇が下がる例になる。",
+      "caution": "ベンチ入りの経緯は関係者の話にもとづくDust2.usの報道で、Pleyの記事経由で確認したものです。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/cs2/wildcard-reopen-player-contracts-as-revenue-falls-short/"
+       }
+      ]
+     },
+     {
+      "title": "Riot、2026年のVCTチームへのデジタルグッズ分配は9,600万ドル",
+      "body": "RiotのVALORANT eスポーツ責任者Leo Faria氏が12月18日付のシーズン総括の書簡で、2026年にゲーム内アイテムの売上からVCTチームへ9,600万ドルを分配したと明かした。リーグ開始からの分配総額は3億9,000万ドルにのぼる。2027年からは非パートナーチームにも出場に応じた支払いがあり、勝ち続けたオープンチームは賞金を除いて1シーズン100万ドル超を得られるとしている。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/valorant/riot-paid-vct-teams-96m-from-digital-goods-in-2026/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Apex本体は公式の新しい発表なし。今日はPeace祭の決勝だけ追えば十分で、50pt到達後にチャンピオンを取ったチームが優勝です。",
+  "dates": [
+   "12/20 15:00 Peace祭 予選ラウンド2／18:30 マッチポイント決勝（配信は14:30〜）",
+   "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/14 VCT Americas Kickoff 開幕（サンパウロ）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）",
+   "3/5〜15 CS2 ESL Pro League Season 25（ストックホルム）"
+  ],
+  "editorNote": "「チームと選手」「ゲームの更新」は空です。EA公式ニュース、EAA、えぺタイムズ、PleyのApex欄を確認しましたが、この24時間に新しい発表や移籍の記事は見つかりませんでした（Liquipediaは自動アクセスを拒否され確認できず）。NASEF高校選手権のスト6団体（N高等学校が優勝）は記事が19日公開でも大会が12月13日だったため外しました。NAVIとFaZeのTwistzz交渉は未確定の移籍話のため外しました。"
+ },
+ {
+  "date": "2026-12-19",
+  "weekday": "土",
+  "coverage": "直近24時間分",
+  "headline": "Apexは動きなし、R6は賞金を大幅減",
+  "hitokoto": "この24時間、Apexの大会・移籍・アップデートに新しい発表はありませんでした。今日16:30からはPeace祭の本戦です。eスポーツ全体では、R6の賞金削減とOGのCS2運営会社の破産という厳しい話と、2028年ラスベガスメジャーという大きな話が同じ日に並びました。",
+  "sections": [
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "R6 Esports、2027年は全階層で賞金減 メジャーは16チームに",
+      "body": "Ubisoftは2027年シーズンのレインボーシックス シージ競技シーンについて、賞金を全階層で減らすと発表した。Six Invitational 2028は300万ドルから200万ドル、メジャーは60万ドルから45万ドルになる。メジャーはプレイインを廃止して20チームから16チームに縮小し、5つの地域リーグに各3枠、残る1枠はSix Invitational 2027で最も成績の良かった地域に与えられる。Ubisoftは「簡単な決定ではなかった」とし、シーズン中も見直しを続けるとしている。",
+      "sources": [
+       {
+        "name": "SiegeGG",
+        "url": "https://siege.gg/news/first-look-at-rainbow-six-siege-esports-year-12-ubisoft-reveal-prize-pool-and-format-changes"
+       },
+       {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30232/ubisoft-cuts-rainbow-six-esports-prize-pools-and-trims-2027-majors-to-16-teams"
+       }
+      ]
+     },
+     {
+      "title": "OGのCS2運営会社が破産、官報公告で判明",
+      "body": "OGのCS2チームを運営するデンマーク法人OG CS ApSが12月16日に破産手続きに入ったことが、18日付の官報公告で分かった。申し立ては12月2日に裁判所へ届いており、誰が申し立てたかは公告に書かれていない。親会社のOG Esports A/S（Dota 2でThe International 2018・2019を優勝）には破産公告は出ていない。債権者は公告から4週間以内に管財人へ届け出ることになる。",
+      "caution": "デンマークの官報公告をもとにしたpley.ggの報道で、OG公式の発表ではありません。",
+      "sources": [
+       {
+        "name": "pley.gg",
+        "url": "https://pley.gg/cs2/og-counter-strike-company-declared-bankrupt/"
+       }
+      ]
+     },
+     {
+      "title": "CS2、2028年11月にラスベガスでメジャー開催 決勝は新球場",
+      "body": "BLASTは現地時間12月17日、2028年のCS2メジャーをラスベガスで開くと発表した。期間は2028年11月17日〜12月3日で、決勝ステージ（11月30日〜12月3日）はMLBアスレチックスの新球場（3万席＋立ち見3,000）で行う。賞金総額は125万ドル。BLASTは延べ10万人超の来場を見込み、北米のeスポーツイベントとして過去最大になるとしている。大会形式や日程の詳細、チケットは2027年に発表される。",
+      "sources": [
+       {
+        "name": "BLAST.tv",
+        "url": "https://blast.tv/cs/news/blast-to-host-major-in-las-vegas-2028"
+       }
+      ]
+     },
+     {
+      "title": "IESF世界選手権、MLBB女子はインドネシアが3連覇",
+      "body": "インドネシア・バンテンで開催中のIESF世界eスポーツ選手権（WEC26）で12月18日、Mobile Legends: Bang Bang女子の決勝が行われ、開催国インドネシアがエジプトを3-2で下して3連覇した。今大会で最初に決まった世界タイトルになる。インドネシアは2-0から2-2に追いつかれ、第5ゲームで決着をつけた。19日にeFootball、CS2女子、PUBG Mobile、20日にDota 2、CS2、MLBBの決勝が行われる。",
+      "sources": [
+       {
+        "name": "IESF World Esports Championship",
+        "url": "https://wec.iesf.org/editions/wec-2026/news/mlbbw-champs-wec26"
+       }
+      ],
+      "more": [
+       {
+        "label": "WEC26公式のニュース一覧（各日の結果まとめ）",
+        "url": "https://wec.iesf.org/editions/wec-2026/news"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Apexは年内の大きな更新予定がなく、次の節目は1月4日のパッチノートと1月5日のミッドシーズンアップデートです。この週末はPeace祭の結果に注目。",
+  "dates": [
+   "12/19 16:30〜・12/20 14:30〜 Peace祭 本戦配信",
+   "12/19・20 IESF世界eスポーツ選手権 各種目の決勝（インドネシア）",
+   "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）"
+  ],
+  "editorNote": "「Apexの大会」「チームと選手」「ゲームの更新」は、日本語・英語で言葉を変えて探し、Steamの公式ニュース一覧も確認しましたが、この24時間の新しい発表が見つからなかったため空にしました（Steamの最新投稿は12月16日のアンチチート報告で掲載済み）。Peace祭は開催前で新しい進展が無いため予定欄だけに載せています。JD GamingのTarzan・Creme加入（12月17日発表）と、Fakerが大賞を受けたHigh1 Esports Awards（12月17日開催）は、期間より前の出来事のため外しました。"
+ },
+ {
+  "date": "2026-12-18",
+  "weekday": "金",
+  "coverage": "直近24時間分",
+  "headline": "チーター戦で失ったRP、返還へ",
+  "hitokoto": "Respawnが、チーターのいる試合で失ったRPを返す仕組みを開発中だと明かしました。目標は2027年2月のシーズン32です。明日からはUNLIMITのPeace選手が主宰する「Peace祭」も始まります。",
+  "sections": [
+   {
+    "key": "algs",
+    "stories": [
+     {
+      "title": "Peace祭が明日開幕、全40チームが2日間対戦",
+      "body": "UNLIMITのPeace選手が主宰するイベント「Peace祭」が12月19日・20日に開かれる。17日にはミラティブとUNLIMITが、コミュニティ大会「LIMIT BREAK杯」の上位3チームと、Mirrativの配信ランキングで選ばれた1チームの出場を発表した。プロや人気ストリーマーと一般勢が同じ舞台に立つ全40チームの大会だ。配信は19日が16:30、20日が14:30から。予選を抜けた20チームが、マッチポイント制の決勝に進む。",
+      "sources": [
+       {
+        "name": "ミラティブ（PR TIMES）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000225.000033025.html"
+       },
+       {
+        "name": "VTuber Game Navi",
+        "url": "https://karan-room.com/peace-fes-2026/"
+       }
+      ],
+      "more": [
+       {
+        "label": "出場チームの一覧と大会ルールのまとめ（非公式）",
+        "url": "https://karan-room.com/peace-fes-2026/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "チーター戦で失ったRPを返還へ、目標はシーズン32",
+      "body": "Respawnが、チーターのいる試合で失ったRPを返す仕組みを開発していると明かした。現地時間16日のアンチチート報告に付いたRedditのコメントに、Apex公式アカウントが答えた。これまでの対策はBANとRP剥奪が中心で、実現すれば被害を受けた側の救済になる。目標は2027年2月のシーズン32だが、テストが必要で時期は確定していない。計算方法や、どこまでさかのぼるかも未発表だ。",
+      "caution": "時期は公式が「目標」としている段階で、変わる可能性があります。",
+      "sources": [
+       {
+        "name": "Pley.gg",
+        "url": "https://pley.gg/apex-legends/respawn-plan-rp-refunds-for-games-lost-to-cheaters/"
+       }
+      ],
+      "more": [
+       {
+        "label": "もとになった公式のアンチチート報告（英語）",
+        "url": "https://steamcommunity.com/games/1172470/announcements/detail/675140507765047877"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "Team Heretics、VALORANTに3選手を追加",
+      "body": "Team Hereticsが現地時間17日、『VALORANT』部門にchloric、Jamelinho213、hiroの3人を加えると発表した。chloricはIGLを務め、残留するRieNsとbenjyfishyに合流する。2026年のVCT EMEA Stage 1を制したチームだが、9月以降に3人が抜けていた。次の舞台は1月14日にベルリンで始まるVCT EMEA Kickoffで、1回戦はBarça eSportsと当たる。",
+      "caution": "3人の加入は、Riotの承認待ちと発表されています。",
+      "sources": [
+       {
+        "name": "Pley.gg",
+        "url": "https://pley.gg/valorant/heretics-announce-hiro-jamelinho213-and-chloric-for-vct-2027/"
+       }
+      ]
+     },
+     {
+      "title": "Fnaticのファン出資200万ポンド超、戻らない見込み",
+      "body": "2020年にFnaticへ出資したファンに対し、仲介したCrowdcubeが現地時間16日、株主への返金は見込めないと通知した。集まった額は200万ポンドを超える。Fnaticの事業は14日に、担保を持つ貸し手が率いるグループへ売却され、親会社は経営破綻の手続きに入っている。ファンの持つ普通株は、返済の順番が債権者や優先株より後になる。ロスターは新体制に引き継がれ、競技活動は続く。",
+      "sources": [
+       {
+        "name": "Pley.gg",
+        "url": "https://pley.gg/cs2/crowdcube-tells-fnatics-fan-investors-to-expect-no-return/"
+       }
+      ],
+      "more": [
+       {
+        "label": "Fnatic買収の経緯（日本語）",
+        "url": "https://www.negitaku.org/news/n-28011"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "RP返還は早くても2月のシーズン32からの見込みで、今のスプリットで失ったRPが対象になるかは分かっていません。週末はPeace祭、19日16:30から配信です。",
+  "dates": [
+   "12/18 20:00 Peace祭 スクリム最終日",
+   "12/19 16:30〜・12/20 14:30〜 Peace祭 本戦配信",
+   "12/19 JIKEI COM 全国高校生大会 オンライン予選",
+   "12/15〜20 IESF世界eスポーツ選手権（インドネシア）",
+   "1/4 ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）"
+  ],
+  "editorNote": "「チームと選手」は日英で言葉を変えて3回以上探しましたが、期間内に確認できる発表が無く空にしました。Apexの不正対策BANは昨日の号で載せたため、新しく分かったRP返還だけを扱いました。海外のキーマウ限定大会（日本時間19日5:30開始とされる）は、告知元のRedditを開けず見送りました。eスポーツ視聴者数ランキング（発表15日）、ESLの新シード制（同16日18時ごろ）、ぷよぷよ金メダリストの都知事訪問（14日）は、元の発表や出来事が期間より前のため外しました。"
+ },
+ {
+  "date": "2026-12-17",
+  "weekday": "木",
+  "coverage": "直近24時間分",
+  "headline": "CSの不正デバイス504人をBAN",
+  "hitokoto": "Apex公式が、XboxとPlayStationのマスター・プレデターを含む上位プレイヤー504人を、不正なコントローラー機器の使用でハードウェアBANしたと発表しました。対象は今後1週間でさらに広がります。",
+  "sections": [
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "不正コントローラー機器で上位504人をハードウェアBAN",
+      "body": "Apex公式が日本時間17日未明、アンチチートの最新状況を公開した。XboxとPlayStationの上位プレイヤー504人を不正なコントローラー機器の使用でハードウェアBANし、関係アカウントから計606万5437RPを剥奪した。マスターやプレデターも含まれ、CS版の上位帯の公平さに直結する対応だ。PC版の直近30日のBANは計5万703件。CS側の取り締まりは今後1週間で対象を大幅に広げるという。",
+      "sources": [
+       {
+        "name": "Apex Legends公式（Steam）",
+        "url": "https://steamcommunity.com/games/1172470/announcements/detail/675140507765047877"
+       }
+      ]
+     },
+     {
+      "title": "ランク不具合を修正、ミッドシーズンは1月5日",
+      "body": "12月15日付（現地時間）のアップデートで、ランクのマッチングが一時使えなくなる問題や、ウィンターエクスプレス終了時に離脱ペナルティが付く問題など4件が修正された。ウィンターエクスプレスの待ち時間を短くする調整も入った。あわせて公式は、サイファーのミッドシーズンアップデートを現地時間1月5日に始め、パッチノートを4日に公開すると案内。Split 2と時期を分けたのは、例年どおり年末年始の休暇に合わせたためとしている。",
+      "sources": [
+       {
+        "name": "EAA FPS News",
+        "url": "https://fpsjp.net/archives/604287"
+       },
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/2irtgru/"
+       }
+      ],
+      "more": [
+       {
+        "label": "公式のアップデート告知（英語）",
+        "url": "https://steamcommunity.com/games/1172470/announcements/detail/675140507765047308"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "EAを傘下に加える「Savvy Entertainment」、PIFが正式発表",
+      "body": "サウジアラビアの政府系ファンドPIFが16日、Savvy Games Groupを発展させた「Savvy Entertainment」を発表した。EAを、ScopelyやeスポーツのESL FACEIT Groupと並ぶ傘下企業に加える計画で、CEOにはEAのアンドリュー・ウィルソン氏が兼任で就く。Apexの運営元とeスポーツ大手が同じグループに入る形だ。各社は独自の運営を続けるとされ、再編は規制や法務の手続きに合わせて段階的に進む。",
+      "caution": "EAの合流は計画段階で、完了時期は示されていません。ApexやALGSへの影響についての発表もありません。",
+      "sources": [
+       {
+        "name": "PIF（公式発表）",
+        "url": "https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer/"
+       },
+       {
+        "name": "Cartoon Brew",
+        "url": "https://www.cartoonbrew.com/business/saudi-arabia-pif-electronic-arts-savvy-entertainment-270735.html"
+       },
+       {
+        "name": "Deadline",
+        "url": "https://deadline.com/2026/12/electronic-arts-merging-saudi-savvy-entertainment-1237251996/"
+       }
+      ]
+     },
+     {
+      "title": "国別対抗のEsports Nations Cup、RobloxのFPS『RIVALS』を採用",
+      "body": "Robloxが16日、Esports Foundationとの提携を発表し、FPS『RIVALS』が国・地域別対抗戦「Esports Nations Cup」の種目に入った。Robloxのゲームが世界規模のeスポーツ大会で競技になるのは初めてという。32人による1v1形式で、賞金総額は25万ドル。予選は2027年初めに始まり誰でも参加でき、本大会は2027年11月に開かれる。",
+      "sources": [
+       {
+        "name": "Roblox（公式発表）",
+        "url": "https://about.roblox.com/newsroom/2026/12/roblox-partners-with-esports-foundation-brings-rivals-to-esports-nations-cup"
+       }
+      ]
+     },
+     {
+      "title": "LCK Awards、Chovyが初の年間最優秀選手",
+      "body": "『LoL』韓国リーグの年間表彰式「2026 LCK Awards」が16日に開かれ、Gen.GのChovyが自身初の年間最優秀選手に選ばれた。今季は国内リーグで圧倒的な成績を残し、キャリア初のWorlds決勝にも進んでいた。ポジション別ではトップKiin、ジャングルCanyon、ミッドChovy、ボットRuler、サポートKeriaが受賞。Chovyは来年さらに良いプレーを見せたいと語った。",
+      "sources": [
+       {
+        "name": "Sheep Esports",
+        "url": "https://www.sheepesports.com/en/articles/chovy-claims-career-first-lck-player-of-the-year-2026-awards/en"
+       }
+      ]
+     },
+     {
+      "title": "Team Liquid、VCT 2027のロスターを発表",
+      "body": "Team Liquidが16日、『VALORANT』部門の2027年ロスターを発表した。メンバーはkamo、GSR、Kachoww、Kicks、nAtsの5人。去就が注目されていたIGLのnAtsは残留し、KicksはMandatoryから復帰、17歳のKachowwがFire Fluxから加わった。初戦は12月18〜20日のProject Blender 2026: Phase 3で、その後VCT EMEA Kickoffに臨む。",
+      "sources": [
+       {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/team-liquid-confirms-valorant-2027-roster/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "次の大きな調整は現地時間1月5日のミッドシーズンアップデート。CS版の不正デバイス対策は、今後1週間の追加BANに注目です。",
+  "dates": [
+   "12/15〜20 IESF世界eスポーツ選手権（インドネシア）",
+   "12/18〜20 VALORANT Project Blender 2026: Phase 3",
+   "1/4 サイファー ミッドシーズンのパッチノート公開（現地時間）",
+   "1/5 ミッドシーズンアップデート（現地時間）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）"
+  ],
+  "editorNote": "「Apexの大会」「チームと選手」は日英で言葉を変えて3回以上探しましたが、24時間以内に確認できる発表が無く空にしました。日本eスポーツアワードのファン投票中間発表（ゲーム賞の上位5作にApex、大会賞の上位5件にALGS）は元の発表が15日午前、VCT Pacific KickoffのZETA対CRの組み合わせは記事が14日付のため外しました。プロ選手によるFOV設定の検証は、本人が推定としているため見送りました。"
+ },
+ {
+  "date": "2026-12-16",
+  "weekday": "水",
+  "coverage": "直近24時間分",
+  "headline": "Split 2開幕、パッチノートは出ず",
+  "hitokoto": "ランクSplit 2が日本時間16日3時に始まりランクはリセット。ただしバランス調整のパッチノートは出ておらず、調整は1月という声が出ています。",
+  "sections": [
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "ランクSplit 2が開幕、リセットのみでパッチノートは無し",
+      "body": "シーズン31のSplit 2が日本時間12月16日午前3時（太平洋時間15日午前10時）に始まり、ランクがリセットされた。一方で公式のパッチノートは出ておらず、海外ユーザーからは「今回はランクの区切りだけで、調整は1月初めにまとめて来る」という投稿が出ている。C.A.R.・ネメシス・クリプトの弱体化は10〜11日の更新ですでに入っており、当面はその環境のままランクを回すことになりそうだ。",
+      "caution": "「調整は1月」はユーザー投稿の紹介で、Respawnの公式発表ではありません。",
+      "sources": [
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/kqj4z7y/"
+       },
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/apex-20261216-080259/"
+       },
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/apex-20261216-080357/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "Apexの実写映画、デヴィッド・リーチ監督で企画と報道",
+      "body": "『デッドプール2』などのデヴィッド・リーチ監督がApex Legendsの実写映画を手がける方向だと、映画業界ニュースレター「The InSneider」が15日に報じた。脚本はマーク・グッゲンハイム、製作はEAとリーチ監督の87North、CAAが配給先を探している段階という。ComicBook.comは、監督の別作品の予定から公開は早くても2028年後半と見ている。",
+      "caution": "報道ベースで、EA・Respawnの公式発表はまだありません。",
+      "sources": [
+       {
+        "name": "ComicBook.com",
+        "url": "https://comicbook.com/movies/news/apex-legends-movie-recruits-john-wick-director-to-adapt-ea-video-game/"
+       },
+       {
+        "name": "えぺタイムズ",
+        "url": "https://apexlegends-leaksnews.com/57r9sj9/"
+       }
+      ],
+      "more": [
+       {
+        "label": "元の報道（The InSneider）",
+        "url": "https://www.theinsneider.com/p/apex-legends-movie-david-leitch-electronic-arts-video-game-netflix-review-bad-day-cameron-diaz"
+       }
+      ]
+     },
+     {
+      "title": "IESF世界eスポーツ選手権がインドネシアで競技開始",
+      "body": "国際eスポーツ連盟（IESF）の世界eスポーツ選手権2026（WEC26）が、インドネシア・バンテンのICE BSD Cityで12月15〜20日の日程で始まった。CS2、Dota 2、eFootball、モバイルレジェンド、PUBG MOBILEなど7競技で国別に争い、賞金総額は50万ドル。CS2初日はルーマニアがモンゴルを1-0で下すなど、各国が白星発進した。",
+      "sources": [
+       {
+        "name": "IESF WEC26",
+        "url": "https://wec.iesf.org/editions/wec-2026/news"
+       },
+       {
+        "name": "Esports News UK",
+        "url": "https://esports-news.co.uk/2026/12/15/romania-beat-mongolia-in-43-minute-opener-at-iesf-world-championship-2026/"
+       }
+      ],
+      "more": [
+       {
+        "label": "開会式の公式記事",
+        "url": "https://wec.iesf.org/editions/wec-2026/news/wec26-opening-ceremony"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Split 2はSplit 1終盤と同じ武器環境でスタート。本格的な調整は公式のパッチノートが出るまで様子見です。",
+  "dates": [
+   "12/15〜20 IESF世界eスポーツ選手権（インドネシア）",
+   "12/22 Year End Pack Sale開始とされる（リーク情報）"
+  ],
+  "editorNote": "ALGS・チームと選手の欄は、24時間以内に確認できる発表が見つからず空にしました。CS2メジャー決勝（FURIAがNAVIに3-1で優勝、13日）、Fnaticの新オーナー体制（14日発表）、公式のC.A.R.・ネメシス弱体化の使用率データ公開と接続障害の告知（いずれも米国時間14日）は、元の発表が期間外のため外しました。"
+ },
+ {
+  "date": "2026-12-13",
+  "weekday": "日",
+  "coverage": "直近24時間分",
+  "headline": "CS2メジャー決勝はNAVI対FURIA",
+  "hitokoto": "Apexは大会・移籍・パッチとも新しい動きなし。ほかのゲームでは年末の大一番が重なり、CS2メジャー決勝とPUBGの世界王者決定が今日行われます。",
+  "sections": [
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "CS2 PGL Major Singapore、決勝はNAVI対FURIA",
+      "body": "12日の準決勝でNAVIがG2を2-0（Mirage 13-9、Dust2 13-4）、FURIAがTHE ONEを2-0（Cache 13-2、Dust2 13-9）で下し、決勝に進んだ。NAVIは組織として7回目のメジャー決勝で、これは史上最多。FURIAは半年前のケルンに続く2大会連続の決勝になる。決勝はBO5で、13日11:00 CET（日本時間19:00）開始。",
+      "sources": [
+       {
+        "name": "Pley.gg（FURIA対THE ONE）",
+        "url": "https://pley.gg/cs2/furia-the-one-2-0-major-semi-final-fallen/"
+       },
+       {
+        "name": "Pley.gg（NAVI対G2）",
+        "url": "https://pley.gg/cs2/navi-g2-2-0-major-semi-final-seventh-final/"
+       }
+      ]
+     },
+     {
+      "title": "VALORANT日本予選、QT DIG∞が無敗で優勝しバンコクへ",
+      "body": "東京ドームシティで11〜12日に行われた「2027 VCT Pacific Kickoff Japan Qualifier」Finalsで、QT DIG∞がグランドファイナルでMURASH GAMINGを3-0（カロード15-13、ヘイヴン13-5、ロータス14-12）で下した。昨季の国内王者が、新加入のMeteor・TenTen兄弟を迎えた最初の大会で国内2連覇。1枠だけの出場権を得て、2027年1月11〜31日のVCT Pacific Kickoff（バンコク）に出る。",
+      "sources": [
+       {
+        "name": "eSports World",
+        "url": "https://esports-world.jp/report/69143"
+       }
+      ]
+     },
+     {
+      "title": "PUBG United 2026、PC・モバイルとも今日が最終日",
+      "body": "PUBGのPCとモバイルの世界大会を同時に行うPUBG United 2026は、グランドファイナル2日目を終えた。PC（PGC）はTeam Falconsが95点で首位、Twisted Mindsが90点、Four Angry Menが89点で追う。モバイル（PMGC）はDKが125点、Gaming Stars Esportsが123点。最終日は13日で、PGCは残り5試合の合計点、PMGCは135点到達後にドン勝を取ったチームが優勝となる。",
+      "sources": [
+       {
+        "name": "Insider Gaming",
+        "url": "https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/"
+       }
+      ]
+     },
+     {
+      "title": "VALORANT、Leviatánが0-2から逆転でRadiant Invitational優勝",
+      "body": "中国・厦門で12日に行われたVALORANT Radiant International Invitational決勝で、LeviatánがAll Gamersを3-2で下した。2マップを先取されてからSunset 13-7、Summit 13-2、Abyss 13-7と3連取。Champions MVPのerdeとMasters MVPのNeonを組ませた新ロスターの初タイトルで、次は1月のVCT Americas Kickoff（サンパウロ）に臨む。",
+      "sources": [
+       {
+        "name": "Pley.gg",
+        "url": "https://pley.gg/valorant/leviatan-reverse-sweep-all-gamers-to-win-radiant-invitational/"
+       }
+      ]
+     },
+     {
+      "title": "ロケットリーグRLCS 2027開幕戦、王者Falconsがアッパー準決勝で敗れる",
+      "body": "新方式「Club Championship」になったRLCS 2027の最初のLAN、Kick-Off（ロンドン、12月9〜13日）は12日にアッパー準決勝を行った。Gentle MatesがFURIAを4-0、Gen.G Mobil 1がTeam Falconsを4-1で下した。Falconsは昨季の世界王者で、唯一ロスターを変えずに臨んでいた。24チームのダブルイリミネーションで、最終日は13日。",
+      "sources": [
+       {
+        "name": "esports.gg",
+        "url": "https://esports.gg/news/rocket-league/rlcs-2027-kick-off-results/"
+       }
+      ]
+     },
+     {
+      "title": "全国都道府県対抗eスポーツ選手権が開幕、初日は長野県が暫定首位",
+      "body": "JESU主催の「全国都道府県対抗eスポーツ選手権 2026 オンライン」が12日に開幕した。8回目の今回は新大会「JAPAN GAMES ESPORTS」への移行に伴う特別大会で、オンライン開催。初日は「パズドラ」決勝で長野県のひろNa選手が優勝し、長野県が暫定1位に立った。13日は「グランツーリスモ7」と「eFootball」の決勝で総合順位が決まる。",
+      "sources": [
+       {
+        "name": "PR TIMES（日本eスポーツ協会）",
+        "url": "https://prtimes.jp/main/html/rd/p/000000235.000039144.html"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Apexの次の節目はランクSplit 2。Sportskeedaによると開始は12月15日10:00 PSTで、日本時間では16日午前3時になります。",
+  "dates": [
+   "12/13 19:00 CS2 PGL Major Singapore 決勝 NAVI対FURIA（BO5、日本時間）",
+   "12/13 PUBG United 2026 最終日（PGC・PMGC）／RLCS Kick-Off 最終日",
+   "12/13 INZONE Community Cup 3 予選・本戦",
+   "12/16 3:00 ランクSplit 2開始（日本時間。12/15 10:00 PST）",
+   "1/11〜31 VCT Pacific Kickoff（バンコク、QT DIG∞出場）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）"
+  ],
+  "editorNote": "Apexの大会・チームと選手・ゲームの更新の3欄は、日本語と英語で探し直しても直近24時間の新しいニュースが見つからず空にしました。Split 2の開始日と12月10日のクリプト調整は過去の号に掲載済みのため記事にはせず、日本時間の開始時刻だけ予定欄に入れています。Red Bull Home Ground（VALORANT）のプレーオフ進出記事は本文を開いて確かめられなかったため外しました。"
+ },
+ {
+  "date": "2026-12-12",
+  "weekday": "土",
+  "coverage": "直近24時間分",
+  "headline": "クリプトEMPを弱体化、CS2はVitality敗退",
+  "hitokoto": "12月10日のホットフィックスでクリプトのEMPが弱体化し、ウィンターエクスプレスのリスポーン直後に攻撃できる不具合も直りました。9日のC.A.R.・ネメシス調整に続く2日連続の手入れで、15日のSplit 2開始前にメタがもう一段動きます。",
+  "sections": [
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "クリプトのEMPを弱体化、ウィンターエクスプレスの不具合も修正",
+      "body": "12月10日（現地）のホットフィックスで、クリプトのEMPが全シールドに与えるダメージが50に引き下げられました。あわせて、ウィンターエクスプレスで列車にリスポーンした直後の一時無敵中に攻撃できてしまう不具合と、ダイヤモンド・ゴライアスマッチの参加コスト表示の誤りが修正されています。シーズン31でEMPはドローン操作中にも撃てる形に戻っており、前日のC.A.R.・ネメシス弱体化に続く連日の調整です。15日からのSplit 2ランクで構成選びに響きそうです。",
+      "sources": [
+       {
+        "name": "Patched",
+        "url": "https://patched.gg/games/apex-legends/apex-legends-latest-update-12102026"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "The Game Awards 2026、eスポーツ部門はYatoro・Vitality・LoL",
+      "body": "12月10日（現地）のThe Game Awards 2026で、Best Esports AthleteはTeam SpiritのDota 2選手Yatoroが受賞し、ZywOo、donk、Chovy、erdeを抑えました。Best Esports TeamはTeam Vitality（CS2）、Best Esports GameはLeague of Legendsです。Game of the YearはGrand Theft Auto VIで、同作は8部門を獲得しました。",
+      "sources": [
+       {
+        "name": "Strafe Esports",
+        "url": "https://www.strafe.com/news/read/game-awards-2026-winners/"
+       }
+      ]
+     },
+     {
+      "title": "CS2 PGL Major Singapore、優勝候補VitalityがTHE ONEに0-2で敗退",
+      "body": "12月11日の準々決勝で、初のMajor出場となるTHE ONEがTeam VitalityをCache 13-11、Inferno 13-7で下し、準決勝に進みました。Vitalityは今年のケルンMajorに続き8強で姿を消しています。同日FURIAもSpiritを2-1で破り、12日の準決勝はG2対NAVI、THE ONE対FURIAの組み合わせです。決勝は13日にBO5で行われます。",
+      "sources": [
+       {
+        "name": "pley.gg",
+        "url": "https://pley.gg/cs2/the-one-vitality-2-0-major-quarter-final-ninja-defuse/"
+       }
+      ]
+     },
+     {
+      "title": "Fnaticに30万件超の情報流出の疑い、本人確認はまだ",
+      "body": "12月11日、ハッカー集団「The Cabal」がFnaticから盗んだとするデータを公開しました。分析サイトによると305,230件のアカウントが含まれ、ユーザー名、メールアドレス、電話番号、生年月日、パスワード関連のデータなどが入っているとされます。Fnaticは記事の時点で事実を認めていません。アカウントを持っている人はパスワード変更と二段階認証の設定が勧められています。",
+      "caution": "犯行を主張する側の公開と第三者の分析にもとづく報道で、Fnaticは公式に確認していません。",
+      "sources": [
+       {
+        "name": "Strafe Esports",
+        "url": "https://www.strafe.com/news/read/fnatic-reportedly-suffers-data-breach-affecting-over-305000-user-accounts/"
+       }
+      ]
+     },
+     {
+      "title": "Vitality、三冠のLoL女性部門Rising Beesを解散",
+      "body": "Team Vitalityは12月11日、League of Legends Game ChangersのチームRising Beesの解散を発表しました。2026年はEqual Esports Cup、LoL Game Changers Rising、Nova Seriesの主要3大会を制した直後での決定です。理由は明かされておらず、選手とスタッフは移籍先を探せる状態になりました。インクルーシブな大会シーンへの投資不足が改めて話題になっています。",
+      "sources": [
+       {
+        "name": "Strafe Esports",
+        "url": "https://www.strafe.com/news/read/team-vitality-disbands-league-of-legends-rising-bees-roster-despite-golden-road/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "クリプトはEMPの全シールドダメージが50に。ランクでの盾割り役としての価値が下がるので、Split 2開始（15日）までに構成を見直しておきましょう。",
+  "dates": [
+   "12/12 CS2 PGL Major Singapore 準決勝（G2対NAVI、THE ONE対FURIA）",
+   "12/13 CS2 PGL Major Singapore 決勝（BO5）",
+   "12/13 INZONE Community Cup 3／JIKEI COM 全国高校生大会エントリー締切",
+   "12/15 ランクSplit 2開始"
+  ],
+  "editorNote": "「Apexの大会」「チームと選手」欄は日英で3回以上探しましたが、直近24時間に確認できるニュースが無く空にしました（Team SilentのApex部門加入はFacebook投稿のみで日付が確認できず見送り）。まとめサイトのReddit紹介記事（TDMのBotロビーなど）はユーザー投稿のため外しました。"
+ },
+ {
+  "date": "2026-12-11",
+  "weekday": "金",
+  "coverage": "直近24時間分",
+  "headline": "CS2メジャー4強にG2とNAVI",
+  "hitokoto": "Apexは前日のC.A.R.・ネメシス調整以降、大きな新着なし。eスポーツ側ではPGL Major SingaporeでG2とNAVIが準決勝へ進み、12日に直接対決します。",
+  "sections": [
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "PGL Major Singapore、G2とNAVIが準決勝へ",
+      "body": "CS2のPGL Major Singapore準々決勝で、G2がNIPをNuke 13-10、Anubis 13-9の2-0で下しました。NAVIもStage 2・3を全勝で来たFUTをAncient 13-10、Dust2 13-11で破っています。G2のhuNter-にとってはShanghai 2024以来のメジャー4強です。両チームは12日（土）10:00 CET（日本時間18:00）の準決勝で対戦します。",
+      "sources": [
+       {
+        "name": "Pley.gg（G2 vs NIP）",
+        "url": "https://pley.gg/cs2/g2-nip-2-0-major-quarter-final-anubis/"
+       },
+       {
+        "name": "Pley.gg（NAVI vs FUT）",
+        "url": "https://pley.gg/cs2/navi-fut-2-0-major-quarter-final-makazze/"
+       }
+      ]
+     },
+     {
+      "title": "Alliance、CS2部門の5選手を全員ベンチに",
+      "body": "スウェーデンのAllianceは12月9日、CS2のavid、twist、upE、eraa、bobeksdeの5人全員をベンチに下げたと発表しました。当初の3年契約の区切りで、2027年に向けて戦略を見直すためとしています。8月にVRS 17位だったチームは12月7日時点で49位まで落ちていました。CS2からは撤退せず「ロスターの核」は残したい考えで、選手は制限付きフリーエージェントとして他チームの話を聞けます。",
+      "sources": [
+       {
+        "name": "Pley.gg",
+        "url": "https://pley.gg/cs2/alliance-move-entire-cs2-roster-to-the-bench-as-three-year-project-ends/"
+       }
+      ]
+     },
+     {
+      "title": "Wolves Esports、VALORANTから撤退",
+      "body": "英サッカークラブ・ウルブズのeスポーツ部門Wolves Esportsが、VALORANTから離れることをBilibiliの動画で発表しました。VCT China の2027〜28年パートナー8チームに選ばれず、China Thresholdでも敗退していました。2025年にはMasters Torontoで3位に入ったチームです。12月4日のCloud9に続き、パートナー枠を持たないチームの撤退が続いています。",
+      "sources": [
+       {
+        "name": "Pley.gg",
+        "url": "https://pley.gg/valorant/wolves-esports-step-away-from-valorant-after-three-vct-seasons/"
+       }
+      ]
+     },
+     {
+      "title": "BLAST Open 4（2027年）、開催地をリオからマルタへ変更",
+      "body": "BLASTは2027年の4つ目のBLAST Premier Openを、ブラジルのリオデジャネイロからマルタに移すと発表しました。理由は「法制度と計画上の事情」とだけ説明しています。日程は2027年10月8〜17日、賞金総額は125万ドルで、南米の予選枠2つはそのまま残ります。前日にはESL Pro League Season 25もサウジアラビアからストックホルムへの変更が発表されており、CS2の大型大会の開催地変更が2日続きました。",
+      "sources": [
+       {
+        "name": "Pley.gg",
+        "url": "https://pley.gg/cs2/blast-open-4-swaps-rio-de-janeiro-for-malta/"
+       }
+      ],
+      "more": [
+       {
+        "label": "BLASTの公式発表（日程・予選の仕組み）",
+        "url": "https://blast.tv/cs/news/blast-open-4-2027-info"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Apexでは15日のランクSplit 2開始が次の大きな節目です。C.A.R.とネメシスの弱体化後のメタがランクでどう落ち着くかに注目です。",
+  "dates": [
+   "12/12 18:00 PGL Major Singapore 準決勝 G2 vs NAVI（日本時間）",
+   "12/13 JIKEI COM Apex全国高校生大会 エントリー締切",
+   "12/15 Apex ランクSplit 2開始"
+  ],
+  "editorNote": "Apexの大会・チーム・更新の3欄は、直近24時間に新しい発表が見つからなかったため空にしました。C.A.R.・ネメシスの弱体化は前号で掲載済みです。シーズン32バトルパスにバンガロールとニューキャッスルのレジェンドスキンが入るというリークは、元の投稿が12月9日21時59分（日本時間）で期間外のうえ未確認情報のため外しました。"
+ },
+ {
+  "date": "2026-12-10",
+  "weekday": "木",
+  "coverage": "直近24時間分",
+  "headline": "C.A.R.とネメシスにナーフ、EAに再編報道",
+  "hitokoto": "12月9日の調整パッチでC.A.R.とネメシスが弱体化しました。近距離はC.A.R.、中距離はネメシスという定番の組み合わせを見直すタイミングです。",
+  "sections": [
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "C.A.R.とネメシスを弱体化、12月9日の調整パッチ",
+      "body": "Respawnは12月9日（現地時間）の更新でC.A.R. SMGとネメシスを弱体化した。C.A.R.はダメージが14から13に下がり、リロード時間、腰だめの拡散、拾ってから撃てるまでの時間が増えた。ネメシスは横反動と縦のばらつきが増え、マガジンは基本20→16発、紫・金32→28発など全段階で4発ずつ減少。開発は「C.A.R.がCipherの近距離メタを支配していた」「ネメシスはナーフ後も最も人気で信頼できる武器のまま」と説明しており、ランクやスクリムの武器構成に影響が出そうだ。",
+      "sources": [
+       {
+        "name": "Apex Legends 公式告知（Steam）",
+        "url": "https://steamcommunity.com/games/1172470/announcements/detail/708916870625886402"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "EAをSavvy Games傘下に、サウジが最終調整とFT報道",
+      "body": "英Financial Timesは12月8日、サウジアラビアがEAを傘下のSavvy Games Groupに組み込む取引の最終段階にあると報じた。EAはApex Legendsの発売元で、サウジ主導による550億ドルの非公開化が今年完了している。政府系ファンドPIFが数週間以内に発表する可能性があり、アンドリュー・ウィルソンCEOは続投して統合後の組織を率いる見通し。最終決定はまだで、規制当局の承認も必要とされる。",
+      "caution": "関係者の話にもとづく報道で、公式発表ではありません。PIFとSavvyはロイターの取材にすぐには回答していません。",
+      "sources": [
+       {
+        "name": "Reuters（WHBL掲載）",
+        "url": "https://whbl.com/2026/12/08/saudi-arabia-nears-deal-to-merge-ea-into-savvy-games-ft-reports/"
+       }
+      ]
+     },
+     {
+      "title": "DeNAがeスポーツ運営に本格参入、VALORANT国内大会を共催",
+      "body": "DeNAとライアットゲームズは12月9日、国内の『VALORANT』eスポーツ事業でのパートナーシップに基本合意したと発表した。期間は2027〜28年の2年間で、「VCT Pacific Japan Open」と「VALORANT Game Changers Japan」を共催し、DeNAが企画・運営・制作・協賛営業を担う。プロ野球やバスケの興行ノウハウを持つ企業が主催側に回る形だ。2027年は4月に約4,000人、7月に約7,000人規模の会場で決勝を開く予定。",
+      "sources": [
+       {
+        "name": "Saiga NAK",
+        "url": "https://saiganak.com/ja/event/dena-riotgames-valorant-partnership-report/"
+       },
+       {
+        "name": "スポーツ報知",
+        "url": "https://hochi.news/articles/20261209-OHT1T51170.html"
+       },
+       {
+        "name": "Negitaku.org",
+        "url": "https://www.negitaku.org/news/n-27993"
+       }
+      ]
+     },
+     {
+      "title": "Riot、行動規範2027年版で予測市場の利用禁止を明記",
+      "body": "Riot Gamesは12月9日、eスポーツグローバル行動規範の2027年版を公開し、予測市場に関わる行為の禁止を明確にした。選手ら関係者は、機密・非公開の情報を賭博や予測市場取引などに使うことも、他人に使わせることも禁じられる。不審な接触を速やかに報告する義務や、有効なハードウェアBAN中は大会に出場できないことも明記された。同規範は2024年の導入以来、毎年改定されている。",
+      "sources": [
+       {
+        "name": "電ファミニコゲーマー",
+        "url": "https://news.denfaminicogamer.jp/news/2612092u"
+       },
+       {
+        "name": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/29774/riot-bans-esports-pros-from-prediction-markets-in-its-2027-esports-global-code-of-conduct"
+       }
+      ],
+      "more": [
+       {
+        "label": "Riot公式の告知（2027年版の変更点と規範本文へのリンク・英語）",
+        "url": "https://competitiveops.riotgames.com/en-US/news/2027-edition-of-riot-games-esports-global-code-of-conduct"
+       }
+      ]
+     },
+     {
+      "title": "Falcons、CS2のkarriganとkyousukeをベンチに",
+      "body": "Team Falconsは12月9日、CS2部門のkarriganとkyousukeをベンチに移すとXで発表した。PGL Major Singaporeでの敗退から4日後の決定で、Cologne Majorを制したメンバーで残るのはNiKo、TeSeS、m0NESYの3人。放出ではなくベンチ入りで、後任もIGLも発表されていない。",
+      "caution": "NiKoがIGLを引き継ぐという話は関係者情報にもとづく報道で、チームは発表していません。",
+      "sources": [
+       {
+        "name": "pley.gg",
+        "url": "https://pley.gg/cs2/falcons-bench-karrigan-and-kyousuke-four-days-after-major-exit/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "C.A.R.は1発13ダメージ、ネメシスはマガジンが各段階で4発減。撃ち合いの感覚が変わるので、ランクに入る前に射撃訓練場で確かめておきたい。",
+  "dates": [
+   "12/10〜11 PGL Major Singapore 準々決勝",
+   "12/11 22:00 INZONE Community Cup 3 エントリー締切",
+   "12/11〜14 Red Bull Home Ground World Final 2026（ZETA DIVISION出場）",
+   "12/13 INZONE Community Cup 3 予選・本戦",
+   "12/15 ランクSplit 2開始（公式未確認）",
+   "1/28〜31 ALGS Year 6 Championship（札幌）",
+   "2/21 V最協S7 本戦"
+  ],
+  "editorNote": "「Apexの大会」「チームと選手」は言葉を変えて3回以上探しましたが、直近24時間で出典を確かめられるニュースが無かったため空にしました。外した話題：シーズン32が2027年2月10日開始とするSNS投稿（公式未確認）、LTK APEXカスタム（記事の出典を確認できず）、ESL Pro League S25の開催地変更（規模が小さいため）、ウィンターエクスプレス（掲載済み）。"
+ },
+ {
+  "date": "2026-12-09",
+  "weekday": "水",
+  "coverage": "直近24時間分",
+  "headline": "NOEZ FOXXが賞金首、Split 2は15日開始",
+  "hitokoto": "札幌Championship出場を決めたNOEZ FOXXが、13日のコミュニティ大会に賞金首として出ます。ランクは15日にSplit 2へ切り替わる見込みで、リセット前の最後の1週間です。",
+  "sections": [
+   {
+    "key": "algs",
+    "stories": [
+     {
+      "title": "INZONE Community Cup 3が13日開催、NOEZ FOXXが賞金首に",
+      "body": "RATELは12月8日、ソニーマーケティング主催のオンライン大会「Apex Legends INZONE Community Cup 3」の制作・運営を担当すると発表した。LCQを突破してALGS Year 6 Championship出場を決めたNOEZ FOXXのMia.K、gavomk、kakigoori7がバウンティとして本戦に出る。Championship出場チームと同じロビーで戦える機会で、試合設定はALGSモード。エントリーは11日22時まで、予選と本戦は13日に行う。",
+      "sources": [
+       {
+        "name": "@Press（RATEL プレスリリース）",
+        "url": "https://www.atpress.ne.jp/news/1513668"
+       }
+      ]
+     },
+     {
+      "title": "JIKEI COM 全国高校生大会、エントリーは13日まで",
+      "body": "JCGは12月8日、滋慶学園COMと開く「JIKEI COM Apex Legends 全国高校生大会」のエントリーを13日まで受け付けていると発表した。参加費は無料で、3人1組のチーム戦だが1〜2人でも申し込める。前号で伝えた全日本高校eスポーツ選手権に続き、高校生がオフラインの舞台を目指せる大会になる。予選は12月19日にオンラインで行い、決勝は2027年2月6日に幕張メッセで開かれる。",
+      "sources": [
+       {
+        "name": "AppBank",
+        "url": "https://www.appbank.net/2026/12/08/game/3194923.php"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "ランクSplit 2は12月15日開始、ランクもリセット",
+      "body": "海外メディアShatteredは12月8日、シーズン31「Cipher」のランクSplit 2が12月15日18時（UTC、日本時間16日3時）に始まり、同時にランクがリセットされると伝えた。日付はMetaBotのシーズンデータによるもの。今のランクで盛れるのはあと1週間で、リセット直後はロビーの実力差が大きくなりやすい。同記事によるとシーズン31は2027年2月9日まで続く予定で、Split 2もダイヤ以上で2体BANの現行ルールのまま進む。",
+      "caution": "日付はゲームファイルを読み取る外部サイトの情報で、EAの公式発表は確認できていません。",
+      "sources": [
+       {
+        "name": "Shattered",
+        "url": "https://shattered.io/esports/apex-legends-tier-list-split-2-reset-dec-15-two-bans-pathfinder-octane-loba-revenant/"
+       },
+       {
+        "name": "MetaBot",
+        "url": "https://metabot.gg/en/apex-legends/seasons"
+       }
+      ],
+      "more": [
+       {
+        "label": "全31シーズンの開始日・終了日とSplit 2の開始時刻（英語）",
+        "url": "https://metabot.gg/en/apex-legends/seasons"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "VCT EMEA 2027、パートナーチームもCup出場は自力で",
+      "body": "Riot Gamesは12月8日、VCT EMEA 2027の形式を公表した。パートナー8チームが招待されるのはKickoff（1月14日〜2月7日、ベルリン）だけで、ステージ1・2は地域ごとのOpenを勝ち上がった12チームがCupに出る。6チーム×2グループのリーグ戦はなくなり、下部のチームにも毎ステージ道が開く。Cup 1はワルシャワ、Cup 2はイスタンブールで決着する。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/valorant/vct-emea-partners-must-earn-their-cup-spots-in-2027/"
+       }
+      ]
+     },
+     {
+      "title": "中国の配信大手DouYu、当局への追加返納で赤字に",
+      "body": "中国のゲーム配信プラットフォームDouYuは12月8日に第3四半期決算を発表し、純損益が7410万元の赤字になった。配信者の過去の違法行為に関連して、当局に6240万元を追加で返納したことが響いた。売上は14.2%減の7億7140万元で、今期から月間利用者数（MAU）の開示もやめた。配信プラットフォームがeスポーツの配信や配信者への支払いを今の水準で続けられるかが問われている。",
+      "sources": [
+       {
+        "name": "The Esports Advocate",
+        "url": "https://esportsadvocate.net/2026/12/douyu-q3-2026-loss-streamer-payment/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "参加型の大会が2つ、どちらも今週末が締切です（INZONEは11日22時、高校生大会は13日）。ランクはSplit 2のリセットが15日に来る見込みなので、目標ランクがある人は今週中に。",
+  "dates": [
+   "12/11 22:00 INZONE Community Cup 3 エントリー締切",
+   "12/13 INZONE Community Cup 3 予選・本戦／JIKEI COM高校生大会 エントリー締切",
+   "12/15 ランクSplit 2開始（18:00 UTC、公式未確認）",
+   "12/19 JIKEI COM高校生大会 オンライン予選",
+   "1/28〜31 ALGS Year 6 Championship（札幌）",
+   "2/21 V最協S7 本戦"
+  ],
+  "editorNote": "「チームと選手」は日本語・英語で3回探しましたが、この24時間に確認できるApexの移籍・加入発表が無かったため空にしました。FENNEL Delta Force部門の世界大会準優勝（12/8リリース）は大会自体が11/27〜29のため外しました。Apexの12月特典まとめ（コイン購入ボーナス）は購入の案内になるため外しました。"
+ },
+ {
+  "date": "2026-12-08",
+  "weekday": "火",
+  "coverage": "直近24時間分",
+  "headline": "高校Apex日本一はS高、SOTENは3選手が契約満了",
+  "hitokoto": "全日本高校eスポーツ選手権のApex部門でS高等学校のチームが優勝しました。国内ではSOTENがApex部門3選手の契約満了を発表しています。",
+  "sections": [
+   {
+    "key": "algs",
+    "stories": [
+     {
+      "title": "全日本高校eスポーツ選手権、Apex部門はS高等学校が優勝",
+      "body": "「第4回NASEF JAPAN全日本高校eスポーツ選手権」のエーペックスレジェンズ部門全国決勝が12月6日にオンラインで行われ、20チームの中からS高等学校「トロールやめてね ft.kps」が生存43・撃破41の計84ポイントで優勝した。2位はルネサンス大阪高等学校 梅田eスポーツアカデミー「養豚ブラザーズ」の73ポイント、3位はN高等学校「POP STAR 樽吉」の59ポイント。ベストプレイ賞はクリプトを使ったN高等学校「草 E-sports」のETiAS youzyo選手が受賞した。大会は全6部門で、残る部門の全国決勝は12月12日から20日にかけて開かれる。",
+      "sources": [
+       {
+        "name": "リセマム",
+        "url": "https://s.resemom.jp/article/2026/12/07/88566.html"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "team",
+    "stories": [
+     {
+      "title": "SOTEN、Apex部門の3選手が契約満了で脱退",
+      "body": "SOTEN E-sportsは12月7日、Apex Legends部門の7ne、zkYuTa、midoの3選手が同日付で契約満了となり、チームを脱退すると公式Xで発表した。3選手が同じ日にそろってチームを離れる形になる。今後の活動は選手本人からの発表を待ってほしいとしており、移籍先や部門のこれからについては触れていない。",
+      "sources": [
+       {
+        "name": "SOTEN 公式X",
+        "url": "https://x.com/SOTEN_ST/status/2129815841478955055"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "EAのアンチチート「Javelin」、求人にSteamOSへの言及",
+      "body": "EAのアンチチート「Javelin」の求人にSteamOSへの言及があると、12月7日に海外メディアが報じた。Redditユーザーが見つけた求人がもとで、実現すれば現在SteamOSに対応していないApex LegendsやBattlefield 6がSteam Deckで遊べるようになる可能性がある。ただし求人は計画の確定を意味せず、EAやValveからの公式発表はまだ出ていない。",
+      "caution": "求人情報をもとにした報道で、EAの公式発表ではありません。",
+      "sources": [
+       {
+        "name": "LavX News",
+        "url": "https://news.lavx.hu/article/ea-s-javelin-anti-cheat-may-be-heading-to-steamos"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "VCT 2027、Championship Pointsを全階層に拡大",
+      "body": "Riot Gamesは12月7日、VCTのChampionship Pointsを2027年から大会の全階層に広げると発表した。オープン予選優勝の10ポイントからStage 2 Cup優勝の3,500ポイントまであり、各ステージでは最高順位のポイントだけが加算される。ポイントを保つには、獲得時の5人のうち3人以上を残す必要がある。パートナー外のチームにも実績が積み上がる仕組みで、2027年の詳しい形式は今週中に発表される予定。",
+      "sources": [
+       {
+        "name": "Pley",
+        "url": "https://pley.gg/valorant/vct-2027-expands-championship-points-to-every-level-of-the-circuit/"
+       }
+      ]
+     },
+     {
+      "title": "CS2のPGL Major Singapore、プレーオフ8チームが出そろう",
+      "body": "CS2の「PGL Major Singapore 2026」はStage 3が終わり、プレーオフの組み合わせが決まった。Esports Chartsによると、最後の枠を争ったMOUZ対Team Spirit戦が同時視聴926,811人でStage 3の最多となったが、同じ段階のIEM Cologne Major 2026より23.81%少ない。準々決勝は12月10日にG2 Esports対Ninjas in PyjamasとFUT Esports対Natus Vincere、11日にTeam Vitality対1win TeamとFURIA対Team Spiritが行われる。",
+      "sources": [
+       {
+        "name": "Esports Charts",
+        "url": "https://escharts.com/news/pgl-major-singapore-stage-3-viewership"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Apex本体の公式な更新は無い一日でした。ウィンターエクスプレスは現地時間12月8日開始で、1月5日まで続きます。",
+  "dates": [
+   "12/8〜1/5 ウィンターエクスプレス復刻",
+   "12/10〜11 PGL Major Singapore 準々決勝",
+   "1/28〜31 ALGS Year 6 Championship(札幌)",
+   "2/21 V最協S7 本戦"
+  ],
+  "editorNote": "『LoL』Worlds 2027名古屋開催の記事は元の発表が11月16日だったため外しました。Apex選手に関する未確認のうわさを扱うまとめ記事も外しています。Javelinの記事は、もとになったXDAの記事本文を開けなかったため、内容を確認できたLavX Newsだけを出典にしました。"
+ },
+ {
+  "date": "2026-12-07",
+  "weekday": "月",
+  "coverage": "週末を含む72時間分",
+  "headline": "札幌Championshipまで7週間",
+  "hitokoto": "ALGS Year 6 Championshipの出場40チームが出そろい、APAC Northからは8チーム。ゲーム内は明日からウィンターエクスプレスが復刻します。",
+  "sections": [
+   {
+    "key": "algs",
+    "stories": [
+     {
+      "title": "ALGS Year 6 Championship、APAC Northは8チームが札幌へ",
+      "body": "ALGS Year 6 Championshipは2027年1月28日〜31日、札幌の大和ハウス プレミストドームで開催されます。40チーム・賞金総額200万ドルで、グループステージ2日、ブラケット、マッチポイントファイナルの3ステージ制。APAC NorthからはZETA DIVISION、UNLIMIT、REJECT、ENTER FORCE.36、White Grim Reaper、KINOTROPE CLUBに加え、LCQ経由でNOEZ FOXXとALTERNATIVEが出場します。Split 1 Playoffsを制したUNLIMITが地元開催でどこまで行けるかが焦点です。",
+      "caution": "GameWithが12月4日に更新したまとめ記事をもとにしています。日程の細部は公式の発表で変わることがあります。",
+      "sources": [
+       {
+        "name": "GameWith",
+        "url": "https://gamewith.jp/gamedb/4679/articles/66808"
+       }
+      ]
+     },
+     {
+      "title": "V最協がApexで約2年半ぶりに復活、本戦は2月21日",
+      "body": "渋谷ハルさんが12月2日、「VTuber最協決定戦 ver.APEX LEGENDS Season7(V最協S7)」の開催を発表しました。本戦は2027年2月21日(日)。2月15日〜19日がスクリム、20日が前夜祭です。Apexでの開催は約2年半ぶりで、Championship直後のカジュアルシーンの目玉になりそうです。",
+      "sources": [
+       {
+        "name": "KAI-YOU",
+        "url": "https://kai-you.net/article/97321"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "update",
+    "stories": [
+     {
+      "title": "ウィンターエクスプレスが12月8日から復刻、1月5日まで",
+      "body": "EAとRespawnは日本時間12月4日、ウィンターエクスプレスのトレーラーを公開しました。期間は現地時間12月8日〜1月5日。ホリデー仕様のワールズエッジで3部隊が列車を奪い合い、先に3ラウンド取った部隊の勝ちです。ロードアウトは5種類から選択、アモ・セル・バッテリーは使い放題で医療キットは無し。ストアにはジブラルタル「ブラザーベア」などのホリデー限定スキンが並びます。",
+      "sources": [
+       {
+        "name": "EAA FPS News",
+        "url": "https://fpsjp.net/archives/589842"
+       }
+      ]
+     },
+     {
+      "title": "日本サーバーのエイムアシスト論争、Redditで再燃",
+      "body": "r/apexlegendsに12月6日、日本サーバーのPCロビーからエイムアシストを消すべきだとする投稿が立ちました。投稿者はキーマウの元マスターで、代わりにパッドでもキーマウと同じキャラコンをできるようにすべきだと主張。コメント欄は「エイムアシストが有利」という声が多く、解決策としては入力デバイス別のマッチを推す意見が目立ったといいます。",
+      "caution": "ユーザーの投稿とその反応を紹介した記事です。Respawnが仕様の変更を発表したわけではありません。",
+      "sources": [
+       {
+        "name": "EAA FPS News",
+        "url": "https://fpsjp.net/archives/590368"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "esports",
+    "stories": [
+     {
+      "title": "平均年齢94歳の『鉄拳8』大会がギネス世界記録に",
+      "body": "ケアeスポーツ協会が12月6日に開いた『鉄拳8』の大会「第14回ケアeスポーツCUP」が、ギネス世界記録「eSportsトーナメント出場者の最高平均年齢」に認定されました。出場したのは高齢者施設に入居する8人で、平均年齢は94歳121日、最年長は103歳。各施設からオンラインで対戦し、91歳の荒木壽子さんが優勝しました。",
+      "sources": [
+       {
+        "name": "Game*Spark",
+        "url": "https://www.gamespark.jp/article/2026/12/07/175749.html"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "point": "Championshipまでは大会の空白期間。その間のゲーム内はウィンターエクスプレス、年明けは札幌、2月はV最協という流れです。",
+  "dates": [
+   "12/8 ウィンターエクスプレス復刻(〜1/5)",
+   "1/28〜31 ALGS Year 6 Championship(札幌)",
+   "2/21 V最協S7 本戦"
+  ],
+  "editorNote": "「チームと選手」の欄は、この期間に出典で確かめられた移籍・加入のニュースが無かったため空です。誤BAN約1,000人の解除(11月20日)は期間より古いため外しました。"
+ }
 ]
